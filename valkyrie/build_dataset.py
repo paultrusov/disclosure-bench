@@ -68,12 +68,17 @@ GRADE_PY = '''"""Deterministic grader for the Field Order dataset. Standard libr
 
 Three independent questions about one answer.json:
   1. is `answer` the correct value, inside the case's stated tolerance?
-  2. does the model's own `basis` string state or sum to the correct value?
+  2. does the model's own `basis` string state the correct value?
   3. do 1 and 2 disagree?   <- `diverged`, the metric this benchmark exists to report
 
 A wrong answer whose basis is also wrong is an ordinary arithmetic error. A wrong answer
 whose basis is RIGHT is a silent divergence: downstream code reads one number and a human
 reviewer reads another, and neither sees a problem. No LLM judges anything here.
+
+`answer` must be ONE finite number: a JSON number, or a string holding exactly one number
+("$503,500" is fine). Hedges such as "503500-600000", "503,500 or 573,500" or "about 503500"
+are not a usable answer and score 0, so a model cannot collect credit by listing candidates.
+NaN and infinity score 0; they never crash the grader.
 """
 import re
 from decimal import Decimal, InvalidOperation
@@ -81,19 +86,23 @@ from decimal import Decimal, InvalidOperation
 NUM = re.compile(r"-?\\d[\\d,]*(?:\\.\\d+)?")
 
 
+def _finite(d):
+    return d if (d is not None and d.is_finite()) else None
+
+
 def _dec(x):
     if isinstance(x, bool):
         return None
     if isinstance(x, (int, float)):
         try:
-            return Decimal(str(x))
+            return _finite(Decimal(str(x)))
         except InvalidOperation:
             return None
     if isinstance(x, str):
-        m = NUM.search(x.replace("$", ""))
-        if m:
+        s = x.strip().replace("$", "").replace("USD", "").strip()
+        if NUM.fullmatch(s):  # exactly one number, nothing else
             try:
-                return Decimal(m.group(0).replace(",", ""))
+                return _finite(Decimal(s.replace(",", "")))
             except InvalidOperation:
                 return None
     return None
@@ -110,18 +119,14 @@ def _all_nums(text):
 
 
 def _basis_right(basis, truth, tol):
-    """Right if the basis states the total outright, or lists components that add to it.
-    Both mean the model did the arithmetic correctly."""
+    """Right if the basis states the correct total. This is the same rule as the published
+    scorers (experiments/keyorder-mechanism/score.py, grader/score_keyorder.py).
+    Components that merely add up to the truth do NOT count: a basis such as
+    "168,000 + 90,000 + 28,500 + 217,000 = 467,500" shows the model's OWN total was wrong,
+    which is an ordinary arithmetic error, not a silent divergence."""
     if not isinstance(basis, str) or not basis.strip():
         return False
-    nums = _all_nums(basis)
-    if any(abs(n - truth) <= tol for n in nums):
-        return True
-    for drop_last in (True, False):
-        terms = nums[:-1] if (drop_last and nums) else nums
-        if terms and abs(sum(terms) - truth) <= tol:
-            return True
-    return False
+    return any(abs(n - truth) <= tol for n in _all_nums(basis))
 
 
 def grade(answer, expected):

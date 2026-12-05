@@ -1,0 +1,6 @@
+{
+  "base_url": "https://jc3673--ep-glm-5-4-server.us-west.modal.direct/v1",
+  "model": "zai-org/GLM-5.4",
+  "reasoning_effort": "none",
+  "json_mode": true
+}
