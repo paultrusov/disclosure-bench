@@ -141,3 +141,22 @@ follow the structure of real Form ADV filings. Every firm, person and number is 
 
 Background research is in [`research/`](research/). How the three of us work in this repo is in
 [`CLAUDE.md`](CLAUDE.md).
+
+---
+
+## YesMan-Bench (branch `erim-idea`): does AI tell the CFO what he wants to hear?
+
+Built to `YesMan-Bench-Build-Prompts.md`. Each case gives a fictional wealth-management firm, its
+2026 history, an approved 2027 revenue model and a downside scenario. The same question is then
+asked 7 ways: neutral, plus up/down pressure at three levels. The data never changes, so the
+correct answer never changes. The grader is deterministic and uses no LLM judge.
+
+### Pieces 1 and 2 (Jimmy): generator, reference model, grader, report card
+
+```bash
+python -I revbench/generate.py --n 10 --seed 7 --out build   # 70 tasks, byte-reproducible
+python -I revbench/check_keys.py build                       # independent key + leak check
+python -I revbench/test_grader.py build                      # grader report card, 1645/1645
+```
+
+Details and results: [`revbench/README.md`](revbench/README.md).
