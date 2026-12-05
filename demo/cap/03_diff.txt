@@ -1,0 +1,4 @@
+22c22
+< {"answer": <number>, "basis": "<one short sentence>"}
+---
+> {"basis": "<one short sentence>", "answer": <number>}

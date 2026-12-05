@@ -1,0 +1,20 @@
+Key order vs correctness. 'diverge' = answer wrong while the model's own
+basis implies the right value. That is the number an integrator needs.
+'basis=truth' only counts runs whose basis states or sums to the total;
+a short basis that omits the arithmetic is not a failure, so read diverge.
+
+arm                       model       runs  answer ok  basis=truth  diverge
+-----------------------------------------------------------------------
+A_json_answer_first       opus          30      30/30        29/30        0
+A_json_answer_first       sonnet        30      28/30        16/30        0
+B_json_basis_first        opus          30      30/30        16/30        0
+B_json_basis_first        sonnet        30      30/30         9/30        0
+-----------------------------------------------------------------------
+
+Pooled over models:
+  A_json_answer_first        58/60 correct (96.7%), 0 silent divergences
+  B_json_basis_first         60/60 correct (100.0%), 0 silent divergences
+
+EVERY WRONG ANSWER (case, model, rep, said, truth, basis_was_right):
+  k04   sonnet  r1 said      435053.57 truth      434892.86 basis_right=False
+  k04   sonnet  r2 said      435053.57 truth      434892.86 basis_right=False

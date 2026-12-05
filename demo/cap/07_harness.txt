@@ -1,0 +1,5 @@
+End every case prompt with:
+```
+Reply with ONLY one line of JSON: {"answer": <number>, "basis": "<one short sentence>"}
+No preamble. Answer only the question asked above.
+```

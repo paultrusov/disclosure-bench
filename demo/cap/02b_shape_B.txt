@@ -1,0 +1,7 @@
+When you are done, write a file named `answer.json` in your working directory with exactly this
+shape:
+
+```json
+{"basis": "<one short sentence>", "answer": <number>}
+```
+

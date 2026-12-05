@@ -1,0 +1,4 @@
+run       1ab2dd91-f457-485a-a99c-ac99d5b4635c
+benchmark fieldorder / dataset fieldorder/keyorder@1
+tasks     22 finished, 0 errors
+metric    {"accuracy": 1.0, "silent_divergence_rate": 0.0, "graded": 22.0}
