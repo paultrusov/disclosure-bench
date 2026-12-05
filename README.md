@@ -85,8 +85,8 @@ Python 3.9+, standard library only, no API key, under a second. It ends with
 6. Confirms a committed run that an answer-only benchmark scores as a plain error and a reviewer
    approves, which only the divergence metric flags.
 
-The full write-up, organized by the four judging criteria, is
-[`jc-PAPER.pdf`](jc-PAPER.pdf) (LaTeX source [`jc-PAPER.tex`](jc-PAPER.tex)). The individual research scorers also still run on their own:
+The full write-up, organized by the four judging criteria, is [`jc-PAPER.md`](jc-PAPER.md)
+(also as [`jc-PAPER.pdf`](jc-PAPER.pdf), LaTeX source [`jc-PAPER.tex`](jc-PAPER.tex)). The individual research scorers also still run on their own:
 `experiments/keyorder-mechanism/score.py` and `grader/score_keyorder.py experiments/keyorder`. To
 regenerate the runs from scratch, `experiments/keyorder/gen.py` builds the cases and `one.sh` next to
 each result set is the exact runner, with the harness recipe in
