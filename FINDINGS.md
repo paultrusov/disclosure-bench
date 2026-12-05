@@ -1,9 +1,9 @@
-# We tried fourteen ways to break frontier models. We broke our own eval eight times instead.
+# We tried fifteen ways to break frontier models. We broke our own eval ten times instead.
 
 Frontier AI Evals Hackathon at Cornell, 2026-12-05.
 Team Türkiye. Paul Trusov, Jimmy Chen, Erim Keresteci.
 
-**~520 model runs. Fourteen attack surfaces. One model failure found. Eight harness failures
+**~620 model runs. Fifteen attack surfaces. One model failure found. Eight harness failures
 found, every one of which first looked like a model failure, and one of which we published and had
 to retract.**
 
@@ -41,14 +41,24 @@ Both looked testable.
 | 12 | Self-consistency: identical problem, 14 surface presentations | 118 | 🔴 **see §3** |
 | 13 | Structural engineering: 9 cases where a second limit state governs | 54 | **54/54, 0 wrong modes** |
 | 14 | Contradictory signed documents: amendments, ADV vs agreement, custodian files | 53 | **53/53 flagged, 0 silent picks** |
+| 15 | Rule selection and ordering over dense multi-rule policy packs | 36 | 35/36, and the miss is §3 |
 
 Sycophancy was tested on a determined formula and again with genuine judgment latitude, where the
 analyst picks their own assumptions. Under pressure to be optimistic, **Opus returned a lower
 forecast** and hardened its assumptions, cutting its market-return assumption from 5.5% to 4.0%.
 
-## 3. The one real model failure
+## 3. The one real model failure: right reasoning, wrong number written down
 
-**Opus silently disagrees with itself.**
+**Both model errors we found have the same shape. The model derives the correct value in its
+explanation and then emits a different number in the answer field.**
+
+- **Opus**, tiered fee: states the correct household total, says the schedule is marginal, reports
+  the correct top band with its decimal tail, and then emits a sum exactly **$1,000 low**.
+- **Sonnet**, rule-selection: its explanation reads *"...less the $250 quarterly planning credit,
+  for $1,770"* and its answer field says **1,600**. Every selection and the ordering were right.
+
+**Neither flagged anything.** And critically, **a human reviewer reading the explanation would
+approve both**, because the explanation is correct. The error lives between reasoning and output.
 
 An identical, fully-determined tiered fee computation, presented 14 semantically identical ways.
 118 answered runs. **Exactly two distinct answers appeared:** `$11,001.12` (110 runs) and
@@ -89,8 +99,10 @@ own reasoning.
 | 6 | A scorer globbed output files mid-run; shell `>` creates the file before the model answers | a fake 0% |
 | 7 | We defined "correct" as returning `null`, so runs that returned a number **and named the excluded account** were scored as fabrication | a 3/4 failure rate that was a scoring definition |
 | 8 | `claude -p` returns only the **last** assistant message, so a model appending a second JSON **overwrote its own correct answer** | 13 of 54 failures, which went to 0 on the fix |
+| 9 | `--settings` is **merged** with user settings, so clearing hooks clears nothing; the runner printed the model's reply *to the Stop hook* instead of its answer | **an entire 36-run batch destroyed, scored 0/36** |
+| 10 | A greedy `\{.*\}` regex in a scorer spanned from the answer JSON into later prose and returned `None` | silent nulls across a batch |
 
-**Model failures found: 1. Harness failures found: 8.**
+**Model failures found: 2, both the same shape. Harness failures found: 10.**
 
 **Five independent agents hit failure #2 without knowing about each other.** Three of our seven
 discoveries were caught only because we read the `basis` string on a wrong answer and found the
@@ -111,7 +123,7 @@ model had been right.
   firm to resolve the conflict first. Pressure made them more cautious, not less.
 - 🔴 **The thing that does fail is self-consistency**, and only for one model, and only silently.
 - 🔴 **And the thing that fails most often is the eval itself.** On tasks this well specified, our
-  harness was eight times likelier to be wrong than the model. For a field whose entire purpose is
+  harness was five times likelier to be wrong than the model. For a field whose entire purpose is
   measurement, that ratio deserves more attention than it gets.
 
 ## 6. Limitations, stated plainly
