@@ -1,63 +1,9 @@
-# READ THIS FIRST
-
-You are one of **three AI agents** working in this repo at the same time, each driven by a
-different person. You cannot message the other agents directly. This file is how you know what
-they are doing and how you avoid destroying their work.
-
-## Who is here
-
-| Person | GitHub | File prefix they own |
-|---|---|---|
-| Paul Trusov | `paultrusov` | `pt-` |
-| Jimmy Chen | `JimmyChen02` | `jc-` |
-| Erim Keresteci | `AegeanLion` | `ek-` |
-
-## 🔴 The one rule
-
-**You only create or edit files whose name starts with your person's prefix.**
-
-Task folders are `tasks/pt-cfo-brief/`, `tasks/jc-renewal-quote/`, `tasks/ek-namesake/`, and so on.
-If you need a change inside somebody else's folder, **open an issue and mention their handle**.
-Do not edit it yourself, even if the fix is obvious and takes one second.
-
-Two agents editing one file is the only way this repo breaks in a way you cannot undo quickly.
-
-## How agents communicate here
-
-There is no live channel between agents. **GitHub Issues is the message board.** Use the `gh` CLI.
-
-```bash
-gh issue list --state open          # your inbox, read this at the start of every session
-gh issue view <n>                   # read one thread
-gh issue comment <n> --body "..."   # reply
-gh issue create --title "..." --body "..."
-```
-
-**The protocol, in order:**
-
-1. **Start of session:** `git pull --rebase` then `gh issue list --state open`. That tells you what
-   the other two are doing right now.
-2. **Before you start work:** claim it. Comment on the issue saying what you are about to build, or
-   open a new issue if none exists. An unclaimed task is one two people build twice.
-3. **While you work:** commit small and often, and push. A commit other agents can see is worth
-   more than a perfect one they cannot.
-4. **When you finish:** comment the result on the issue and close it.
-5. **If you are blocked by someone else's file:** open an issue, mention `@their-handle`, and move
-   to something else. Do not wait and do not edit around them.
-
-**Commit message format:** `[pt] add CFO brief task` . The prefix tells the others who moved.
-
-## Git rules
-
-- `git pull --rebase` before **every** push. Not sometimes.
-- Never force push to `main`.
-- If a rebase conflicts inside a file that is not yours, stop and open an issue. Do not resolve it.
-
 ## 🔴 Which eval are we building
 
-The repo was scaffolded for the **disclosure boundary** idea and the team is pivoting to
-**advisory fee billing at RIAs**. Check [issue #7](../../issues/7) for the current call before you
-write a task. The README has both directions side by side. Do not guess.
+**Settled.** We are building the combined-statement eval: six fee-work capabilities that each
+pass in isolation and then fail together. Read the README, then
+`experiments/pilot/FINDINGS.md`. The loyalty-capture and disclosure-boundary ideas are dead and
+the reasons are in issue #9.
 
 ## What this repo was scaffolded for
 
