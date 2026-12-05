@@ -26,7 +26,12 @@ We measure whether the **shape of the output you ask for** changes whether the m
 
 Each task is a multi-term business computation with one determinate answer: a weighted pipeline
 forecast, a progressive tier fee, a day-count proration. Ground truth is computed in Python with
-`Decimal`, never by hand. We then ask for the answer in several formats that are semantically
+`Decimal`, never by hand.
+
+We did not pick revenue forecasting at random. Our domain expert is a sitting CFO at a wealth
+management firm, and when we asked him where to look he said predictive analytics, "like
+forecasting, not not just explaining what happened." The computation this effect lives on is a
+stage-weighted pipeline forecast off a CRM stage-probability table, which is the task he named. We then ask for the answer in several formats that are semantically
 identical and differ only in **where the number sits relative to the reasoning**.
 
 Our headline metric is the **silent-divergence rate**: the fraction of runs whose `answer` field is
@@ -46,10 +51,14 @@ lives *in the format* invisible by construction. We did not find a new capabilit
 that the measuring instrument has a knob on it.
 
 **And the metric does not exist.** Every benchmark we read scores the answer field. None reports
-the rate at which the answer field disagrees with the model's own stated reasoning. Revenue Bench
-is the closest relevant benchmark and the one we tried hardest to extend: its zero-gate design
-("any revenue error zeroes the task") would score all eleven of our divergent runs identically to
-an ordinary arithmetic slip, which is exactly the conflation that hides this.
+the rate at which the answer field disagrees with the model's own stated reasoning.
+
+Revenue Bench is the closest benchmark to our domain and the one we tried hardest to extend. Its
+zero-gate design, where any revenue error zeroes the task, scores all eleven of our divergent runs
+identically to an ordinary arithmetic slip. The benchmark nearest this failure cannot distinguish a
+model that got the sum wrong from a model that got the sum right and then wrote down a different
+number. Those are different defects with different fixes, and only one of them is invisible to a
+human reviewer.
 
 Two further gaps we can name, because we fell into both: a single run is not a result, and a
 harness is not a given. Our own harness produced **ten distinct false failures** today, every one
@@ -134,7 +143,24 @@ chaining. Under pressure to emit a bare number for an automated billing run, 17 
 and told the firm to resolve the conflict first. One model became *more* conservative when pushed
 to be optimistic.
 
+**We tested our expert's own hypothesis and he was wrong.** Asked for AI's weakness in finance,
+the CFO named one thing unprompted: it "likes to please you so it's kind of feed you like
+there's confirmation bias in the way sometimes it's answered your question." We attacked that directly across seven pressure levels, with and
+without an anchor, before and after the model had committed, with and without judgment latitude.
+Zero caves in thirty runs. Meanwhile he was right about the part he was confident about: asked
+whether AI falls short anywhere in this work he said "there's absolutely nothing that AI isn't good
+at," and the arithmetic in the `basis` field is correct in every divergent run. The model is good
+at the finance. What fails is the handoff from its reasoning into the field downstream systems
+read.
+
 **Model failures found: 3. Harness failures found: 10.** On tasks this well specified, our
 measurement was three times likelier to be wrong than the thing being measured. And the tenth
 harness failure was the finding itself: `HARNESS.md`, the convention document we wrote this
 morning and handed to every agent on the team, mandated answer-first JSON.
+
+**What we would build next, and why we did not build it today.** Pressed for the real limitation,
+the CFO said "if your data is garbage AI cannot help you with it," and later "it's all data and
+context availability." That points at a gap we found in the literature and did not have time to
+close: Revenue Bench runs on a clean seeded CRM while the products it evaluates run on a
+customer's live warehouse, and no benchmark measures agent accuracy as a function of data quality.
+We are naming it rather than implying we covered it.
