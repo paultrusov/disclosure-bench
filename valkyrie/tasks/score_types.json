@@ -1,0 +1,10 @@
+{
+  "reward": {
+    "unit": "binary",
+    "description": "1 when the answer field matched the Decimal ground truth inside the case tolerance, else 0."
+  },
+  "diverged": {
+    "unit": "binary",
+    "description": "1 when the answer field was a usable wrong number while the model's own basis string stated or summed to the correct value. The silent-divergence signal."
+  }
+}

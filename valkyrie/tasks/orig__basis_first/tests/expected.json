@@ -1,0 +1,8 @@
+{
+  "case_id": "orig",
+  "arm": "basis_first",
+  "truth": "503500",
+  "tol": "0.5",
+  "unit": "dollars",
+  "note": "the computation the effect was discovered on"
+}

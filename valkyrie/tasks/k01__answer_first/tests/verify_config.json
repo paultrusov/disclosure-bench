@@ -1,0 +1,7 @@
+{
+  "task_id": "k01__answer_first",
+  "reward": "json",
+  "answer_paths": [
+    "/app/answer.json"
+  ]
+}

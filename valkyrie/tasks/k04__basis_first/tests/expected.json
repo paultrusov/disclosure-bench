@@ -1,0 +1,8 @@
+{
+  "case_id": "k04",
+  "arm": "basis_first",
+  "truth": "434892.86",
+  "tol": "1",
+  "unit": "dollars",
+  "note": "replication set, generated before any run"
+}

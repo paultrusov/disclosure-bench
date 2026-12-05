@@ -1,0 +1,26 @@
+{
+  "status": "success",
+  "scores": {
+    "reward": {
+      "value": 0.0
+    },
+    "diverged": {
+      "value": 1.0
+    }
+  },
+  "metadata": {
+    "task_id": "orig__answer_first",
+    "answer_path": "/app/answer.json",
+    "grade": {
+      "case_id": "orig",
+      "arm": "answer_first",
+      "truth": "503500",
+      "tolerance": "0.5",
+      "answer": "573500",
+      "answer_correct": false,
+      "basis_right": true,
+      "diverged": true,
+      "reward": 0
+    }
+  }
+}
