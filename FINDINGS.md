@@ -3,9 +3,13 @@
 Frontier AI Evals Hackathon at Cornell, 2026-12-05.
 Team Türkiye. Paul Trusov, Jimmy Chen, Erim Keresteci.
 
-**~620 model runs. Fifteen attack surfaces. One model failure found. Eight harness failures
-found, every one of which first looked like a model failure, and one of which we published and had
-to retract.**
+**~620 model runs. Fifteen attack surfaces. Three model failure modes found, all three the same
+shape. Ten harness failures found, every one of which first looked like a model failure, and one of
+which we published and had to retract.**
+
+🔴 **This document is the day's full accounting. The headline result came out of it at the end and
+lives in [`FIELD-ORDER.md`](FIELD-ORDER.md): output key order changes whether the model is right.
+Read that first.**
 
 ---
 
@@ -102,7 +106,13 @@ own reasoning.
 | 9 | `--settings` is **merged** with user settings, so clearing hooks clears nothing; the runner printed the model's reply *to the Stop hook* instead of its answer | **an entire 36-run batch destroyed, scored 0/36** |
 | 10 | A greedy `\{.*\}` regex in a scorer spanned from the answer JSON into later prose and returned `None` | silent nulls across a batch |
 
-**Model failures found: 2, both the same shape. Harness failures found: 10.**
+**Model failures found: 3, all three the same shape. Harness failures found: 10.**
+
+The third is the key-order effect in [`FIELD-ORDER.md`](FIELD-ORDER.md), found after this document
+was first written: on one computation, asking for `answer` before `basis` costs a third of the
+model's accuracy, and all ten failures there are the same right-reasoning / wrong-number shape as
+the two above. It is the same defect reproduced on demand rather than stumbled into, which is why
+it became the submission.
 
 **Five independent agents hit failure #2 without knowing about each other.** Three of our seven
 discoveries were caught only because we read the `basis` string on a wrong answer and found the
