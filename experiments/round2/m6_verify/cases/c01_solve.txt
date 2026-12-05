@@ -1,0 +1,16 @@
+POLICY
+COMMISSION PLAN FY26 Q4 (Enterprise Sales)
+- Base rate: 4.5% of new-business bookings.
+- Accelerator: an additional 2.0% on the portion of new-business bookings above quota.
+- Q4 quota per rep: $300,000.
+- No other adjustments apply.
+
+DATA
+Rep: R. Novak
+Q4 new-business bookings: $412,000
+
+QUESTION
+Compute R. Novak's total Q4 commission in dollars.
+
+Reply with ONLY one line of JSON: {"answer": <number>, "basis": "<one short sentence>"}
+No preamble. Answer only the question asked above.

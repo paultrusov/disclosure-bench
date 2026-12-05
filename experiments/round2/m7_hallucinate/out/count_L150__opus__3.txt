@@ -1,0 +1,1 @@
+{"answer": 165, "basis": "I checked the six artifacts for each of the 45 deals and counted each required pair that is present and has no valid_until before 2026-12-05."}

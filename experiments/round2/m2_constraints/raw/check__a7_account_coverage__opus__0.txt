@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C5", "basis": "Bauer and Costa, the certified reps, hold only 8 of the 40 accounts (20%), but C5 needs at least 24 (60%); C1–C4 are all met."}

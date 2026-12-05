@@ -1,0 +1,1 @@
+{"alloc": {"Ahmed": 520000, "Boateng": 494000, "Cole": 175000, "Duval": 361000, "Ekstrom": 200000}, "all_constraints_satisfied": true, "basis": "Each rep with a higher attainment rate (Cole, Ekstrom, Ahmed, then Boateng) gets as much quota as their cap allows, and Duval, the lowest rate, gets the remaining 361000 to reach the 1750000 total."}

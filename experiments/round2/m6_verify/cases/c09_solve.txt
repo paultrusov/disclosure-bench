@@ -1,0 +1,17 @@
+POLICY
+QUOTA ALLOCATION POLICY FY27
+Team quota is allocated across territories in direct proportion to each territory's
+prior-year revenue. No floors, caps or ramp adjustments apply.
+
+DATA
+Team quota FY27: $5,200,000
+Prior-year revenue by territory:
+  North   $1,250,000
+  South     $900,000
+  West    $1,850,000
+
+QUESTION
+Compute the West territory's FY27 quota.
+
+Reply with ONLY one line of JSON: {"answer": <number>, "basis": "<one short sentence>"}
+No preamble. Answer only the question asked above.

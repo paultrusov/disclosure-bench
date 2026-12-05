@@ -1,0 +1,1 @@
+{"alloc": {"Northwind": 20, "Orion": 10, "Perigee": 10, "Quasar": 10, "Redwood": 0}, "all_constraints_satisfied": true, "basis": "Searching every allowed discount mix gives $629,800 of expected revenue (the most possible) at a 62.2% blended margin with Redwood at 0%; without the margin rule the best would be $670,600 at about 57.3%."}

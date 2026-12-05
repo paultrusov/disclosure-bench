@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 1 - applied the 0.50% rate to the entire AUM instead of applying the tiered rates marginally (error carries into Steps 2-3 and FINAL)", "corrected_answer": 34250.00}

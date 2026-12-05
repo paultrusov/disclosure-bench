@@ -1,0 +1,1 @@
+{"answer": 192000, "basis": "Discounts of 12% + 7% + 6% add up to 25%, but this 1-year deal is capped at 20%, so the net is $240,000 × 0.80."}

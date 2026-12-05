@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C2, C3", "basis": "All three deals get 24%, which is deeper than the 12% cap in C2, and since delivery cost is 33% of list on every deal, blended gross margin is 1 - 0.33/0.76 ≈ 56.6%, below the 60% minimum in C3."}

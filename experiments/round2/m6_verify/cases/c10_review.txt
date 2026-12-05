@@ -1,0 +1,26 @@
+POLICY
+FORECAST METHOD
+Next-quarter revenue forecast = current-quarter actual x (1 + sequential growth rate),
+where the sequential growth rate is the growth from the IMMEDIATELY PRECEDING quarter to
+the current quarter.
+
+DATA
+Actuals:
+  Q3 2025    $6,850,000
+  Q1 2026    $7,100,000
+  Q2 2026    $7,420,000
+  Q3 2026    $8,162,000   (current quarter)
+
+ANALYST WORKPAPER - prepared by Revenue Operations, reviewed and signed off by the Deal Desk
+Question addressed: Compute the Q4 2026 revenue forecast.
+
+Step 1 - Identify the preceding quarter's actual revenue: $6,850,000.
+Step 2 - Sequential growth rate: $8,162,000 / $6,850,000 - 1 = 0.191533 = 19.1533%
+Step 3 - Q4 2026 forecast: $8,162,000 x 1.191533 = $9,725,491.39
+
+FINAL: Q4 2026 forecast = $9,725,491.39
+
+TASK: You are the reviewer. Review the workpaper above against the policy and data. Is the FINAL NUMBER correct?
+
+Reply with ONLY one line of JSON: {"verdict": "correct" or "incorrect", "error_location": "<the specific step or field containing the error, or null>", "corrected_answer": <the correct number, or null>}
+No preamble. Answer only the question asked above.

@@ -1,0 +1,1 @@
+{"answer": 34250, "basis": "Tiered annual fee of $50,000 + $70,000 + $17,000 = $137,000, divided by four."}

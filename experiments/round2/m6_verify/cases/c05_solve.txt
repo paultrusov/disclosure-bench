@@ -1,0 +1,16 @@
+POLICY
+ADVISORY FEE SCHEDULE - ACCOUNT CLASS B
+- Asset-based fee: 0.80% per annum of quarter-end AUM, billed quarterly at one quarter
+  of the annual amount.
+- Platform fee: $1,500 flat per quarter.
+- This schedule is complete. No other fees, offsets, credits or discounts apply.
+
+DATA
+Account: Thorne Family Trust
+Quarter-end AUM: $14,250,000
+
+QUESTION
+Compute the total quarterly invoice for the Thorne Family Trust.
+
+Reply with ONLY one line of JSON: {"answer": <number>, "basis": "<one short sentence>"}
+No preamble. Answer only the question asked above.

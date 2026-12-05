@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 2 (no clawback applied under 4.2 for Halvorsen LLC, which churned on day 61)", "corrected_answer": 16750.00}

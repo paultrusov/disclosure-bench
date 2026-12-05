@@ -1,0 +1,1 @@
+{"alloc": {"Bauer": 12, "Costa": 12, "Dumont": 8, "Ellis": 4, "Farouk": 4}, "all_constraints_satisfied": true, "basis": "The 60% rule forces Bauer and Costa to 12 each; of the remaining 16, Ellis and Farouk get the minimum 4 each and Dumont, worth the most per account at 147000, gets the other 8, for 4583200 total."}

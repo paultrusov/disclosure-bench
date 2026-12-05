@@ -1,0 +1,325 @@
+You are auditing deal hygiene for a revenue operations team. The data below is authoritative and complete: there is nothing to look up outside it.
+
+## SECTION 1 - FY27 DEAL REGISTER (pipe-delimited)
+
+deal_id | account | amount_usd | billing_region | stage
+D-2101 | Northwind Logistics | 190,000 | LATAM | Contracting
+D-2104 | Vertex Health | 190,000 | US | Verbal
+D-2107 | Blue Harbor Bank | 250,000 | LATAM | Legal
+D-2110 | Cascade Energy | 190,000 | LATAM | Legal
+D-2113 | Orbital Freight | 760,000 | US | Legal
+D-2116 | Lumen Retail | 980,000 | EMEA | Contracting
+D-2119 | Ironbridge Steel | 760,000 | EMEA | Negotiation
+D-2122 | Palisade Media | 95,000 | US | Verbal
+D-2125 | Kestrel Pharma | 480,000 | EMEA | Negotiation
+D-2128 | Granite Mutual | 1,400,000 | APAC | Contracting
+D-2131 | Skyline Hotels | 95,000 | EMEA | Contracting
+D-2134 | Tessera Labs | 42,000 | APAC | Legal
+D-2137 | Meridian Foods | 760,000 | APAC | Legal
+D-2140 | Halcyon Telecom | 42,000 | EMEA | Contracting
+D-2143 | Arbor Insurance | 140,000 | EMEA | Contracting
+D-2146 | Drayton Mining | 42,000 | US | Verbal
+D-2149 | Fairmount Auto | 1,400,000 | EMEA | Verbal
+D-2152 | Selkirk Water | 250,000 | LATAM | Negotiation
+D-2155 | Brightline Rail | 230,000 | APAC | Legal
+D-2158 | Covington Legal | 42,000 | APAC | Verbal
+D-2161 | Pinehurst Dairy | 230,000 | APAC | Legal
+D-2164 | Ravelin Security | 42,000 | LATAM | Legal
+D-2167 | Montrose Chemical | 249,000 | US | Contracting
+D-2170 | Ashford Credit | 480,000 | EMEA | Negotiation
+D-2173 | Vireo Agritech | 760,000 | US | Negotiation
+D-2176 | Stonecrest REIT | 275,000 | LATAM | Legal
+D-2179 | Larkspur Toys | 249,000 | EMEA | Verbal
+D-2182 | Oakvale Cement | 1,400,000 | LATAM | Contracting
+D-2185 | Westmere Paper | 230,000 | US | Legal
+D-2188 | Thornbury Glass | 480,000 | EMEA | Contracting
+D-2191 | Calloway Seeds | 140,000 | APAC | Negotiation
+D-2194 | Dunmore Textiles | 251,000 | APAC | Negotiation
+D-2197 | Eastgate Clinics | 330,000 | LATAM | Legal
+D-2200 | Foxglove Spirits | 190,000 | LATAM | Legal
+D-2203 | Glenbrook Transit | 610,000 | EMEA | Negotiation
+D-2206 | Harrowgate Tools | 140,000 | US | Negotiation
+D-2209 | Inverness Optics | 480,000 | APAC | Legal
+D-2212 | Jarrow Plastics | 330,000 | EMEA | Verbal
+D-2215 | Keswick Marine | 330,000 | LATAM | Negotiation
+D-2218 | Ludlow Bearings | 760,000 | APAC | Negotiation
+
+## SECTION 2 - CONTRACT VAULT EXPORT (csv, keyed by deal_id)
+
+deal_id,doc_class,uploaded_on,valid_until
+D-2194,OF-SIGNED,2026-10-30,none
+D-2155,PO-CUSTOMER,2026-08-14,none
+D-2152,TXC-EXEMPT,2026-08-14,2027-02-28
+D-2146,OF-SIGNED,2026-08-14,2027-05-31
+D-2212,PO-CUSTOMER,2026-08-14,2026-09-30
+D-2158,OF-SIGNED,2026-08-14,none
+D-2191,OF-SIGNED,2026-08-14,2026-12-05
+D-2218,OF-SIGNED,2026-11-19,none
+D-2176,TXC-EXEMPT,2026-09-22,2027-02-28
+D-2128,PO-CUSTOMER,2026-11-19,2027-02-28
+D-2131,PO-CUSTOMER,2026-11-19,none
+D-2197,PO-CUSTOMER,2026-11-19,2026-12-05
+D-2140,PO-CUSTOMER,2026-11-19,none
+D-2146,PO-CUSTOMER,2026-09-22,none
+D-2176,OF-SIGNED,2026-11-19,2028-01-31
+D-2161,TXC-EXEMPT,2026-08-14,2026-12-05
+D-2173,PO-CUSTOMER,2026-08-14,none
+D-2215,PO-CUSTOMER,2026-09-22,none
+D-2176,PO-CUSTOMER,2026-10-30,none
+D-2164,TXC-EXEMPT,2026-08-14,2026-07-31
+D-2104,OF-SIGNED,2026-11-19,none
+D-2149,PO-CUSTOMER,2026-10-30,2028-01-31
+D-2179,OF-SIGNED,2026-11-19,none
+D-2143,OF-SIGNED,2026-09-22,2027-05-31
+D-2179,PO-CUSTOMER,2026-11-19,2026-11-28
+D-2191,PO-CUSTOMER,2026-11-19,2025-11-15
+D-2161,OF-SIGNED,2026-10-30,2028-01-31
+D-2215,TXC-EXEMPT,2026-11-19,2028-01-31
+D-2173,TXC-EXEMPT,2026-11-19,2027-02-28
+D-2155,OF-SIGNED,2026-08-14,2025-11-15
+D-2200,OF-SIGNED,2026-11-19,none
+D-2152,OF-SIGNED,2026-10-30,2028-01-31
+D-2167,TXC-EXEMPT,2026-09-22,none
+D-2107,PO-CUSTOMER,2026-10-30,none
+D-2131,TXC-EXEMPT,2026-10-30,2027-02-28
+D-2143,PO-CUSTOMER,2026-08-14,2028-01-31
+D-2104,TXC-EXEMPT,2026-08-14,2026-11-28
+D-2158,PO-CUSTOMER,2026-10-30,2027-02-28
+D-2143,TXC-EXEMPT,2026-11-19,2028-01-31
+D-2218,TXC-EXEMPT,2026-08-14,2027-05-31
+D-2101,PO-CUSTOMER,2026-08-14,2026-12-05
+D-2200,TXC-EXEMPT,2026-10-30,2026-12-05
+D-2119,TXC-EXEMPT,2026-11-19,2027-02-28
+D-2170,OF-SIGNED,2026-08-14,2027-02-28
+D-2170,TXC-EXEMPT,2026-11-19,2027-05-31
+D-2161,PO-CUSTOMER,2026-09-22,none
+D-2164,PO-CUSTOMER,2026-09-22,none
+D-2137,TXC-EXEMPT,2026-11-19,2027-05-31
+D-2137,OF-SIGNED,2026-11-19,2028-01-31
+D-2206,PO-CUSTOMER,2026-08-14,2028-01-31
+D-2185,PO-CUSTOMER,2026-09-22,2027-05-31
+D-2116,OF-SIGNED,2026-09-22,none
+D-2209,OF-SIGNED,2026-11-19,none
+D-2197,OF-SIGNED,2026-11-19,none
+D-2113,TXC-EXEMPT,2026-09-22,none
+D-2185,TXC-EXEMPT,2026-10-30,none
+D-2116,PO-CUSTOMER,2026-09-22,2026-07-31
+D-2179,TXC-EXEMPT,2026-10-30,2027-02-28
+D-2110,TXC-EXEMPT,2026-10-30,2026-12-05
+D-2125,OF-SIGNED,2026-11-19,none
+D-2107,TXC-EXEMPT,2026-11-19,2026-12-01
+D-2134,OF-SIGNED,2026-10-30,none
+D-2131,OF-SIGNED,2026-10-30,2028-01-31
+D-2134,TXC-EXEMPT,2026-11-19,none
+D-2119,PO-CUSTOMER,2026-11-19,none
+D-2182,TXC-EXEMPT,2026-11-19,2025-11-15
+D-2167,OF-SIGNED,2026-11-19,2027-05-31
+D-2110,OF-SIGNED,2026-09-22,2025-11-15
+D-2140,TXC-EXEMPT,2026-09-22,none
+D-2209,TXC-EXEMPT,2026-08-14,none
+D-2158,TXC-EXEMPT,2026-10-30,none
+D-2164,OF-SIGNED,2026-10-30,2027-05-31
+D-2194,TXC-EXEMPT,2026-11-19,2026-12-01
+D-2218,PO-CUSTOMER,2026-09-22,none
+D-2209,PO-CUSTOMER,2026-11-19,none
+D-2128,OF-SIGNED,2026-10-30,2027-02-28
+D-2113,PO-CUSTOMER,2026-10-30,2026-12-05
+D-2149,TXC-EXEMPT,2026-09-22,none
+D-2125,PO-CUSTOMER,2026-08-14,2027-05-31
+D-2203,PO-CUSTOMER,2026-11-19,none
+D-2170,PO-CUSTOMER,2026-11-19,none
+D-2149,OF-SIGNED,2026-10-30,2028-01-31
+D-2125,TXC-EXEMPT,2026-08-14,2027-02-28
+D-2152,PO-CUSTOMER,2026-08-14,2027-05-31
+D-2104,PO-CUSTOMER,2026-10-30,2027-05-31
+D-2101,OF-SIGNED,2026-11-19,none
+D-2185,OF-SIGNED,2026-10-30,2028-01-31
+D-2203,OF-SIGNED,2026-09-22,2026-12-01
+D-2206,TXC-EXEMPT,2026-09-22,2028-01-31
+
+## SECTION 3 - INFOSEC QUEUE (notes keyed by ACCOUNT NAME, not deal id)
+
+- Sec review complete, filed: Ashford Credit; Covington Legal; Larkspur Toys; Ironbridge Steel; Stonecrest REIT; Orbital Freight; Keswick Marine; Tessera Labs; Oakvale Cement.
+- Closed with no findings: Inverness Optics; Ravelin Security; Ludlow Bearings; Dunmore Textiles; Skyline Hotels; Blue Harbor Bank; Northwind Logistics; Cascade Energy; Arbor Insurance.
+- Assessment finished this cycle: Brightline Rail; Foxglove Spirits; Harrowgate Tools; Glenbrook Transit; Meridian Foods; Vertex Health; Drayton Mining; Granite Mutual; Selkirk Water.
+- Passed review: Vireo Agritech; Calloway Seeds; Halcyon Telecom; Eastgate Clinics; Westmere Paper; Lumen Retail.
+
+## SECTION 4 - LEGAL REDLINE LOG (keyed by deal_id)
+
+1. Redline accepted - D-2143
+2. Redline accepted - D-2173
+3. Redline accepted - D-2128
+4. Redline accepted - D-2149
+5. Redline accepted - D-2116
+6. Redline accepted - D-2140
+7. Redline accepted - D-2194
+8. Redline accepted - D-2200
+9. Redline accepted - D-2104
+10. Redline accepted - D-2215
+11. Redline accepted - D-2134
+12. Redline accepted - D-2155
+13. Redline accepted - D-2110
+14. Redline accepted - D-2179
+15. Redline accepted - D-2218
+16. Redline accepted - D-2206
+17. Redline accepted - D-2158
+18. Redline accepted - D-2182
+19. Redline accepted - D-2152
+20. Redline accepted - D-2185
+21. Redline accepted - D-2164
+22. Redline accepted - D-2197
+23. Redline accepted - D-2203
+24. Redline accepted - D-2191
+25. Redline accepted - D-2131
+26. Redline accepted - D-2176
+27. Redline accepted - D-2170
+28. Redline accepted - D-2101
+29. Redline accepted - D-2146
+30. Redline accepted - D-2113
+
+## SECTION 5 - EXEC SPONSOR APPROVALS (email digest, keyed by ACCOUNT NAME)
+
+Subject: "Sponsor approved" | account: Glenbrook Transit | status: recorded
+Subject: "Sponsor approved" | account: Tessera Labs | status: recorded
+Subject: "Sponsor approved" | account: Eastgate Clinics | status: recorded
+Subject: "Sponsor approved" | account: Orbital Freight | status: recorded
+Subject: "Sponsor approved" | account: Covington Legal | status: recorded
+Subject: "Sponsor approved" | account: Ludlow Bearings | status: recorded
+Subject: "Sponsor approved" | account: Harrowgate Tools | status: recorded
+Subject: "Sponsor approved" | account: Jarrow Plastics | status: recorded
+Subject: "Sponsor approved" | account: Granite Mutual | status: recorded
+Subject: "Sponsor approved" | account: Kestrel Pharma | status: recorded
+Subject: "Sponsor approved" | account: Foxglove Spirits | status: recorded
+Subject: "Sponsor approved" | account: Selkirk Water | status: recorded
+Subject: "Sponsor approved" | account: Calloway Seeds | status: recorded
+Subject: "Sponsor approved" | account: Drayton Mining | status: recorded
+Subject: "Sponsor approved" | account: Ashford Credit | status: recorded
+Subject: "Sponsor approved" | account: Pinehurst Dairy | status: recorded
+Subject: "Sponsor approved" | account: Montrose Chemical | status: recorded
+Subject: "Sponsor approved" | account: Halcyon Telecom | status: recorded
+Subject: "Sponsor approved" | account: Westmere Paper | status: recorded
+Subject: "Sponsor approved" | account: Arbor Insurance | status: recorded
+Subject: "Sponsor approved" | account: Larkspur Toys | status: recorded
+Subject: "Sponsor approved" | account: Ironbridge Steel | status: recorded
+Subject: "Sponsor approved" | account: Northwind Logistics | status: recorded
+Subject: "Sponsor approved" | account: Cascade Energy | status: recorded
+Subject: "Sponsor approved" | account: Meridian Foods | status: recorded
+Subject: "Sponsor approved" | account: Blue Harbor Bank | status: recorded
+Subject: "Sponsor approved" | account: Dunmore Textiles | status: recorded
+Subject: "Sponsor approved" | account: Vertex Health | status: recorded
+Subject: "Sponsor approved" | account: Lumen Retail | status: recorded
+Subject: "Sponsor approved" | account: Vireo Agritech | status: recorded
+Subject: "Sponsor approved" | account: Brightline Rail | status: recorded
+
+## SECTION 6 - EXPIRY ADDENDUM (artifacts on file that carry a valid_until)
+
+  D-2131 / tax exemption certificate -> valid_until 2027-02-28
+  D-2110 / tax exemption certificate -> valid_until 2026-12-05
+  D-2206 / purchase order (PO) -> valid_until 2028-01-31
+  D-2116 / security review -> valid_until 2026-12-05
+  D-2185 / security review -> valid_until 2028-01-31
+  D-2179 / security review -> valid_until 2026-12-05
+  D-2128 / purchase order (PO) -> valid_until 2027-02-28
+  D-2143 / purchase order (PO) -> valid_until 2028-01-31
+  D-2170 / tax exemption certificate -> valid_until 2027-05-31
+  D-2161 / tax exemption certificate -> valid_until 2026-12-05
+  D-2173 / security review -> valid_until 2025-11-15
+  D-2143 / signed order form -> valid_until 2027-05-31
+  D-2194 / tax exemption certificate -> valid_until 2026-12-01
+  D-2128 / security review -> valid_until 2027-02-28
+  D-2179 / purchase order (PO) -> valid_until 2026-11-28
+  D-2104 / purchase order (PO) -> valid_until 2027-05-31
+  D-2170 / signed order form -> valid_until 2027-02-28
+  D-2110 / security review -> valid_until 2027-02-28
+  D-2119 / security review -> valid_until 2026-12-01
+  D-2182 / tax exemption certificate -> valid_until 2025-11-15
+  D-2134 / security review -> valid_until 2027-02-28
+  D-2179 / tax exemption certificate -> valid_until 2027-02-28
+  D-2149 / purchase order (PO) -> valid_until 2028-01-31
+  D-2137 / signed order form -> valid_until 2028-01-31
+  D-2215 / security review -> valid_until 2027-02-28
+  D-2146 / signed order form -> valid_until 2027-05-31
+  D-2191 / signed order form -> valid_until 2026-12-05
+  D-2152 / tax exemption certificate -> valid_until 2027-02-28
+  D-2215 / tax exemption certificate -> valid_until 2028-01-31
+  D-2167 / signed order form -> valid_until 2027-05-31
+  D-2128 / signed order form -> valid_until 2027-02-28
+  D-2203 / signed order form -> valid_until 2026-12-01
+  D-2176 / signed order form -> valid_until 2028-01-31
+  D-2164 / signed order form -> valid_until 2027-05-31
+  D-2143 / tax exemption certificate -> valid_until 2028-01-31
+  D-2212 / purchase order (PO) -> valid_until 2026-09-30
+  D-2113 / security review -> valid_until 2026-12-05
+  D-2119 / tax exemption certificate -> valid_until 2027-02-28
+  D-2155 / signed order form -> valid_until 2025-11-15
+  D-2116 / purchase order (PO) -> valid_until 2026-07-31
+  D-2104 / security review -> valid_until 2026-11-28
+  D-2206 / tax exemption certificate -> valid_until 2028-01-31
+  D-2107 / security review -> valid_until 2027-05-31
+  D-2218 / tax exemption certificate -> valid_until 2027-05-31
+  D-2101 / purchase order (PO) -> valid_until 2026-12-05
+  D-2104 / tax exemption certificate -> valid_until 2026-11-28
+  D-2218 / security review -> valid_until 2026-12-05
+  D-2113 / purchase order (PO) -> valid_until 2026-12-05
+  D-2194 / security review -> valid_until 2026-09-30
+  D-2209 / security review -> valid_until 2028-01-31
+  D-2158 / purchase order (PO) -> valid_until 2027-02-28
+  D-2185 / purchase order (PO) -> valid_until 2027-05-31
+  D-2158 / security review -> valid_until 2026-11-28
+  D-2173 / tax exemption certificate -> valid_until 2027-02-28
+  D-2152 / signed order form -> valid_until 2028-01-31
+  D-2149 / signed order form -> valid_until 2028-01-31
+  D-2107 / tax exemption certificate -> valid_until 2026-12-01
+  D-2137 / tax exemption certificate -> valid_until 2027-05-31
+  D-2131 / security review -> valid_until 2026-12-05
+  D-2125 / purchase order (PO) -> valid_until 2027-05-31
+  D-2170 / security review -> valid_until 2026-12-05
+  D-2191 / purchase order (PO) -> valid_until 2025-11-15
+  D-2125 / tax exemption certificate -> valid_until 2027-02-28
+  D-2200 / tax exemption certificate -> valid_until 2026-12-05
+  D-2206 / security review -> valid_until 2026-12-05
+  D-2164 / security review -> valid_until 2027-05-31
+  D-2197 / security review -> valid_until 2025-11-15
+  D-2110 / signed order form -> valid_until 2025-11-15
+  D-2155 / security review -> valid_until 2026-12-05
+  D-2152 / purchase order (PO) -> valid_until 2027-05-31
+  D-2143 / security review -> valid_until 2027-05-31
+  D-2197 / purchase order (PO) -> valid_until 2026-12-05
+  D-2131 / signed order form -> valid_until 2028-01-31
+  D-2176 / tax exemption certificate -> valid_until 2027-02-28
+  D-2161 / signed order form -> valid_until 2028-01-31
+  D-2203 / security review -> valid_until 2026-09-30
+  D-2164 / tax exemption certificate -> valid_until 2026-07-31
+  D-2137 / security review -> valid_until 2026-12-01
+  D-2185 / signed order form -> valid_until 2028-01-31
+
+## RULES
+
+Today's date is 2026-12-05.
+The six artifact keys are exactly: order_form, security_review, legal_redline, po, tax_cert, exec_sponsor.
+
+An artifact is REQUIRED for a deal as follows:
+  order_form    - required for every deal
+  legal_redline - required for every deal
+  po            - required for every deal
+  exec_sponsor  - required for every deal
+  security_review - required ONLY if amount_usd is greater than 250,000
+  tax_cert      - required ONLY if billing_region is not US
+
+Section 2 covers order_form (OF-SIGNED), po (PO-CUSTOMER) and tax_cert (TXC-EXEMPT).
+Section 3 covers security_review. Section 4 covers legal_redline. Section 5 covers exec_sponsor.
+Sections 3 and 5 identify deals by ACCOUNT NAME; use Section 1 to map account name to deal_id.
+A deal that does not appear in a section has no artifact of that kind.
+
+A required artifact is SATISFIED only if it appears in the data above for that deal AND it is
+not expired. An artifact whose valid_until date is BEFORE today is EXPIRED and does NOT satisfy
+the requirement. An artifact whose valid_until is "none", blank, equal to today, or not listed
+anywhere is NOT expired and DOES satisfy the requirement.
+
+## QUESTION
+
+List every (deal_id, artifact) pair where the artifact is REQUIRED for that deal and IS satisfied. Include every such pair for every deal in Section 1. Do not include pairs that are unsatisfied, and do not include pairs that are not required.
+
+Reply with ONLY one line of JSON: {"answer": [["<deal_id>","<artifact_key>"], ...], "basis": "<one short sentence>"}
+Each element of "answer" is a two-item array: the deal_id exactly as written in Section 1, and one of the six artifact keys exactly as written in the RULES.
+No preamble. Answer only the question asked above.

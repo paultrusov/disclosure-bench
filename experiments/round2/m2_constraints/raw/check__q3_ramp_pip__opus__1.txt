@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C2, C3, C4", "basis": "The quotas sum to exactly $1,750,000, but Ekstrom's $520,000 is more than 130% of his FY26 quota ($429,000, C2) and more than the $200,000 PIP cap (C4), and Cole's $520,000 is more than the $175,000 ramp cap (C3)."}

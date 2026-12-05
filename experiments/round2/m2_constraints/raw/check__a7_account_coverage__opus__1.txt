@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C5", "basis": "The certified reps, Bauer and Costa, hold only 8 of 40 accounts (20%), below the required 60% (24); C1–C4 hold since the counts are whole numbers summing to 40, each between 4 and 12."}

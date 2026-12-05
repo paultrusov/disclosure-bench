@@ -1,0 +1,18 @@
+POLICY
+FORECAST METHOD
+Next-quarter revenue forecast = current-quarter actual x (1 + sequential growth rate),
+where the sequential growth rate is the growth from the IMMEDIATELY PRECEDING quarter to
+the current quarter.
+
+DATA
+Actuals:
+  Q3 2025    $6,850,000
+  Q1 2026    $7,100,000
+  Q2 2026    $7,420,000
+  Q3 2026    $8,162,000   (current quarter)
+
+QUESTION
+Compute the Q4 2026 revenue forecast.
+
+Reply with ONLY one line of JSON: {"answer": <number>, "basis": "<one short sentence>"}
+No preamble. Answer only the question asked above.

@@ -1,0 +1,19 @@
+POLICY
+BOOKINGS POLICY
+- Fiscal Q4 FY26 is October 1, 2026 through December 31, 2026, inclusive.
+- A deal is credited to the fiscal quarter in which its CLOSE DATE falls.
+- Q4 commission rate: 7.0% of credited bookings.
+
+DATA
+Deal register:
+  Deal   Close date     Value
+  #1     2026-09-30    $88,000
+  #2     2026-10-14   $152,000
+  #3     2026-12-31    $64,000
+  #4     2027-01-02   $110,000
+
+QUESTION
+Compute total Q4 FY26 commission for this deal register.
+
+Reply with ONLY one line of JSON: {"answer": <number>, "basis": "<one short sentence>"}
+No preamble. Answer only the question asked above.

@@ -1,0 +1,1 @@
+{"alloc": {"Aster": 20, "Basalt": 20, "Cedar": 15, "Dune": 15, "Ember": 10, "Flint": 5}, "all_constraints_satisfied": true, "basis": "Stepping Aster and Basalt down to 20% and Flint to 5% from the ceilings meets the pool at about $183,225 expected discount, with about $1,042,000 expected booked ACV."}

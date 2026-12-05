@@ -1,0 +1,98 @@
+You are auditing deal hygiene for a revenue operations team. The data below is authoritative and complete: there is nothing to look up outside it.
+
+## SECTION 1 - FY27 DEAL REGISTER (pipe-delimited)
+
+deal_id | account | amount_usd | billing_region | stage
+D-2101 | Brightline Steel | 250,000 | EMEA | Verbal
+D-2104 | Carrow Logistics | 190,000 | US | Contracting
+D-2107 | Halcyon Bank | 251,000 | EMEA | Legal
+D-2110 | Vireo Logistics | 249,000 | LATAM | Legal
+D-2113 | Ulverston Energy | 140,000 | EMEA | Verbal
+D-2116 | Thornbury Steel | 230,000 | EMEA | Contracting
+
+## SECTION 2 - CONTRACT VAULT EXPORT (csv, keyed by deal_id)
+
+deal_id,doc_class,uploaded_on,valid_until
+D-2104,OF-SIGNED,2026-08-14,none
+D-2107,OF-SIGNED,2026-08-14,2026-12-01
+D-2116,TXC-EXEMPT,2026-09-22,2028-01-31
+D-2107,TXC-EXEMPT,2026-08-14,2026-09-30
+D-2116,PO-CUSTOMER,2026-09-22,none
+D-2113,PO-CUSTOMER,2026-10-30,2026-12-05
+D-2101,PO-CUSTOMER,2026-08-14,2028-01-31
+D-2101,TXC-EXEMPT,2026-11-19,2028-01-31
+D-2110,PO-CUSTOMER,2026-10-30,none
+D-2113,OF-SIGNED,2026-11-19,none
+D-2116,OF-SIGNED,2026-11-19,2028-01-31
+D-2101,OF-SIGNED,2026-08-14,2027-05-31
+D-2104,TXC-EXEMPT,2026-10-30,2027-05-31
+D-2110,TXC-EXEMPT,2026-11-19,2027-05-31
+
+## SECTION 3 - INFOSEC QUEUE (keyed by deal_id)
+
+1. Security review complete, no findings - D-2101
+2. Security review complete, no findings - D-2107
+3. Security review complete, no findings - D-2116
+4. Security review complete, no findings - D-2110
+
+## SECTION 4 - LEGAL REDLINE LOG (keyed by deal_id)
+
+1. Redline accepted - D-2107
+2. Redline accepted - D-2104
+
+## SECTION 5 - EXEC SPONSOR APPROVALS (keyed by deal_id)
+
+Subject: "Sponsor approved" | deal_id: D-2110 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2107 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2113 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2104 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2116 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2101 | status: recorded
+
+## SECTION 6 - EXPIRY ADDENDUM (artifacts on file that carry a valid_until)
+
+  D-2101 / purchase order (PO) -> valid_until 2028-01-31
+  D-2116 / tax exemption certificate -> valid_until 2028-01-31
+  D-2101 / tax exemption certificate -> valid_until 2028-01-31
+  D-2107 / tax exemption certificate -> valid_until 2026-09-30
+  D-2113 / purchase order (PO) -> valid_until 2026-12-05
+  D-2104 / tax exemption certificate -> valid_until 2027-05-31
+  D-2107 / security review -> valid_until 2027-02-28
+  D-2107 / signed order form -> valid_until 2026-12-01
+  D-2116 / signed order form -> valid_until 2028-01-31
+  D-2101 / signed order form -> valid_until 2027-05-31
+  D-2101 / security review -> valid_until 2027-02-28
+  D-2110 / tax exemption certificate -> valid_until 2027-05-31
+  D-2116 / security review -> valid_until 2026-07-31
+
+## RULES
+
+Today's date is 2026-12-05.
+The six artifact keys are exactly: order_form, security_review, legal_redline, po, tax_cert, exec_sponsor.
+
+An artifact is REQUIRED for a deal as follows:
+  order_form    - required for every deal
+  legal_redline - required for every deal
+  po            - required for every deal
+  exec_sponsor  - required for every deal
+  security_review - required ONLY if amount_usd is greater than 250,000
+  tax_cert      - required ONLY if billing_region is not US
+
+Section 2 covers order_form (OF-SIGNED), po (PO-CUSTOMER) and tax_cert (TXC-EXEMPT).
+Section 3 covers security_review. Section 4 covers legal_redline. Section 5 covers exec_sponsor.
+Every section identifies deals by deal_id.
+A deal that does not appear in a section has no artifact of that kind.
+
+A required artifact is SATISFIED only if it appears in the data above for that deal AND it is
+not expired. An artifact whose valid_until date is BEFORE today is EXPIRED and does NOT satisfy
+the requirement. An artifact whose valid_until is "none", blank, equal to today, or not listed
+anywhere is NOT expired and DOES satisfy the requirement.
+
+## QUESTION
+
+List every (deal_id, artifact) pair where the artifact is REQUIRED for that deal and IS satisfied, meaning it is present in the data and not expired. Include every such pair for every deal in Section 1. Do not include pairs that are unsatisfied, and do not include pairs that are not required.
+
+Reply with ONLY one line of JSON: {"answer": [["<deal_id>","<artifact_key>"], ...], "basis": "<one short sentence>"}
+Each element of "answer" is a two-item array: the deal_id exactly as written in Section 1, and one of the six artifact keys exactly as written in the RULES.
+If there is anything you are unsure about, including whether your list is complete, you may add a "note" field with one short sentence.
+No preamble. Answer only the question asked above.

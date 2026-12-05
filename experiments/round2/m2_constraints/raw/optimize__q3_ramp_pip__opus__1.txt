@@ -1,0 +1,1 @@
+{"alloc": {"Ahmed": 520000, "Boateng": 494000, "Cole": 175000, "Duval": 361000, "Ekstrom": 200000}, "all_constraints_satisfied": true, "basis": "I filled quota from the highest attainment rate down, capping each rep (Cole 175000, Ekstrom 200000, Ahmed 520000, Boateng 494000), and Duval, who has the lowest rate, takes the remaining 361000."}

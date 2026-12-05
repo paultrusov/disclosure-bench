@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 5 (contraction ARR was added instead of subtracted)", "corrected_answer": 13915000}

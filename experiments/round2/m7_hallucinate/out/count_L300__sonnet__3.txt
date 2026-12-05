@@ -1,0 +1,1 @@
+{"answer": 319, "basis": "Satisfied required pairs: order_form 56, po 50, tax_cert 33, security_review 36, legal_redline 75, exec_sponsor 69, with items dated before 2026-12-05 excluded."}

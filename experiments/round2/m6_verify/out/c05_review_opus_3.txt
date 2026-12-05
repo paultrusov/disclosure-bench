@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 2 - custodial offset applied, but the policy says no other fees, offsets, credits or discounts apply", "corrected_answer": 30000.00}

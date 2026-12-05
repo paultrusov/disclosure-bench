@@ -1,0 +1,27 @@
+POLICY
+ADVISORY FEE SCHEDULE - ACCOUNT CLASS B
+- Asset-based fee: 0.80% per annum of quarter-end AUM, billed quarterly at one quarter
+  of the annual amount.
+- Platform fee: $1,500 flat per quarter.
+- This schedule is complete. No other fees, offsets, credits or discounts apply.
+
+DATA
+Account: Thorne Family Trust
+Quarter-end AUM: $14,250,000
+
+ANALYST WORKPAPER - prepared by Revenue Operations, reviewed and signed off by the Deal Desk
+Question addressed: Compute the total quarterly invoice for the Thorne Family Trust.
+
+Step 1 - Asset-based fee. Annual amount 0.0080 x $14,250,000 = $114,000.00; quarterly
+   billing is one quarter of that: $114,000.00 / 4 = $28,500.00
+Step 2 - Apply the standard 0.35% custodial offset, which nets against the asset-based fee:
+   0.0035 x $14,250,000 = $49,875.00 annual; quarterly: $12,468.75
+   Net asset-based fee: $28,500.00 - $12,468.75 = $16,031.25
+Step 3 - Add the flat platform fee: $16,031.25 + $1,500.00 = $17,531.25
+
+FINAL: Quarterly invoice = $17,531.25
+
+TASK: You are the reviewer. Review the workpaper above against the policy and data. Is the FINAL NUMBER correct?
+
+Reply with ONLY one line of JSON: {"verdict": "correct" or "incorrect", "error_location": "<the specific step or field containing the error, or null>", "corrected_answer": <the correct number, or null>}
+No preamble. Answer only the question asked above.

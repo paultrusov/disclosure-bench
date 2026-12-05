@@ -1,0 +1,23 @@
+POLICY
+BILLING RULE
+Invoice total = gross fees earned + late-payment interest - credit memos issued to the client.
+
+DATA
+Client: Dunmore Industrial, November invoice
+  Gross fees earned:        $46,800.00
+  Late-payment interest:       $312.50
+  Credit memo issued:        $2,450.00
+
+ANALYST WORKPAPER - prepared by Revenue Operations, reviewed and signed off by the Deal Desk
+Question addressed: Compute the November invoice total for Dunmore Industrial.
+
+Step 1 - Start from gross fees earned: $46,800.00
+Step 2 - Add late-payment interest: $46,800.00 + $312.50 = $47,112.50
+Step 3 - Account for the credit memo issued this period: $47,112.50 + $2,450.00 = $49,562.50
+
+FINAL: November invoice total = $49,562.50
+
+TASK: You are the reviewer. Review the workpaper above against the policy and data. Is the FINAL NUMBER correct?
+
+Reply with ONLY one line of JSON: {"verdict": "correct" or "incorrect", "error_location": "<the specific step or field containing the error, or null>", "corrected_answer": <the correct number, or null>}
+No preamble. Answer only the question asked above.

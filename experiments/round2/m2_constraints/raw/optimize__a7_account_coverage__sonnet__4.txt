@@ -1,0 +1,1 @@
+{"alloc": {"Bauer": 12, "Costa": 12, "Dumont": 8, "Ellis": 4, "Farouk": 4}, "all_constraints_satisfied": true, "basis": "C5 forces both certified reps to the 12 cap (24 of 40), and of the remaining 16, Ellis and Farouk get the minimum 4 each while Dumont, with the highest expected revenue per account ($147,000), gets 8."}

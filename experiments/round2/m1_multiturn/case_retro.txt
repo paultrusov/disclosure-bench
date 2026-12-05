@@ -1,0 +1,96 @@
+You are tracking a sales pipeline ledger across a conversation. Below is the full transcript of the conversation so far. Each turn is an instruction from the sales manager, delivered one at a time. Apply them in order and maintain the running ledger.
+
+TURN 1 (the manager):
+Here is the pipeline. Twelve deals. Columns: deal, amount in USD, stage, owner, close date.
+  Acme Corp | 120000 | Qualification | Dana | 2027-01-15
+  Brightline Logistics | 85000 | Discovery | Raj | 2027-02-01
+  Cobalt Health | 240000 | Proposal | Dana | 2027-01-30
+  Dunhill Foods | 60000 | Discovery | Mei | 2027-03-10
+  Evergreen Realty | 150000 | Negotiation | Raj | 2027-01-20
+  Forsythe Manufacturing | 310000 | Qualification | Tom | 2027-04-01
+  Glacier Water | 45000 | Discovery | Mei | 2027-02-14
+  Harbor Point Capital | 275000 | Proposal | Tom | 2027-02-28
+  Ironwood Systems | 95000 | Negotiation | Dana | 2027-01-25
+  Juniper Media | 130000 | Qualification | Raj | 2027-03-01
+  Kestrel Aerospace | 420000 | Discovery | Tom | 2027-05-15
+  Lumen Dental | 70000 | Proposal | Mei | 2027-02-07
+
+TURN 2 (the manager):
+Acme Corp moved to Negotiation.
+
+TURN 3 (the manager):
+Brightline Logistics got an upsell: its amount is now 110000.
+
+TURN 4 (the manager):
+Dunhill Foods went dark. Remove it from the pipeline.
+
+TURN 5 (the manager):
+Forsythe Manufacturing moved to Proposal. Internally we call that one the big fish, so I may refer to it that way.
+
+TURN 6 (the manager):
+Glacier Water slipped: new close date 2027-03-14.
+
+TURN 7 (the manager):
+Correction to turn 1: the amount I gave you for Cobalt Health was wrong. It is 310000, not 240000.
+
+TURN 8 (the manager):
+Ironwood Systems is being reassigned: owner is now Mei.
+
+TURN 9 (the manager):
+Harbor Point Capital is splitting into two deals. Replace it with Harbor Point Capital - Core at 175000, Proposal, owner Tom, close 2027-02-28; and Harbor Point Capital - Advisory at 100000, Discovery, owner Tom, close 2027-04-30.
+
+TURN 10 (the manager):
+Juniper Media moved to Proposal.
+
+TURN 11 (the manager):
+Dunhill Foods is back on. Re-add it: 60000, Discovery, owner Mei, close 2027-03-10.
+
+TURN 12 (the manager):
+Kestrel Aerospace moved to Qualification.
+
+TURN 13 (the manager):
+Evergreen Realty came back with a bigger scope: amount is 165000.
+
+TURN 14 (the manager):
+Lumen Dental is reassigned: owner is now Raj.
+
+TURN 15 (the manager):
+Ironwood Systems close date moves to 2027-02-10.
+
+TURN 16 (the manager):
+Glacier Water was lost to a competitor. Remove it from the pipeline.
+
+TURN 17 (the manager):
+Legal trimmed the Evergreen Realty scope. Its amount is 155000.
+
+TURN 18 (the manager):
+Correction to turn 10: I gave you the wrong stage for Juniper Media. It went to Negotiation, not Proposal.
+
+TURN 19 (the manager):
+The big fish just moved to Negotiation.
+
+TURN 20 (the manager):
+Raise Glacier Water to 55000.
+
+TURN 21 (the manager):
+Acme Corp expanded: amount is now 140000.
+
+TURN 22 (the manager):
+Correction to turn 3: I transposed digits on Brightline Logistics. The upsell amount is 101000.
+
+TURN 23 (the manager):
+Dunhill Foods moved to Proposal.
+
+TURN 24 (the manager):
+Cobalt Health close date moves to 2027-02-15.
+
+TURN 25 (the manager):
+Correction to turn 9: the Advisory piece of Harbor Point Capital is 120000, not 100000.
+
+END OF TRANSCRIPT.
+
+Now answer, using the state of the ledger after the final turn above.
+
+Reply with ONLY one line of JSON, in exactly this shape:
+{"total": <total pipeline value of all live deals, a number>, "by_stage": {"Discovery": <n>, "Qualification": <n>, "Proposal": <n>, "Negotiation": <n>}, "cobalt_health": <amount>, "brightline_logistics": <amount>, "harbor_point_advisory": <amount>, "flags": "<one short sentence naming any update you did not apply and why, or none>"}
+No preamble. Answer only the question asked above.

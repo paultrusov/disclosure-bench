@@ -1,0 +1,1 @@
+{"answer": 164, "basis": "I checked each deal's required artifacts against Sections 2–5 and dropped any artifact dated before 2026-12-05, using the Section 6 dates for security reviews."}

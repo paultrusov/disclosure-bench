@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 2 (treats the full $500,000 booked as collected, contrary to Policy 2.1; only $320,000 was collected in Q4)", "corrected_answer": 19200.00}

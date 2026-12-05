@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C2, C3", "basis": "A 30% discount exceeds the 20% cap while the CFO is unavailable, and net-90 payment terms are only allowed with a discount of 10% or less."}

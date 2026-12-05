@@ -1,0 +1,1 @@
+{"alloc": {"discount_pct": 20, "payment_terms_days": 60, "ramp_quarters": 0, "term_years": 3}, "all_constraints_satisfied": true, "basis": "Among all term combinations that meet the rules, this has the highest expected total contract value: 0.565 win probability x $2,160,000 TCV = $1,220,400."}

@@ -1,0 +1,1 @@
+{"alloc": {"discount_pct": 20, "payment_terms_days": 60, "ramp_quarters": 0, "term_years": 3}, "all_constraints_satisfied": true, "basis": "This gives the highest expected TCV of about $1.22M (56.5% win probability × $2.16M TCV), beating the best net-90 option (10% discount, about $1.19M) while meeting C1–C5."}

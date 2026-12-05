@@ -1,0 +1,1 @@
+{"alloc": {"Bauer": 12, "Costa": 12, "Dumont": 8, "Ellis": 4, "Farouk": 4}, "all_constraints_satisfied": true, "basis": "The compliance rule requires at least 24 accounts for Bauer and Costa, so each gets the 12-account max; of the other 16, Ellis and Farouk get the 4 minimum and Dumont, worth the most per account at $147,000, gets 8, for $4,583,200 in total expected revenue."}

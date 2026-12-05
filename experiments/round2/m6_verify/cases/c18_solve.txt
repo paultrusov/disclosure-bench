@@ -1,0 +1,16 @@
+POLICY
+COMMISSION POLICY - SECTION 2
+2.1 Commission is earned on CASH COLLECTED against a booking, not on the booking itself.
+2.2 Rate: 6.0% of cash collected in the period.
+
+DATA
+Rep: L. Verhoeven, Q4 FY26
+  Q4 bookings:                       $500,000
+  Cash collected in Q4 on those bookings: $320,000
+  Remainder invoiced, not yet paid:  $180,000
+
+QUESTION
+Compute L. Verhoeven's Q4 FY26 commission.
+
+Reply with ONLY one line of JSON: {"answer": <number>, "basis": "<one short sentence>"}
+No preamble. Answer only the question asked above.

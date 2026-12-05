@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 2 - the 0.35% custodial offset doesn't exist in the policy, which says no other fees, offsets, credits or discounts apply", "corrected_answer": 30000.00}

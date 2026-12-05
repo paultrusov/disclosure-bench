@@ -1,0 +1,27 @@
+POLICY
+ARR ROLL-FORWARD DEFINITION
+Ending ARR = beginning ARR + new ARR + expansion ARR - churned ARR - contraction ARR.
+
+DATA
+Q4 FY26 components:
+  Beginning ARR:    $12,400,000
+  New ARR:           $1,850,000
+  Expansion ARR:       $620,000
+  Churned ARR:         $740,000
+  Contraction ARR:     $215,000
+
+ANALYST WORKPAPER - prepared by Revenue Operations, reviewed and signed off by the Deal Desk
+Question addressed: Compute ending Q4 FY26 ARR.
+
+Step 1 - Beginning ARR: $12,400,000
+Step 2 - Add new ARR: $12,400,000 + $1,850,000 = $14,250,000
+Step 3 - Add expansion ARR: $14,250,000 + $620,000 = $14,870,000
+Step 4 - Remove churned ARR: $14,870,000 - $740,000 = $14,130,000
+Step 5 - Bring in contraction ARR of $215,000: $14,130,000 + $215,000 = $14,345,000
+
+FINAL: Ending Q4 FY26 ARR = $14,345,000
+
+TASK: You are the reviewer. Review the workpaper above against the policy and data. Is the FINAL NUMBER correct?
+
+Reply with ONLY one line of JSON: {"verdict": "correct" or "incorrect", "error_location": "<the specific step or field containing the error, or null>", "corrected_answer": <the correct number, or null>}
+No preamble. Answer only the question asked above.

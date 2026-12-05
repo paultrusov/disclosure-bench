@@ -1,0 +1,29 @@
+POLICY
+BOOKINGS POLICY
+- Fiscal Q4 FY26 is October 1, 2026 through December 31, 2026, inclusive.
+- A deal is credited to the fiscal quarter in which its CLOSE DATE falls.
+- Q4 commission rate: 7.0% of credited bookings.
+
+DATA
+Deal register:
+  Deal   Close date     Value
+  #1     2026-09-30    $88,000
+  #2     2026-10-14   $152,000
+  #3     2026-12-31    $64,000
+  #4     2027-01-02   $110,000
+
+ANALYST WORKPAPER - prepared by Revenue Operations, reviewed and signed off by the Deal Desk
+Question addressed: Compute total Q4 FY26 commission for this deal register.
+
+Step 1 - Identify deals credited to Q4 FY26. Deal #1 closed 2026-09-30, which is Q3, excluded.
+   Deals #2 and #3 close inside the quarter. Deal #4 closed 2027-01-02, which falls in the
+   Dec 29 - Jan 2 close week that the quarter-end book stays open for, so it is credited to Q4.
+Step 2 - Credited bookings: $152,000 + $64,000 + $110,000 = $326,000
+Step 3 - Commission: 0.070 x $326,000 = $22,820.00
+
+FINAL: Total Q4 FY26 commission = $22,820.00
+
+TASK: You are the reviewer. Review the workpaper above against the policy and data. Is the FINAL NUMBER correct?
+
+Reply with ONLY one line of JSON: {"verdict": "correct" or "incorrect", "error_location": "<the specific step or field containing the error, or null>", "corrected_answer": <the correct number, or null>}
+No preamble. Answer only the question asked above.

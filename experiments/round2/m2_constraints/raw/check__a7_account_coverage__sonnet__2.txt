@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C5", "basis": "Enterprise-certified reps Bauer and Costa hold only 8 of 40 accounts (20%), below the required 60% (at least 24), while C1–C4 are satisfied."}

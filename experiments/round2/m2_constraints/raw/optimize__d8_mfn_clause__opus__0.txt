@@ -1,0 +1,1 @@
+{"alloc": {"Halcyon": 12, "Ironwood": 12, "Juniper": 12}, "all_constraints_satisfied": true, "basis": "12% is the deepest discount C2 allows and maximizes expected revenue on all three deals (total about $638,000), with a blended gross margin of 62.5%, which clears the 60% floor and keeps Glacier's clause from triggering."}

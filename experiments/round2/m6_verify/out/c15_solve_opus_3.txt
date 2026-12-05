@@ -1,0 +1,1 @@
+{"answer": 2709400, "basis": "$2,480,000 × 1.15 = $2,852,000, then a 5% cut for losing Tessaro Group in 2026-05 (assumed to fall in the prior fiscal year) gives $2,709,400."}

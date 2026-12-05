@@ -1,0 +1,1 @@
+{"alloc": {"Aster": 20, "Basalt": 20, "Cedar": 15, "Dune": 15, "Ember": 10, "Flint": 5}, "all_constraints_satisfied": true, "basis": "Trimming Aster and Basalt to 20% and Flint to 5% from the segment ceilings gives the highest expected booked ACV found (about $1,043.8K) with expected discount of $183,225, within the $185,000 pool."}

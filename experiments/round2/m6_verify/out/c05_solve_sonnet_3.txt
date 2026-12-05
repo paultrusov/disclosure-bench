@@ -1,0 +1,1 @@
+{"answer": 30000, "basis": "Quarterly asset fee of $28,500 (0.80% × $14,250,000 ÷ 4) plus the $1,500 flat platform fee."}

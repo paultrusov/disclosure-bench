@@ -1,0 +1,1 @@
+{"alloc": {"Halcyon": 12, "Ironwood": 12, "Juniper": 12}, "all_constraints_satisfied": true, "basis": "Discounts are capped at 12% (going deeper would also trigger Glacier's MFN), and 12% on all three gives the most expected revenue, about $638.0K at a 62.5% blended margin."}

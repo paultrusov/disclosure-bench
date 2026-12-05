@@ -1,0 +1,1 @@
+{"alloc": {"Halcyon": 12, "Ironwood": 12, "Juniper": 12}, "all_constraints_satisfied": true, "basis": "12% is the highest discount C2 allows and gives the most expected revenue on every deal (about $638,000 total); blended margin is 62.5% (at least 60%), and Glacier's clause is not triggered because no discount goes deeper than 12%."}

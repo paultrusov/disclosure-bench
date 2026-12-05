@@ -1,0 +1,1 @@
+{"alloc": {"Northwind": 20, "Orion": 10, "Perigee": 10, "Quasar": 10, "Redwood": 0}, "all_constraints_satisfied": true, "basis": "This mix gives the highest expected booked revenue found, $629,800, while keeping blended gross margin at about 62.1% (above the 62% floor) and the Redwood renewal within its 10% cap."}

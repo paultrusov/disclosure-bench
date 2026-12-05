@@ -1,0 +1,1 @@
+{"answer": 2405000, "basis": "West's prior-year revenue is $1,850,000 of the $4,000,000 total (46.25%), and 46.25% of $5,200,000 is $2,405,000."}

@@ -1,0 +1,1 @@
+{"answer": 14100.00, "basis": "The asset fee is 6,400,000 × 0.90% ÷ 4 = $14,400, plus the $900 admin fee makes $15,300, and the $1,200 prepaid credit brings it to $14,100."}

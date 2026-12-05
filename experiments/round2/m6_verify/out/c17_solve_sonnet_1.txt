@@ -1,0 +1,1 @@
+{"answer": 6386310, "basis": "Q3 actual of $5,886,000 grown by 8.5%, the simple average of the 8% (Q2) and 9% (Q3) sequential growth rates."}

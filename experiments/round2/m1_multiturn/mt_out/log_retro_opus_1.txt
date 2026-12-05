@@ -1,0 +1,1 @@
+FINAL: {"total": 2086000, "by_stage": {"Discovery": 2, "Qualification": 1, "Proposal": 4, "Negotiation": 5}, "cobalt_health": 310000, "brightline_logistics": 101000, "harbor_point_advisory": 120000, "flags": "I did not apply the request to raise Glacier Water to 55000 because the deal had already been removed as lost, and you never confirmed re-adding it."}

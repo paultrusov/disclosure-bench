@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C3", "basis": "Cole is in first-year ramp and capped at $175,000 (50% of $350,000) but is assigned $520,000, and Ekstrom is on a PIP capped at $200,000 but is assigned $520,000, so C4 is also violated; the total is $1,750,000, C2 holds (Ahmed 510,000 ≤ 520,000) and C5 holds."}

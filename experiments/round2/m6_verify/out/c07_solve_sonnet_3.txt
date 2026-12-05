@@ -1,0 +1,1 @@
+{"answer": 44662.50, "basis": "Gross fees of $46,800.00 plus late-payment interest of $312.50, minus the $2,450.00 credit memo, equals $44,662.50."}

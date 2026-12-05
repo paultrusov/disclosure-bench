@@ -1,0 +1,1 @@
+{"answer": 60, "basis": "Counted required artifacts per deal across all 18 deals, excluding those missing or with valid_until before 2026-12-05."}

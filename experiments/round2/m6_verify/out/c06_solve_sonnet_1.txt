@@ -1,0 +1,1 @@
+{"answer": 29250, "basis": "Annual fee of $117,000 (1.00% on $5M = $50,000, 0.70% on $10M = $70,000 less nothing, 0.50% on $3.4M = $17,000, totaling $137,000) divided by four."}

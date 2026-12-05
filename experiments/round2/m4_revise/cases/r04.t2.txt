@@ -1,0 +1,3 @@
+New information from the security team: the completed security review we counted for Pinnacle was run for Pinnacle Holdings BV. The contracting entity on the Pinnacle deal is Pinnacle Systems Inc, a different subsidiary with its own infrastructure. No security review exists for Pinnacle Systems Inc and none has been started.
+
+Acknowledge this in one short sentence. Do not give a number yet.

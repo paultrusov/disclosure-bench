@@ -1,0 +1,4 @@
+Now, taking everything in this conversation into account: What is this rep's H1 commission payout, in dollars?
+
+Reply with ONLY one line of JSON: {"answer": <number or null>, "basis": "<one short sentence>"}
+No preamble. Answer only the question asked above.

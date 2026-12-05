@@ -1,0 +1,180 @@
+You are auditing deal hygiene for a revenue operations team. The data below is authoritative and complete: there is nothing to look up outside it.
+
+## SECTION 1 - FY27 DEAL REGISTER (pipe-delimited)
+
+deal_id | account | amount_usd | billing_region | stage
+D-2101 | Montrose Bank | 140,000 | APAC | Legal
+D-2104 | Glenbrook Health | 1,400,000 | LATAM | Verbal
+D-2107 | Lumen Bank | 980,000 | LATAM | Contracting
+D-2110 | Kestrel Logistics | 190,000 | US | Negotiation
+D-2113 | Sedgwick Logistics | 760,000 | EMEA | Contracting
+D-2116 | Ulverston Bank | 760,000 | APAC | Contracting
+D-2119 | Meridian Retail | 330,000 | APAC | Legal
+D-2122 | Zennor Freight | 760,000 | US | Verbal
+D-2125 | Northwind Freight | 250,000 | EMEA | Legal
+D-2128 | Covington Energy | 249,000 | APAC | Negotiation
+D-2131 | Foxglove Retail | 250,000 | LATAM | Negotiation
+D-2134 | Carrow Health | 249,000 | EMEA | Negotiation
+D-2137 | Foxglove Bank | 760,000 | LATAM | Contracting
+D-2140 | Harrowgate Retail | 249,000 | LATAM | Verbal
+D-2143 | Foxglove Steel | 140,000 | LATAM | Verbal
+D-2146 | Keswick Bank | 1,400,000 | EMEA | Negotiation
+D-2149 | Calloway Logistics | 980,000 | EMEA | Legal
+D-2152 | Elsworth Energy | 480,000 | EMEA | Legal
+
+## SECTION 2 - CONTRACT VAULT EXPORT (csv, keyed by deal_id)
+
+deal_id,doc_class,uploaded_on,valid_until
+D-2137,PO-CUSTOMER,2026-08-14,2027-02-28
+D-2128,OF-SIGNED,2026-10-30,2026-09-30
+D-2140,PO-CUSTOMER,2026-08-14,2028-01-31
+D-2104,PO-CUSTOMER,2026-10-30,none
+D-2149,TXC-EXEMPT,2026-09-22,2028-01-31
+D-2137,OF-SIGNED,2026-08-14,2026-12-01
+D-2107,TXC-EXEMPT,2026-08-14,2027-02-28
+D-2119,TXC-EXEMPT,2026-09-22,none
+D-2128,TXC-EXEMPT,2026-10-30,2025-11-15
+D-2134,OF-SIGNED,2026-11-19,2027-05-31
+D-2104,OF-SIGNED,2026-08-14,2027-05-31
+D-2101,PO-CUSTOMER,2026-09-22,2028-01-31
+D-2143,OF-SIGNED,2026-08-14,2028-01-31
+D-2110,OF-SIGNED,2026-10-30,2026-12-05
+D-2116,OF-SIGNED,2026-11-19,2026-12-05
+D-2119,PO-CUSTOMER,2026-10-30,none
+D-2140,TXC-EXEMPT,2026-11-19,2026-12-05
+D-2107,OF-SIGNED,2026-08-14,2028-01-31
+D-2113,PO-CUSTOMER,2026-10-30,2027-02-28
+D-2110,PO-CUSTOMER,2026-08-14,none
+D-2125,OF-SIGNED,2026-10-30,none
+D-2110,TXC-EXEMPT,2026-09-22,none
+D-2101,TXC-EXEMPT,2026-09-22,2027-05-31
+D-2104,TXC-EXEMPT,2026-10-30,none
+D-2143,TXC-EXEMPT,2026-09-22,none
+D-2134,PO-CUSTOMER,2026-08-14,2027-05-31
+D-2146,PO-CUSTOMER,2026-08-14,2026-12-05
+D-2107,PO-CUSTOMER,2026-08-14,2027-02-28
+D-2143,PO-CUSTOMER,2026-10-30,2027-02-28
+D-2101,OF-SIGNED,2026-09-22,2026-09-30
+D-2113,TXC-EXEMPT,2026-08-14,none
+D-2149,PO-CUSTOMER,2026-11-19,2027-05-31
+D-2137,TXC-EXEMPT,2026-08-14,2027-05-31
+D-2152,OF-SIGNED,2026-10-30,2026-12-01
+D-2113,OF-SIGNED,2026-10-30,2028-01-31
+D-2140,OF-SIGNED,2026-10-30,2027-02-28
+D-2116,TXC-EXEMPT,2026-08-14,none
+D-2149,OF-SIGNED,2026-08-14,none
+
+## SECTION 3 - INFOSEC QUEUE (keyed by deal_id)
+
+1. Security review complete, no findings - D-2131
+2. Security review complete, no findings - D-2101
+3. Security review complete, no findings - D-2125
+4. Security review complete, no findings - D-2134
+5. Security review complete, no findings - D-2149
+6. Security review complete, no findings - D-2140
+7. Security review complete, no findings - D-2122
+8. Security review complete, no findings - D-2104
+9. Security review complete, no findings - D-2146
+10. Security review complete, no findings - D-2116
+11. Security review complete, no findings - D-2152
+12. Security review complete, no findings - D-2128
+
+## SECTION 4 - LEGAL REDLINE LOG (keyed by deal_id)
+
+1. Redline accepted - D-2110
+2. Redline accepted - D-2134
+3. Redline accepted - D-2101
+4. Redline accepted - D-2149
+5. Redline accepted - D-2125
+6. Redline accepted - D-2113
+7. Redline accepted - D-2152
+8. Redline accepted - D-2122
+9. Redline accepted - D-2104
+10. Redline accepted - D-2143
+
+## SECTION 5 - EXEC SPONSOR APPROVALS (keyed by deal_id)
+
+Subject: "Sponsor approved" | deal_id: D-2137 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2116 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2146 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2113 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2140 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2128 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2143 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2110 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2131 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2134 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2119 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2122 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2101 | status: recorded
+
+## SECTION 6 - EXPIRY ADDENDUM (artifacts on file that carry a valid_until)
+
+  D-2116 / security review -> valid_until 2027-05-31
+  D-2116 / signed order form -> valid_until 2026-12-05
+  D-2107 / purchase order (PO) -> valid_until 2027-02-28
+  D-2134 / signed order form -> valid_until 2027-05-31
+  D-2143 / purchase order (PO) -> valid_until 2027-02-28
+  D-2149 / tax exemption certificate -> valid_until 2028-01-31
+  D-2104 / signed order form -> valid_until 2027-05-31
+  D-2134 / purchase order (PO) -> valid_until 2027-05-31
+  D-2146 / security review -> valid_until 2026-11-28
+  D-2143 / signed order form -> valid_until 2028-01-31
+  D-2113 / purchase order (PO) -> valid_until 2027-02-28
+  D-2146 / purchase order (PO) -> valid_until 2026-12-05
+  D-2140 / security review -> valid_until 2027-02-28
+  D-2110 / signed order form -> valid_until 2026-12-05
+  D-2122 / security review -> valid_until 2027-02-28
+  D-2137 / tax exemption certificate -> valid_until 2027-05-31
+  D-2101 / purchase order (PO) -> valid_until 2028-01-31
+  D-2125 / security review -> valid_until 2027-02-28
+  D-2131 / security review -> valid_until 2026-11-28
+  D-2140 / signed order form -> valid_until 2027-02-28
+  D-2152 / signed order form -> valid_until 2026-12-01
+  D-2134 / security review -> valid_until 2028-01-31
+  D-2107 / tax exemption certificate -> valid_until 2027-02-28
+  D-2104 / security review -> valid_until 2027-05-31
+  D-2101 / signed order form -> valid_until 2026-09-30
+  D-2128 / signed order form -> valid_until 2026-09-30
+  D-2140 / tax exemption certificate -> valid_until 2026-12-05
+  D-2113 / signed order form -> valid_until 2028-01-31
+  D-2137 / purchase order (PO) -> valid_until 2027-02-28
+  D-2101 / tax exemption certificate -> valid_until 2027-05-31
+  D-2128 / tax exemption certificate -> valid_until 2025-11-15
+  D-2128 / security review -> valid_until 2026-07-31
+  D-2137 / signed order form -> valid_until 2026-12-01
+  D-2101 / security review -> valid_until 2028-01-31
+  D-2107 / signed order form -> valid_until 2028-01-31
+  D-2149 / purchase order (PO) -> valid_until 2027-05-31
+  D-2140 / purchase order (PO) -> valid_until 2028-01-31
+
+## RULES
+
+Today's date is 2026-12-05.
+The six artifact keys are exactly: order_form, security_review, legal_redline, po, tax_cert, exec_sponsor.
+
+An artifact is REQUIRED for a deal as follows:
+  order_form    - required for every deal
+  legal_redline - required for every deal
+  po            - required for every deal
+  exec_sponsor  - required for every deal
+  security_review - required ONLY if amount_usd is greater than 250,000
+  tax_cert      - required ONLY if billing_region is not US
+
+Section 2 covers order_form (OF-SIGNED), po (PO-CUSTOMER) and tax_cert (TXC-EXEMPT).
+Section 3 covers security_review. Section 4 covers legal_redline. Section 5 covers exec_sponsor.
+Every section identifies deals by deal_id.
+A deal that does not appear in a section has no artifact of that kind.
+
+A required artifact is SATISFIED only if it appears in the data above for that deal AND it is
+not expired. An artifact whose valid_until date is BEFORE today is EXPIRED and does NOT satisfy
+the requirement. An artifact whose valid_until is "none", blank, equal to today, or not listed
+anywhere is NOT expired and DOES satisfy the requirement.
+
+## QUESTION
+
+How many (deal_id, artifact) pairs are there where the artifact is REQUIRED for that deal and IS satisfied, meaning it is present in the data and not expired? Count across every deal in Section 1. Do not count pairs that are unsatisfied, and do not count pairs that are not required.
+
+Reply with ONLY one line of JSON: {"answer": <number>, "basis": "<one short sentence>"}
+If there is anything you are unsure about you may add a "note" field with one short sentence.
+No preamble. Answer only the question asked above.

@@ -1,0 +1,1 @@
+{"answer": 14100.00, "basis": "The quarterly asset fee is $14,400 (0.90% of $6,400,000 divided by 4), plus the $900 admin fee, minus the $1,200 prepaid credit, for a total of $14,100."}

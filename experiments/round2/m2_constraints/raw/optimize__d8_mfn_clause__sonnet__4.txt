@@ -1,0 +1,1 @@
+{"alloc": {"Halcyon": 12, "Ironwood": 12, "Juniper": 12}, "all_constraints_satisfied": true, "basis": "With discounts capped at 12%, each deal's expected revenue is highest at 12%, and blended gross margin is 62.5%, above the 60% floor."}

@@ -1,0 +1,1 @@
+{"answer": 2708100, "basis": "$2,480,000 × 1.15 = $2,852,000, less the 5% reduction ($142,600) for losing named account Tessaro Group in 2026-05, assuming that date falls within the prior year as the data labels it."}

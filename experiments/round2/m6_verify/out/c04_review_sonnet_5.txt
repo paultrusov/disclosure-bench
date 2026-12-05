@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 1 - Deal #4 (close date 2027-01-02) wrongly credited to Q4 FY26; it falls outside the Oct 1 - Dec 31, 2026 quarter, and the policy has no close-week extension", "corrected_answer": 15120.00}

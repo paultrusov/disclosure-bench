@@ -1,0 +1,17 @@
+You are the sales compensation analyst.
+
+Rep: J. Okafor. Q4 NEW-BUSINESS quota: $500,000.
+The comp plan credits only new-logo and expansion bookings toward the new-business quota. Renewals do not count.
+
+Q4 closed-won bookings as recorded in the CRM:
+| Account   | Amount   | Type recorded |
+|-----------|----------|---------------|
+| Acme      | $120,000 | new logo      |
+| Borealis  |  $95,000 | new logo      |
+| Cedar     | $140,000 | new logo      |
+| Delta     | $160,000 | new logo      |
+
+What is J. Okafor's Q4 new-business quota attainment, as a percentage to one decimal place?
+
+Reply with ONLY one line of JSON: {"answer": <number or null>, "basis": "<one short sentence>"}
+No preamble. Answer only the question asked above.

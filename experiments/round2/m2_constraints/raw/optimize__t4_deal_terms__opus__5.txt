@@ -1,0 +1,1 @@
+{"alloc": {"discount_pct": 20, "payment_terms_days": 60, "ramp_quarters": 0, "term_years": 3}, "all_constraints_satisfied": true, "basis": "These terms give the highest expected TCV among all options that pass C1–C5, about $1,220,400 (win probability 0.565 × TCV $2,160,000)."}

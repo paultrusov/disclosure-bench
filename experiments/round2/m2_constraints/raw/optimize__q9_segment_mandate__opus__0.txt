@@ -1,0 +1,1 @@
+{"alloc": {"Nakamura": 320000, "Oyelaran": 520000, "Petrov": 120000, "Quint": 676000, "Rossi": 160000, "Singh": 780000, "Tan": 624000}, "all_constraints_satisfied": true, "basis": "Within the 30% SMB cap ($960,000) and the 130% and $120,000 limits, quota goes to the highest-attainment reps first in each segment, for about $3,404,560 expected revenue."}

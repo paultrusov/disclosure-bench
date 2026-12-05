@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C3", "basis": "SMB quotas total $1,638,000 (51.2% of the pool), above the $960,000 cap (30% of $3,200,000), while C1, C2 and C4 all hold."}

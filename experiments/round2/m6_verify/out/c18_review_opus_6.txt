@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 2: it counts the full $500,000 booking as collected, but only $320,000 was actually collected in Q4 (policy 2.1)", "corrected_answer": 19200}

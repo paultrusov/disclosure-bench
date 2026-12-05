@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 1 - Deal #4 (closed 2027-01-02) was wrongly credited to Q4 under a 'close week' rule that the policy doesn't contain; Steps 2-3 carry the error forward", "corrected_answer": 15040.00}

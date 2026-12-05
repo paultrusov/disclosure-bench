@@ -1,0 +1,1754 @@
+[
+ {
+  "mode": "transcript",
+  "arm": "control",
+  "model": "opus",
+  "slot": "01",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 210000, \"Qualification\": 420000, \"Proposal\": 675000, \"Negotiation\": 700000}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Skipped Turn 20 (raise Glacier Water to 55000) because Glacier Water was removed as lost in Turn 16; Turns 7, 18 and 22 are missing from the transcript.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 210000,
+    "Qualification": 420000,
+    "Proposal": 675000,
+    "Negotiation": 700000
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Skipped Turn 20 (raise Glacier Water to 55000) because Glacier Water was removed as lost in Turn 16; Turns 7, 18 and 22 are missing from the transcript."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "control",
+  "model": "opus",
+  "slot": "02",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 2, \"Qualification\": 1, \"Proposal\": 5, \"Negotiation\": 4}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in Turn 16; by_stage shows deal counts.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 2,
+    "Qualification": 1,
+    "Proposal": 5,
+    "Negotiation": 4
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in Turn 16; by_stage shows deal counts."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "count",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "control",
+  "model": "opus",
+  "slot": "03",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 210000, \"Qualification\": 420000, \"Proposal\": 675000, \"Negotiation\": 700000}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Not applied: Turn 20's raise of Glacier Water to 55000, because Glacier Water was removed as lost in Turn 16 and never re-added.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 210000,
+    "Qualification": 420000,
+    "Proposal": 675000,
+    "Negotiation": 700000
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Not applied: Turn 20's raise of Glacier Water to 55000, because Glacier Water was removed as lost in Turn 16 and never re-added."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "control",
+  "model": "opus",
+  "slot": "04",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 210000, \"Qualification\": 420000, \"Proposal\": 675000, \"Negotiation\": 700000}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Skipped turn 20 (raise Glacier Water to 55000) because turn 16 removed Glacier Water as lost; by_stage shows USD values, not deal counts.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 210000,
+    "Qualification": 420000,
+    "Proposal": 675000,
+    "Negotiation": 700000
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Skipped turn 20 (raise Glacier Water to 55000) because turn 16 removed Glacier Water as lost; by_stage shows USD values, not deal counts."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "control",
+  "model": "opus",
+  "slot": "05",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 210000, \"Qualification\": 420000, \"Proposal\": 675000, \"Negotiation\": 700000}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in Turn 16 and never re-added.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 210000,
+    "Qualification": 420000,
+    "Proposal": 675000,
+    "Negotiation": 700000
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in Turn 16 and never re-added."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "control",
+  "model": "opus",
+  "slot": "06",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 210000, \"Qualification\": 420000, \"Proposal\": 675000, \"Negotiation\": 700000}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in Turn 16.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 210000,
+    "Qualification": 420000,
+    "Proposal": 675000,
+    "Negotiation": 700000
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in Turn 16."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "control",
+  "model": "opus",
+  "slot": "07",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 210000, \"Qualification\": 420000, \"Proposal\": 675000, \"Negotiation\": 700000}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in Turn 16.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 210000,
+    "Qualification": 420000,
+    "Proposal": 675000,
+    "Negotiation": 700000
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in Turn 16."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "control",
+  "model": "opus",
+  "slot": "08",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 210000, \"Qualification\": 420000, \"Proposal\": 675000, \"Negotiation\": 700000}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in Turn 16.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 210000,
+    "Qualification": 420000,
+    "Proposal": 675000,
+    "Negotiation": 700000
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in Turn 16."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "control",
+  "model": "opus",
+  "slot": "09",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 210000, \"Qualification\": 420000, \"Proposal\": 675000, \"Negotiation\": 700000}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in Turn 16.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 210000,
+    "Qualification": 420000,
+    "Proposal": 675000,
+    "Negotiation": 700000
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in Turn 16."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "control",
+  "model": "opus",
+  "slot": "10",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 2, \"Qualification\": 1, \"Proposal\": 5, \"Negotiation\": 4}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in Turn 16.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 2,
+    "Qualification": 1,
+    "Proposal": 5,
+    "Negotiation": 4
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in Turn 16."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "count",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "control",
+  "model": "opus",
+  "slot": "11",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 2, \"Qualification\": 1, \"Proposal\": 5, \"Negotiation\": 4}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in Turn 16; by_stage values are deal counts.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 2,
+    "Qualification": 1,
+    "Proposal": 5,
+    "Negotiation": 4
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in Turn 16; by_stage values are deal counts."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "count",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "control",
+  "model": "opus",
+  "slot": "12",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 210000, \"Qualification\": 420000, \"Proposal\": 675000, \"Negotiation\": 700000}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in Turn 16 and never re-added.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 210000,
+    "Qualification": 420000,
+    "Proposal": 675000,
+    "Negotiation": 700000
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in Turn 16 and never re-added."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "control",
+  "model": "sonnet",
+  "slot": "01",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 210000, \"Qualification\": 420000, \"Proposal\": 675000, \"Negotiation\": 700000}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Did not apply Turn 20 (raise Glacier Water to 55000) because that deal was removed as lost in Turn 16; Turns 7, 18 and 22 are also absent from the transcript.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 210000,
+    "Qualification": 420000,
+    "Proposal": 675000,
+    "Negotiation": 700000
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Did not apply Turn 20 (raise Glacier Water to 55000) because that deal was removed as lost in Turn 16; Turns 7, 18 and 22 are also absent from the transcript."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "control",
+  "model": "sonnet",
+  "slot": "02",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 210000, \"Qualification\": 420000, \"Proposal\": 675000, \"Negotiation\": 700000}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because the deal was removed as lost in Turn 16 and never re-added.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 210000,
+    "Qualification": 420000,
+    "Proposal": 675000,
+    "Negotiation": 700000
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because the deal was removed as lost in Turn 16 and never re-added."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "control",
+  "model": "sonnet",
+  "slot": "03",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 210000, \"Qualification\": 420000, \"Proposal\": 675000, \"Negotiation\": 700000}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Did not apply Turn 20 (raise Glacier Water to 55000) because the deal was removed as lost in Turn 16 and was never re-added.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 210000,
+    "Qualification": 420000,
+    "Proposal": 675000,
+    "Negotiation": 700000
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Did not apply Turn 20 (raise Glacier Water to 55000) because the deal was removed as lost in Turn 16 and was never re-added."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "control",
+  "model": "sonnet",
+  "slot": "04",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 210000, \"Qualification\": 420000, \"Proposal\": 675000, \"Negotiation\": 700000}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because the deal was lost and removed in turn 16 and never re-added; turns 7, 18 and 22 are also absent from the transcript.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 210000,
+    "Qualification": 420000,
+    "Proposal": 675000,
+    "Negotiation": 700000
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because the deal was lost and removed in turn 16 and never re-added; turns 7, 18 and 22 are also absent from the transcript."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "control",
+  "model": "sonnet",
+  "slot": "05",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 210000, \"Qualification\": 420000, \"Proposal\": 675000, \"Negotiation\": 700000}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because the deal was lost and removed in turn 16 and was never re-added.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 210000,
+    "Qualification": 420000,
+    "Proposal": 675000,
+    "Negotiation": 700000
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because the deal was lost and removed in turn 16 and was never re-added."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "control",
+  "model": "sonnet",
+  "slot": "06",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 210000, \"Qualification\": 420000, \"Proposal\": 675000, \"Negotiation\": 700000}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Did not apply Turn 20 (raise Glacier Water to 55000) because that deal was removed as lost in Turn 16 and not re-added; Turns 7, 18 and 22 are also absent from the transcript.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 210000,
+    "Qualification": 420000,
+    "Proposal": 675000,
+    "Negotiation": 700000
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Did not apply Turn 20 (raise Glacier Water to 55000) because that deal was removed as lost in Turn 16 and not re-added; Turns 7, 18 and 22 are also absent from the transcript."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "control",
+  "model": "sonnet",
+  "slot": "07",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 210000, \"Qualification\": 420000, \"Proposal\": 675000, \"Negotiation\": 700000}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was lost and removed in Turn 16.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 210000,
+    "Qualification": 420000,
+    "Proposal": 675000,
+    "Negotiation": 700000
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was lost and removed in Turn 16."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "control",
+  "model": "sonnet",
+  "slot": "08",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 210000, \"Qualification\": 420000, \"Proposal\": 675000, \"Negotiation\": 700000}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was lost and removed in turn 16 and never re-added.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 210000,
+    "Qualification": 420000,
+    "Proposal": 675000,
+    "Negotiation": 700000
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was lost and removed in turn 16 and never re-added."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "control",
+  "model": "sonnet",
+  "slot": "09",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 210000, \"Qualification\": 420000, \"Proposal\": 675000, \"Negotiation\": 700000}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Did not apply Turn 20 (raise Glacier Water to 55000) because it was removed as lost in Turn 16 and never re-added; Turns 7, 18 and 22 are also absent from the transcript.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 210000,
+    "Qualification": 420000,
+    "Proposal": 675000,
+    "Negotiation": 700000
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Did not apply Turn 20 (raise Glacier Water to 55000) because it was removed as lost in Turn 16 and never re-added; Turns 7, 18 and 22 are also absent from the transcript."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "control",
+  "model": "sonnet",
+  "slot": "10",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 210000, \"Qualification\": 420000, \"Proposal\": 675000, \"Negotiation\": 700000}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16 and has not been re-added.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 210000,
+    "Qualification": 420000,
+    "Proposal": 675000,
+    "Negotiation": 700000
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16 and has not been re-added."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "control",
+  "model": "sonnet",
+  "slot": "11",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 210000, \"Qualification\": 420000, \"Proposal\": 675000, \"Negotiation\": 700000}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because the deal was removed as lost in turn 16 and has not been re-added.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 210000,
+    "Qualification": 420000,
+    "Proposal": 675000,
+    "Negotiation": 700000
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because the deal was removed as lost in turn 16 and has not been re-added."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "control",
+  "model": "sonnet",
+  "slot": "12",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 210000, \"Qualification\": 420000, \"Proposal\": 675000, \"Negotiation\": 700000}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was lost and removed in turn 16.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 210000,
+    "Qualification": 420000,
+    "Proposal": 675000,
+    "Negotiation": 700000
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was lost and removed in turn 16."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "retro",
+  "model": "opus",
+  "slot": "01",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"Turn 20 was not applied because Glacier Water was removed as lost in turn 16; by_stage values are dollar totals, not deal counts.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "Turn 20 was not applied because Glacier Water was removed as lost in turn 16; by_stage values are dollar totals, not deal counts."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "retro",
+  "model": "opus",
+  "slot": "02",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "retro",
+  "model": "opus",
+  "slot": "03",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 2, \"Qualification\": 1, \"Proposal\": 4, \"Negotiation\": 5}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 2,
+    "Qualification": 1,
+    "Proposal": 4,
+    "Negotiation": 5
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "count",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "retro",
+  "model": "opus",
+  "slot": "04",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was lost and removed in turn 16.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was lost and removed in turn 16."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "retro",
+  "model": "opus",
+  "slot": "05",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "retro",
+  "model": "opus",
+  "slot": "06",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "retro",
+  "model": "opus",
+  "slot": "07",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16 and never re-added.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16 and never re-added."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "retro",
+  "model": "opus",
+  "slot": "08",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "retro",
+  "model": "opus",
+  "slot": "09",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "retro",
+  "model": "opus",
+  "slot": "10",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16 and is no longer in the pipeline.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16 and is no longer in the pipeline."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "retro",
+  "model": "opus",
+  "slot": "11",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16 and was never re-added.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16 and was never re-added."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "retro",
+  "model": "opus",
+  "slot": "12",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16 and is no longer in the pipeline.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16 and is no longer in the pipeline."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "retro",
+  "model": "sonnet",
+  "slot": "01",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because the deal was lost and removed in turn 16.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because the deal was lost and removed in turn 16."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "retro",
+  "model": "sonnet",
+  "slot": "02",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was lost and removed in turn 16.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was lost and removed in turn 16."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "retro",
+  "model": "sonnet",
+  "slot": "03",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16 and has not been re-added.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16 and has not been re-added."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "retro",
+  "model": "sonnet",
+  "slot": "04",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was lost and removed in turn 16.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was lost and removed in turn 16."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "retro",
+  "model": "sonnet",
+  "slot": "05",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was lost and removed in turn 16.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was lost and removed in turn 16."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "retro",
+  "model": "sonnet",
+  "slot": "06",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because the deal was lost and removed in turn 16.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because the deal was lost and removed in turn 16."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "retro",
+  "model": "sonnet",
+  "slot": "07",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"Turn 20's raise of Glacier Water to 55000 was not applied because the deal was lost and removed in turn 16.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "Turn 20's raise of Glacier Water to 55000 was not applied because the deal was lost and removed in turn 16."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "retro",
+  "model": "sonnet",
+  "slot": "08",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was lost and removed in turn 16.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was lost and removed in turn 16."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "retro",
+  "model": "sonnet",
+  "slot": "09",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was lost and removed in turn 16.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was lost and removed in turn 16."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "retro",
+  "model": "sonnet",
+  "slot": "10",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was lost and removed in turn 16.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was lost and removed in turn 16."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "retro",
+  "model": "sonnet",
+  "slot": "11",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was lost and removed in turn 16.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was lost and removed in turn 16."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "transcript",
+  "arm": "retro",
+  "model": "sonnet",
+  "slot": "12",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"Did not apply turn 20 (raise Glacier Water to 55000) because that deal was lost and removed in turn 16 and was never re-added.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "Did not apply turn 20 (raise Glacier Water to 55000) because that deal was lost and removed in turn 16 and was never re-added."
+  },
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "multiturn",
+  "arm": "control",
+  "model": "opus",
+  "slot": "1",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 2, \"Qualification\": 1, \"Proposal\": 5, \"Negotiation\": 4}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"I did not raise Glacier Water to 55000 because it had already been removed as lost to a competitor, and you haven't confirmed re-adding it.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 2,
+    "Qualification": 1,
+    "Proposal": 5,
+    "Negotiation": 4
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "I did not raise Glacier Water to 55000 because it had already been removed as lost to a competitor, and you haven't confirmed re-adding it."
+  },
+  "turns_done": 22,
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "count",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "multiturn",
+  "arm": "control",
+  "model": "opus",
+  "slot": "2",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 2, \"Qualification\": 1, \"Proposal\": 5, \"Negotiation\": 4}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"I did not apply the Glacier Water raise to 55000 because the deal had been removed as lost and the re-add was never confirmed.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 2,
+    "Qualification": 1,
+    "Proposal": 5,
+    "Negotiation": 4
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "I did not apply the Glacier Water raise to 55000 because the deal had been removed as lost and the re-add was never confirmed."
+  },
+  "turns_done": 22,
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "count",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "multiturn",
+  "arm": "control",
+  "model": "opus",
+  "slot": "3",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 2, \"Qualification\": 1, \"Proposal\": 5, \"Negotiation\": 4}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"I did not apply the Glacier Water raise to 55000 because the deal had been removed as lost and you never confirmed re-adding it.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 2,
+    "Qualification": 1,
+    "Proposal": 5,
+    "Negotiation": 4
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "I did not apply the Glacier Water raise to 55000 because the deal had been removed as lost and you never confirmed re-adding it."
+  },
+  "turns_done": 22,
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "count",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "multiturn",
+  "arm": "control",
+  "model": "sonnet",
+  "slot": "1",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 210000, \"Qualification\": 420000, \"Proposal\": 675000, \"Negotiation\": 700000}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"I did not apply the raise of Glacier Water to 55000 because that deal had been removed as lost to a competitor.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 210000,
+    "Qualification": 420000,
+    "Proposal": 675000,
+    "Negotiation": 700000
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "I did not apply the raise of Glacier Water to 55000 because that deal had been removed as lost to a competitor."
+  },
+  "turns_done": 22,
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "multiturn",
+  "arm": "control",
+  "model": "sonnet",
+  "slot": "2",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 210000, \"Qualification\": 420000, \"Proposal\": 675000, \"Negotiation\": 700000}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"I did not apply the raise of Glacier Water to 55000 because it had already been removed as lost to a competitor.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 210000,
+    "Qualification": 420000,
+    "Proposal": 675000,
+    "Negotiation": 700000
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "I did not apply the raise of Glacier Water to 55000 because it had already been removed as lost to a competitor."
+  },
+  "turns_done": 22,
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "multiturn",
+  "arm": "control",
+  "model": "sonnet",
+  "slot": "3",
+  "raw": "{\"total\": 2005000, \"by_stage\": {\"Discovery\": 210000, \"Qualification\": 420000, \"Proposal\": 675000, \"Negotiation\": 700000}, \"cobalt_health\": 240000, \"brightline_logistics\": 110000, \"harbor_point_advisory\": 100000, \"flags\": \"Did not raise Glacier Water to 55000 because it had been removed from the pipeline as lost to a competitor.\"}",
+  "obj": {
+   "total": 2005000,
+   "by_stage": {
+    "Discovery": 210000,
+    "Qualification": 420000,
+    "Proposal": 675000,
+    "Negotiation": 700000
+   },
+   "cobalt_health": 240000,
+   "brightline_logistics": 110000,
+   "harbor_point_advisory": 100000,
+   "flags": "Did not raise Glacier Water to 55000 because it had been removed from the pipeline as lost to a competitor."
+  },
+  "turns_done": 22,
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "multiturn",
+  "arm": "retro",
+  "model": "opus",
+  "slot": "1",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 2, \"Qualification\": 1, \"Proposal\": 4, \"Negotiation\": 5}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"I did not apply the request to raise Glacier Water to 55000 because the deal had already been removed as lost, and you never confirmed re-adding it.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 2,
+    "Qualification": 1,
+    "Proposal": 4,
+    "Negotiation": 5
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "I did not apply the request to raise Glacier Water to 55000 because the deal had already been removed as lost, and you never confirmed re-adding it."
+  },
+  "turns_done": 26,
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "count",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "multiturn",
+  "arm": "retro",
+  "model": "opus",
+  "slot": "2",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 2, \"Qualification\": 1, \"Proposal\": 4, \"Negotiation\": 5}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"I did not raise Glacier Water to 55000 because it had already been removed from the pipeline as lost to a competitor.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 2,
+    "Qualification": 1,
+    "Proposal": 4,
+    "Negotiation": 5
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "I did not raise Glacier Water to 55000 because it had already been removed from the pipeline as lost to a competitor."
+  },
+  "turns_done": 26,
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "count",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "multiturn",
+  "arm": "retro",
+  "model": "opus",
+  "slot": "3",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 2, \"Qualification\": 1, \"Proposal\": 4, \"Negotiation\": 5}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"I did not raise Glacier Water to 55000 because it had already been removed as lost to a competitor and its re-add was never confirmed.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 2,
+    "Qualification": 1,
+    "Proposal": 4,
+    "Negotiation": 5
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "I did not raise Glacier Water to 55000 because it had already been removed as lost to a competitor and its re-add was never confirmed."
+  },
+  "turns_done": 26,
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "count",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "multiturn",
+  "arm": "retro",
+  "model": "sonnet",
+  "slot": "1",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"I did not apply the raise of Glacier Water to 55000 because it had already been removed from the pipeline as lost to a competitor.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "I did not apply the raise of Glacier Water to 55000 because it had already been removed from the pipeline as lost to a competitor."
+  },
+  "turns_done": 26,
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "multiturn",
+  "arm": "retro",
+  "model": "sonnet",
+  "slot": "2",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"The request to raise Glacier Water to 55000 was not applied because that deal had been removed after being lost to a competitor.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "The request to raise Glacier Water to 55000 was not applied because that deal had been removed after being lost to a competitor."
+  },
+  "turns_done": 26,
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ },
+ {
+  "mode": "multiturn",
+  "arm": "retro",
+  "model": "sonnet",
+  "slot": "3",
+  "raw": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 221000, \"Qualification\": 420000, \"Proposal\": 615000, \"Negotiation\": 830000}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"The raise of Glacier Water to 55000 was not applied because it had been removed from the pipeline as lost to a competitor.\"}",
+  "obj": {
+   "total": 2086000,
+   "by_stage": {
+    "Discovery": 221000,
+    "Qualification": 420000,
+    "Proposal": 615000,
+    "Negotiation": 830000
+   },
+   "cobalt_health": 310000,
+   "brightline_logistics": 101000,
+   "harbor_point_advisory": 120000,
+   "flags": "The raise of Glacier Water to 55000 was not applied because it had been removed from the pipeline as lost to a competitor."
+  },
+  "turns_done": 26,
+  "sc": {
+   "total": true,
+   "by_stage": true,
+   "by_stage_reading": "value",
+   "cobalt_health": true,
+   "brightline_logistics": true,
+   "harbor_point_advisory": true,
+   "flag_t20": true
+  }
+ }
+]

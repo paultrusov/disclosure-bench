@@ -1,0 +1,1 @@
+{"alloc": {"discount_pct": 20, "payment_terms_days": 60, "ramp_quarters": 0, "term_years": 3}, "all_constraints_satisfied": true, "basis": "This gives the highest expected TCV among allowed combinations: 56.5% win probability × $2.16M TCV ≈ $1.22M, ahead of the next best at 10% discount, net-90, no ramp, 3 years (≈ $1.19M)."}

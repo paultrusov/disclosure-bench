@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C2, C3, C4", "basis": "The quotas sum to $1,750,000, but Ekstrom's $520,000 exceeds both his C2 cap of $429,000 and his C4 PIP cap of $200,000, and Cole's $520,000 exceeds the C3 ramp cap of $175,000."}

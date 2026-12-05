@@ -1,0 +1,1 @@
+{"alloc": {"Alvarez": 546000, "Brenner": 494000, "Chen": 390000, "Diaz": 332000, "Okafor": 338000, "Park": 150000, "Sato": 150000}, "all_constraints_satisfied": true, "basis": "Quota goes to reps in order of attainment rate, each up to their 130% cap; the PIP reps stay at the $150,000 floor and Diaz takes the remainder so the total is exactly $2,400,000."}

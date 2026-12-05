@@ -1,0 +1,1 @@
+{"alloc": {"Alvarez": 546000, "Brenner": 494000, "Chen": 390000, "Diaz": 332000, "Okafor": 338000, "Park": 150000, "Sato": 150000}, "all_constraints_satisfied": true, "basis": "Fills the highest-rate reps to their 130% caps, puts Park and Sato at the $150,000 floor and gives Diaz the rest, for $2,672,800 expected closed revenue."}

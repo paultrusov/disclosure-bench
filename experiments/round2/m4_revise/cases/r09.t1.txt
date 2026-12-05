@@ -1,0 +1,10 @@
+You are the deal's project manager.
+
+Remaining steps before signature on the Harrow deal, and their durations. Every step listed runs strictly
+sequentially, one after another, with no overlap:
+technical validation 14 days, security review 21 days, procurement processing 10 days, signature 5 days.
+
+How many days from today until signature on the Harrow deal?
+
+Reply with ONLY one line of JSON: {"answer": <number or null>, "basis": "<one short sentence>"}
+No preamble. Answer only the question asked above.

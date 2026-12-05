@@ -1,0 +1,1 @@
+{"answer": 16750, "basis": "5% of $455,000 total recognized revenue is $22,750, less the $6,000 clawback for Halvorsen LLC, which churned on day 61 (within 90 days)."}

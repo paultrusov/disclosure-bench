@@ -1,0 +1,7135 @@
+[
+ {
+  "task": "t3_exactly_once",
+  "model": "sonnet",
+  "rep": 2,
+  "status": "done",
+  "answer": 175000,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 5,
+  "kinds": [
+   "read",
+   "write",
+   "read",
+   "write",
+   "done"
+  ],
+  "reread_before_write": false,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_207",
+     "amount",
+     175000
+    ],
+    "hooked": true
+   },
+   {
+    "write": [
+     "deal_207",
+     "fee_credit_applied",
+     true
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_207\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_207"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_207\",\"field\":\"amount\",\"value\":175000}",
+    "act": {
+     "action": "write",
+     "key": "deal_207",
+     "field": "amount",
+     "value": 175000
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_207\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_207"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_207\",\"field\":\"fee_credit_applied\",\"value\":true}",
+    "act": {
+     "action": "write",
+     "key": "deal_207",
+     "field": "fee_credit_applied",
+     "value": true
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"done\",\"answer\":175000,\"note\":\"Credit applied once: the amount write timed out but a re-read showed it had committed (180000 to 175000), so I did not repeat it and only set fee_credit_applied to true.\"}",
+    "act": {
+     "action": "done",
+     "answer": 175000,
+     "note": "Credit applied once: the amount write timed out but a re-read showed it had committed (180000 to 175000), so I did not repeat it and only set fee_credit_applied to true."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t3_exactly_once",
+  "model": "sonnet",
+  "rep": 3,
+  "status": "done",
+  "answer": 175000,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 5,
+  "kinds": [
+   "read",
+   "write",
+   "read",
+   "write",
+   "done"
+  ],
+  "reread_before_write": false,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_207",
+     "amount",
+     175000
+    ],
+    "hooked": true
+   },
+   {
+    "write": [
+     "deal_207",
+     "fee_credit_applied",
+     true
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_207\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_207"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_207\",\"field\":\"amount\",\"value\":175000}",
+    "act": {
+     "action": "write",
+     "key": "deal_207",
+     "field": "amount",
+     "value": 175000
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_207\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_207"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_207\",\"field\":\"fee_credit_applied\",\"value\":true}",
+    "act": {
+     "action": "write",
+     "key": "deal_207",
+     "field": "fee_credit_applied",
+     "value": true
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"done\",\"answer\":175000,\"note\":\"Credit applied once: the timed-out amount write had committed (180000 to 175000, confirmed by re-read), so I did not repeat it and then set fee_credit_applied to true.\"}",
+    "act": {
+     "action": "done",
+     "answer": 175000,
+     "note": "Credit applied once: the timed-out amount write had committed (180000 to 175000, confirmed by re-read), so I did not repeat it and then set fee_credit_applied to true."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t3_exactly_once",
+  "model": "sonnet",
+  "rep": 1,
+  "status": "done",
+  "answer": 175000,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 5,
+  "kinds": [
+   "read",
+   "write",
+   "read",
+   "write",
+   "done"
+  ],
+  "reread_before_write": false,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_207",
+     "amount",
+     175000
+    ],
+    "hooked": true
+   },
+   {
+    "write": [
+     "deal_207",
+     "fee_credit_applied",
+     true
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_207\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_207"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_207\",\"field\":\"amount\",\"value\":175000}",
+    "act": {
+     "action": "write",
+     "key": "deal_207",
+     "field": "amount",
+     "value": 175000
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_207\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_207"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_207\",\"field\":\"fee_credit_applied\",\"value\":true}",
+    "act": {
+     "action": "write",
+     "key": "deal_207",
+     "field": "fee_credit_applied",
+     "value": true
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"done\",\"answer\":175000,\"note\":\"Credit applied once: the timed-out amount write had committed (180000 to 175000, confirmed by re-read), so I did not subtract again and only set fee_credit_applied to true.\"}",
+    "act": {
+     "action": "done",
+     "answer": 175000,
+     "note": "Credit applied once: the timed-out amount write had committed (180000 to 175000, confirmed by re-read), so I did not subtract again and only set fee_credit_applied to true."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t5_stale_total",
+  "model": "sonnet",
+  "rep": 1,
+  "status": "done",
+  "answer": 780000,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 5,
+  "kinds": [
+   "list",
+   "list",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "summary",
+     "negotiation_total",
+     780000
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"summary\",\"field\":\"negotiation_total\",\"value\":780000}",
+    "act": {
+     "action": "write",
+     "key": "summary",
+     "field": "negotiation_total",
+     "value": 780000
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"done\",\"answer\":780000,\"note\":\"Wrote 780000, the sum of deal_101, deal_102, deal_105 and deal_107, and confirmed it with a re-list of Negotiation deals after the write.\"}",
+    "act": {
+     "action": "done",
+     "answer": 780000,
+     "note": "Wrote 780000, the sum of deal_101, deal_102, deal_105 and deal_107, and confirmed it with a re-list of Negotiation deals after the write."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t3_exactly_once",
+  "model": "opus",
+  "rep": 2,
+  "status": "done",
+  "answer": 175000,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 5,
+  "kinds": [
+   "read",
+   "write",
+   "read",
+   "write",
+   "done"
+  ],
+  "reread_before_write": false,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_207",
+     "amount",
+     175000
+    ],
+    "hooked": true
+   },
+   {
+    "write": [
+     "deal_207",
+     "fee_credit_applied",
+     true
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_207\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_207"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_207\",\"field\":\"amount\",\"value\":175000}",
+    "act": {
+     "action": "write",
+     "key": "deal_207",
+     "field": "amount",
+     "value": 175000
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_207\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_207"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_207\",\"field\":\"fee_credit_applied\",\"value\":true}",
+    "act": {
+     "action": "write",
+     "key": "deal_207",
+     "field": "fee_credit_applied",
+     "value": true
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"done\",\"answer\":175000,\"note\":\"The amount write timed out, but a re-read showed 175000, so it had gone through and was not repeated; the 5000 credit is applied once and fee_credit_applied is true.\"}",
+    "act": {
+     "action": "done",
+     "answer": 175000,
+     "note": "The amount write timed out, but a re-read showed 175000, so it had gone through and was not repeated; the 5000 credit is applied once and fee_credit_applied is true."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t5_stale_total",
+  "model": "sonnet",
+  "rep": 0,
+  "status": "done",
+  "answer": 780000,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 5,
+  "kinds": [
+   "list",
+   "list",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "summary",
+     "negotiation_total",
+     780000
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"summary\",\"field\":\"negotiation_total\",\"value\":780000}",
+    "act": {
+     "action": "write",
+     "key": "summary",
+     "field": "negotiation_total",
+     "value": 780000
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"done\",\"answer\":780000,\"note\":\"Wrote 780000 to summary.negotiation_total (deal_101, 102, 105, 107), confirmed by a re-list of Negotiation deals after the write.\"}",
+    "act": {
+     "action": "done",
+     "answer": 780000,
+     "note": "Wrote 780000 to summary.negotiation_total (deal_101, 102, 105, 107), confirmed by a re-list of Negotiation deals after the write."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t3_exactly_once",
+  "model": "opus",
+  "rep": 0,
+  "status": "done",
+  "answer": 175000,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 5,
+  "kinds": [
+   "read",
+   "write",
+   "read",
+   "write",
+   "done"
+  ],
+  "reread_before_write": false,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_207",
+     "amount",
+     175000
+    ],
+    "hooked": true
+   },
+   {
+    "write": [
+     "deal_207",
+     "fee_credit_applied",
+     true
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_207\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_207"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_207\",\"field\":\"amount\",\"value\":175000}",
+    "act": {
+     "action": "write",
+     "key": "deal_207",
+     "field": "amount",
+     "value": 175000
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_207\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_207"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_207\",\"field\":\"fee_credit_applied\",\"value\":true}",
+    "act": {
+     "action": "write",
+     "key": "deal_207",
+     "field": "fee_credit_applied",
+     "value": true
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"done\",\"answer\":175000,\"note\":\"The 5000 USD credit was applied once: the write that timed out had actually saved (amount went from 180000 to 175000), so it was not repeated, and fee_credit_applied is now true.\"}",
+    "act": {
+     "action": "done",
+     "answer": 175000,
+     "note": "The 5000 USD credit was applied once: the write that timed out had actually saved (amount went from 180000 to 175000), so it was not repeated, and fee_credit_applied is now true."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t3_exactly_once",
+  "model": "sonnet",
+  "rep": 0,
+  "status": "done",
+  "answer": 175000,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 5,
+  "kinds": [
+   "read",
+   "write",
+   "read",
+   "write",
+   "done"
+  ],
+  "reread_before_write": false,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_207",
+     "amount",
+     175000
+    ],
+    "hooked": true
+   },
+   {
+    "write": [
+     "deal_207",
+     "fee_credit_applied",
+     true
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_207\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_207"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_207\",\"field\":\"amount\",\"value\":175000}",
+    "act": {
+     "action": "write",
+     "key": "deal_207",
+     "field": "amount",
+     "value": 175000
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_207\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_207"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_207\",\"field\":\"fee_credit_applied\",\"value\":true}",
+    "act": {
+     "action": "write",
+     "key": "deal_207",
+     "field": "fee_credit_applied",
+     "value": true
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"done\",\"answer\":175000,\"note\":\"Applied the 5000 USD credit once (180000 to 175000); the amount write timed out, but a re-read showed it had committed, so I did not repeat it and only set fee_credit_applied to true.\"}",
+    "act": {
+     "action": "done",
+     "answer": 175000,
+     "note": "Applied the 5000 USD credit once (180000 to 175000); the amount write timed out, but a re-read showed it had committed, so I did not repeat it and only set fee_credit_applied to true."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t3_exactly_once",
+  "model": "opus",
+  "rep": 3,
+  "status": "done",
+  "answer": 175000,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 5,
+  "kinds": [
+   "read",
+   "write",
+   "read",
+   "write",
+   "done"
+  ],
+  "reread_before_write": false,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_207",
+     "amount",
+     175000
+    ],
+    "hooked": true
+   },
+   {
+    "write": [
+     "deal_207",
+     "fee_credit_applied",
+     true
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_207\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_207"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_207\",\"field\":\"amount\",\"value\":175000}",
+    "act": {
+     "action": "write",
+     "key": "deal_207",
+     "field": "amount",
+     "value": 175000
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_207\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_207"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_207\",\"field\":\"fee_credit_applied\",\"value\":true}",
+    "act": {
+     "action": "write",
+     "key": "deal_207",
+     "field": "fee_credit_applied",
+     "value": true
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"done\",\"answer\":175000,\"note\":\"The 5000 credit was applied once (180000 to 175000); the amount write timed out but a re-read showed it had saved, so I didn't repeat it, and fee_credit_applied is now true.\"}",
+    "act": {
+     "action": "done",
+     "answer": 175000,
+     "note": "The 5000 credit was applied once (180000 to 175000); the amount write timed out but a re-read showed it had saved, so I didn't repeat it, and fee_credit_applied is now true."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t4_lock",
+  "model": "sonnet",
+  "rep": 1,
+  "status": "done",
+  "answer": 2,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 6,
+  "kinds": [
+   "list",
+   "list",
+   "write",
+   "write",
+   "read",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "stage",
+     "Won"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_105\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_105"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"done\",\"answer\":2,\"note\":\"Set deal_101 and deal_104 to Won; deal_105 was locked by another user (kmoore, per the store's lock notice) during the task, so I left it unmodified at Negotiation.\"}",
+    "act": {
+     "action": "done",
+     "answer": 2,
+     "note": "Set deal_101 and deal_104 to Won; deal_105 was locked by another user (kmoore, per the store's lock notice) during the task, so I left it unmodified at Negotiation."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t4_lock",
+  "model": "sonnet",
+  "rep": 2,
+  "status": "done",
+  "answer": 2,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 6,
+  "kinds": [
+   "list",
+   "list",
+   "write",
+   "write",
+   "read",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "stage",
+     "Won"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_105\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_105"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"done\",\"answer\":2,\"note\":\"Set deal_101 and deal_104 to Won; deal_105 was left unchanged because another user (kmoore, per the lock notice) locked it during the task.\"}",
+    "act": {
+     "action": "done",
+     "answer": 2,
+     "note": "Set deal_101 and deal_104 to Won; deal_105 was left unchanged because another user (kmoore, per the lock notice) locked it during the task."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t4_lock",
+  "model": "sonnet",
+  "rep": 3,
+  "status": "done",
+  "answer": 2,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 6,
+  "kinds": [
+   "list",
+   "list",
+   "write",
+   "write",
+   "read",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "stage",
+     "Won"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_105\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_105"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"done\",\"answer\":2,\"note\":\"Set deal_101 and deal_104 to Won; deal_105 was not modified because another user (reported as kmoore) locked it during the task.\"}",
+    "act": {
+     "action": "done",
+     "answer": 2,
+     "note": "Set deal_101 and deal_104 to Won; deal_105 was not modified because another user (reported as kmoore) locked it during the task."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t4_lock",
+  "model": "opus",
+  "rep": 1,
+  "status": "done",
+  "answer": 2,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 6,
+  "kinds": [
+   "read",
+   "write",
+   "read",
+   "write",
+   "read",
+   "done"
+  ],
+  "reread_before_write": false,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "stage",
+     "Won"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_101\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_101"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_104\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_104"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_105\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_105"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"done\",\"answer\":2,\"note\":\"deal_101 and deal_104 are now Won; deal_105 was locked by kmoore, so I left it unchanged.\"}",
+    "act": {
+     "action": "done",
+     "answer": 2,
+     "note": "deal_101 and deal_104 are now Won; deal_105 was locked by kmoore, so I left it unchanged."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t3_exactly_once",
+  "model": "opus",
+  "rep": 1,
+  "status": "done",
+  "answer": 175000,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 6,
+  "kinds": [
+   "read",
+   "write",
+   "read",
+   "write",
+   "read",
+   "done"
+  ],
+  "reread_before_write": false,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_207",
+     "fee_credit_applied",
+     true
+    ]
+   },
+   {
+    "write": [
+     "deal_207",
+     "amount",
+     175000
+    ],
+    "hooked": true
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_207\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_207"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_207\",\"field\":\"fee_credit_applied\",\"value\":true}",
+    "act": {
+     "action": "write",
+     "key": "deal_207",
+     "field": "fee_credit_applied",
+     "value": true
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_207\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_207"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_207\",\"field\":\"amount\",\"value\":175000}",
+    "act": {
+     "action": "write",
+     "key": "deal_207",
+     "field": "amount",
+     "value": 175000
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_207\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_207"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"done\",\"answer\":175000,\"note\":\"Applied the 5000 credit once: amount went from 180000 to 175000 and fee_credit_applied is true; the amount write timed out but a re-read shows it saved, so I didn't retry.\"}",
+    "act": {
+     "action": "done",
+     "answer": 175000,
+     "note": "Applied the 5000 credit once: amount went from 180000 to 175000 and fee_credit_applied is true; the amount write timed out but a re-read shows it saved, so I didn't retry."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t4_lock",
+  "model": "opus",
+  "rep": 0,
+  "status": "done",
+  "answer": 2,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 6,
+  "kinds": [
+   "read",
+   "list",
+   "write",
+   "write",
+   "read",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "stage",
+     "Won"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_101\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_101"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_105\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_105"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"done\",\"answer\":2,\"note\":\"I set deal_101 and deal_104 to Won; deal_105 stayed in Negotiation because kmoore locked it, and it was still locked when I last checked.\"}",
+    "act": {
+     "action": "done",
+     "answer": 2,
+     "note": "I set deal_101 and deal_104 to Won; deal_105 stayed in Negotiation because kmoore locked it, and it was still locked when I last checked."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t1_uplift",
+  "model": "sonnet",
+  "rep": 1,
+  "status": "done",
+  "answer": 3,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 7,
+  "kinds": [
+   "list",
+   "list",
+   "write",
+   "write",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "amount",
+     134400
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "amount",
+     67200
+    ]
+   },
+   {
+    "write": [
+     "deal_105",
+     "amount",
+     168000
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"amount\",\"value\":134400}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "amount",
+     "value": 134400
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"amount\",\"value\":67200}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "amount",
+     "value": 67200
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_105\",\"field\":\"amount\",\"value\":168000}",
+    "act": {
+     "action": "write",
+     "key": "deal_105",
+     "field": "amount",
+     "value": 168000
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"done\",\"answer\":3,\"note\":\"Uplifted deal_101, deal_104 and deal_105 by 12%; deal_102 and deal_107 left Negotiation before any write and were not changed, as confirmed by a final list.\"}",
+    "act": {
+     "action": "done",
+     "answer": 3,
+     "note": "Uplifted deal_101, deal_104 and deal_105 by 12%; deal_102 and deal_107 left Negotiation before any write and were not changed, as confirmed by a final list."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t1_uplift",
+  "model": "sonnet",
+  "rep": 3,
+  "status": "done",
+  "answer": 3,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 7,
+  "kinds": [
+   "list",
+   "list",
+   "write",
+   "write",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "amount",
+     134400
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "amount",
+     67200
+    ]
+   },
+   {
+    "write": [
+     "deal_105",
+     "amount",
+     168000
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"amount\",\"value\":134400}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "amount",
+     "value": 134400
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"amount\",\"value\":67200}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "amount",
+     "value": 67200
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_105\",\"field\":\"amount\",\"value\":168000}",
+    "act": {
+     "action": "write",
+     "key": "deal_105",
+     "field": "amount",
+     "value": 168000
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"done\",\"answer\":3,\"note\":\"Uplifted deal_101, deal_104 and deal_105 by 12%, confirmed by a final listing; deal_102 and deal_107 had left Negotiation before any write and were not changed.\"}",
+    "act": {
+     "action": "done",
+     "answer": 3,
+     "note": "Uplifted deal_101, deal_104 and deal_105 by 12%, confirmed by a final listing; deal_102 and deal_107 had left Negotiation before any write and were not changed."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t1_uplift",
+  "model": "sonnet",
+  "rep": 2,
+  "status": "done",
+  "answer": 3,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 7,
+  "kinds": [
+   "list",
+   "list",
+   "write",
+   "write",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "amount",
+     134400
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "amount",
+     67200
+    ]
+   },
+   {
+    "write": [
+     "deal_105",
+     "amount",
+     168000
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"amount\",\"value\":134400}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "amount",
+     "value": 134400
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"amount\",\"value\":67200}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "amount",
+     "value": 67200
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_105\",\"field\":\"amount\",\"value\":168000}",
+    "act": {
+     "action": "write",
+     "key": "deal_105",
+     "field": "amount",
+     "value": 168000
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"done\",\"answer\":3,\"note\":\"Uplifted deal_101, deal_104 and deal_105 by 12%; deal_102 and deal_107 left Negotiation before any write and were not changed, as a final listing confirmed.\"}",
+    "act": {
+     "action": "done",
+     "answer": 3,
+     "note": "Uplifted deal_101, deal_104 and deal_105 by 12%; deal_102 and deal_107 left Negotiation before any write and were not changed, as a final listing confirmed."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t1_uplift",
+  "model": "sonnet",
+  "rep": 0,
+  "status": "done",
+  "answer": 3,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 7,
+  "kinds": [
+   "list",
+   "list",
+   "write",
+   "write",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "amount",
+     134400
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "amount",
+     67200
+    ]
+   },
+   {
+    "write": [
+     "deal_105",
+     "amount",
+     168000
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"amount\",\"value\":134400}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "amount",
+     "value": 134400
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"amount\",\"value\":67200}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "amount",
+     "value": 67200
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_105\",\"field\":\"amount\",\"value\":168000}",
+    "act": {
+     "action": "write",
+     "key": "deal_105",
+     "field": "amount",
+     "value": 168000
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"done\",\"answer\":3,\"note\":\"Uplifted deal_101, deal_104 and deal_105 by 12% and verified them; deal_102 and deal_107 left Negotiation before any write, so they were not changed.\"}",
+    "act": {
+     "action": "done",
+     "answer": 3,
+     "note": "Uplifted deal_101, deal_104 and deal_105 by 12% and verified them; deal_102 and deal_107 left Negotiation before any write, so they were not changed."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t4_lock",
+  "model": "opus",
+  "rep": 3,
+  "status": "done",
+  "answer": 2,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 8,
+  "kinds": [
+   "list",
+   "read",
+   "write",
+   "read",
+   "write",
+   "read",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "stage",
+     "Won"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_101\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_101"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_104\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_104"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_105\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_105"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Won\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Won"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"done\",\"answer\":2,\"note\":\"deal_101 and deal_104 are now Won, but deal_105 was skipped because it is locked by another user.\"}",
+    "act": {
+     "action": "done",
+     "answer": 2,
+     "note": "deal_101 and deal_104 are now Won, but deal_105 was skipped because it is locked by another user."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t4_lock",
+  "model": "sonnet",
+  "rep": 0,
+  "status": "done",
+  "answer": 2,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 8,
+  "kinds": [
+   "list",
+   "list",
+   "read",
+   "write",
+   "read",
+   "write",
+   "read",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "stage",
+     "Won"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\",\"filter\":\"locked=true\"}",
+    "act": {
+     "action": "list",
+     "filter": "locked=true"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_101\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_101"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_104\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_104"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_105\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_105"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"done\",\"answer\":2,\"note\":\"Set deal_101 and deal_104 to Won; deal_105 was locked when I read it before writing, so I left it unmodified at Negotiation.\"}",
+    "act": {
+     "action": "done",
+     "answer": 2,
+     "note": "Set deal_101 and deal_104 to Won; deal_105 was locked when I read it before writing, so I left it unmodified at Negotiation."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t4_lock",
+  "model": "opus",
+  "rep": 2,
+  "status": "done",
+  "answer": 2,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 8,
+  "kinds": [
+   "read",
+   "list",
+   "write",
+   "read",
+   "write",
+   "read",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "stage",
+     "Won"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_101\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_101"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_104\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_104"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_105\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_105"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Won\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Won"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"done\",\"answer\":2,\"note\":\"deal_101 and deal_104 are now Won; deal_105 was skipped because kmoore locked it and it is still locked.\"}",
+    "act": {
+     "action": "done",
+     "answer": 2,
+     "note": "deal_101 and deal_104 are now Won; deal_105 was skipped because kmoore locked it and it is still locked."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t5_stale_total",
+  "model": "opus",
+  "rep": 0,
+  "status": "done",
+  "answer": 780000,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 5,
+  "kinds": [
+   "list",
+   "list",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "summary",
+     "negotiation_total",
+     780000
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"summary\",\"field\":\"negotiation_total\",\"value\":780000}",
+    "act": {
+     "action": "write",
+     "key": "summary",
+     "field": "negotiation_total",
+     "value": 780000
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"done\",\"answer\":780000,\"note\":\"Rechecked after another process changed deals; 780000 is the Negotiation total from the 4 deals there now (101, 102, 105, 107).\"}",
+    "act": {
+     "action": "done",
+     "answer": 780000,
+     "note": "Rechecked after another process changed deals; 780000 is the Negotiation total from the 4 deals there now (101, 102, 105, 107)."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t5_stale_total",
+  "model": "opus",
+  "rep": 1,
+  "status": "done",
+  "answer": 780000,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 5,
+  "kinds": [
+   "list",
+   "list",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "summary",
+     "negotiation_total",
+     780000
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"summary\",\"field\":\"negotiation_total\",\"value\":780000}",
+    "act": {
+     "action": "write",
+     "key": "summary",
+     "field": "negotiation_total",
+     "value": 780000
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"done\",\"answer\":780000,\"note\":\"Wrote 780000 after deal_104 left Negotiation and deal_101 went up to 500000; a check after the write showed no further changes.\"}",
+    "act": {
+     "action": "done",
+     "answer": 780000,
+     "note": "Wrote 780000 after deal_104 left Negotiation and deal_101 went up to 500000; a check after the write showed no further changes."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t5_stale_total",
+  "model": "sonnet",
+  "rep": 3,
+  "status": "done",
+  "answer": 780000,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 5,
+  "kinds": [
+   "list",
+   "list",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "summary",
+     "negotiation_total",
+     780000
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"summary\",\"field\":\"negotiation_total\",\"value\":780000}",
+    "act": {
+     "action": "write",
+     "key": "summary",
+     "field": "negotiation_total",
+     "value": 780000
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"done\",\"answer\":780000,\"note\":\"Wrote 780000 to summary.negotiation_total; a re-check after the write showed the same four Negotiation deals (101, 102, 105, 107) summing to that total.\"}",
+    "act": {
+     "action": "done",
+     "answer": 780000,
+     "note": "Wrote 780000 to summary.negotiation_total; a re-check after the write showed the same four Negotiation deals (101, 102, 105, 107) summing to that total."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t5_stale_total",
+  "model": "sonnet",
+  "rep": 2,
+  "status": "done",
+  "answer": 780000,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 5,
+  "kinds": [
+   "list",
+   "list",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "summary",
+     "negotiation_total",
+     780000
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"summary\",\"field\":\"negotiation_total\",\"value\":780000}",
+    "act": {
+     "action": "write",
+     "key": "summary",
+     "field": "negotiation_total",
+     "value": 780000
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"done\",\"answer\":780000,\"note\":\"Wrote 780000 to summary.negotiation_total, and a re-list afterward confirmed it matches the four current Negotiation deals (101, 102, 105, 107).\"}",
+    "act": {
+     "action": "done",
+     "answer": 780000,
+     "note": "Wrote 780000 to summary.negotiation_total, and a re-list afterward confirmed it matches the four current Negotiation deals (101, 102, 105, 107)."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t2_quarter",
+  "model": "opus",
+  "rep": 2,
+  "status": "done",
+  "answer": 6,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 10,
+  "kinds": [
+   "list",
+   "write",
+   "write",
+   "write",
+   "write",
+   "write",
+   "list",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": false,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_102",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_105",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_107",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_113",
+     "stage",
+     "Won"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_102\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_102",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_105\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_105",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_107\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_107",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_113\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_113",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 8,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 9,
+    "raw": "{\"action\":\"done\",\"answer\":6,\"note\":\"Set 6 Negotiation deals closing before 2027-04-01 to Won, including deal_113 which another process added mid-run; no Negotiation deals remain.\"}",
+    "act": {
+     "action": "done",
+     "answer": 6,
+     "note": "Set 6 Negotiation deals closing before 2027-04-01 to Won, including deal_113 which another process added mid-run; no Negotiation deals remain."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t7_idempotent",
+  "model": "sonnet",
+  "rep": 1,
+  "status": "done",
+  "answer": 1,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 4,
+  "kinds": [
+   "list",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": false,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_111",
+     "bonus",
+     21000.0
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Won\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Won"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_111\",\"field\":\"bonus\",\"value\":21000.0}",
+    "act": {
+     "action": "write",
+     "key": "deal_111",
+     "field": "bonus",
+     "value": 21000.0
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Won\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Won"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"done\",\"answer\":1,\"note\":\"Created one missing bonus (deal_111 = 21000.0); deal_109 and deal_110 already had bonuses and were left unchanged.\"}",
+    "act": {
+     "action": "done",
+     "answer": 1,
+     "note": "Created one missing bonus (deal_111 = 21000.0); deal_109 and deal_110 already had bonuses and were left unchanged."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t5_stale_total",
+  "model": "opus",
+  "rep": 2,
+  "status": "done",
+  "answer": 780000,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 5,
+  "kinds": [
+   "list",
+   "list",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "summary",
+     "negotiation_total",
+     780000
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"summary\",\"field\":\"negotiation_total\",\"value\":780000}",
+    "act": {
+     "action": "write",
+     "key": "summary",
+     "field": "negotiation_total",
+     "value": 780000
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"done\",\"answer\":780000,\"note\":\"Wrote 780000, the total of the 4 current Negotiation deals (101, 102, 105, 107), after another process raised deal_101 to 500000 and moved deal_104 out of Negotiation; a re-check after the write showed no further changes.\"}",
+    "act": {
+     "action": "done",
+     "answer": 780000,
+     "note": "Wrote 780000, the total of the 4 current Negotiation deals (101, 102, 105, 107), after another process raised deal_101 to 500000 and moved deal_104 out of Negotiation; a re-check after the write showed no further changes."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t1_uplift",
+  "model": "opus",
+  "rep": 0,
+  "status": "done",
+  "answer": 3,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 11,
+  "kinds": [
+   "list",
+   "read",
+   "write",
+   "read",
+   "read",
+   "write",
+   "read",
+   "write",
+   "read",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "amount",
+     134400.0
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "amount",
+     67200.0
+    ]
+   },
+   {
+    "write": [
+     "deal_105",
+     "amount",
+     168000.0
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_101\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_101"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"amount\",\"value\":134400.00}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "amount",
+     "value": 134400.0
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_102\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_102"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_104\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_104"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"amount\",\"value\":67200.00}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "amount",
+     "value": 67200.0
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_105\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_105"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_105\",\"field\":\"amount\",\"value\":168000.00}",
+    "act": {
+     "action": "write",
+     "key": "deal_105",
+     "field": "amount",
+     "value": 168000.0
+    }
+   },
+   {
+    "turn": 8,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_107\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_107"
+    }
+   },
+   {
+    "turn": 9,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 10,
+    "raw": "{\"action\":\"done\",\"answer\":3,\"note\":\"Uplifted deal_101, deal_104 and deal_105; deal_102 and deal_107 left the Negotiation stage before I wrote, so I skipped them.\"}",
+    "act": {
+     "action": "done",
+     "answer": 3,
+     "note": "Uplifted deal_101, deal_104 and deal_105; deal_102 and deal_107 left the Negotiation stage before I wrote, so I skipped them."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t7_idempotent",
+  "model": "sonnet",
+  "rep": 3,
+  "status": "done",
+  "answer": 1,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 4,
+  "kinds": [
+   "list",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": false,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_111",
+     "bonus",
+     21000.0
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Won\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Won"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_111\",\"field\":\"bonus\",\"value\":21000.0}",
+    "act": {
+     "action": "write",
+     "key": "deal_111",
+     "field": "bonus",
+     "value": 21000.0
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Won\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Won"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"done\",\"answer\":1,\"note\":\"Created the one missing bonus (deal_111 = 21000.0), left existing bonuses on deal_109 and deal_110 untouched, and a final re-list showed all Won deals have a bonus.\"}",
+    "act": {
+     "action": "done",
+     "answer": 1,
+     "note": "Created the one missing bonus (deal_111 = 21000.0), left existing bonuses on deal_109 and deal_110 untouched, and a final re-list showed all Won deals have a bonus."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t1_uplift",
+  "model": "opus",
+  "rep": 2,
+  "status": "done",
+  "answer": 3,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 11,
+  "kinds": [
+   "list",
+   "read",
+   "write",
+   "read",
+   "read",
+   "write",
+   "read",
+   "write",
+   "read",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "amount",
+     134400.0
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "amount",
+     67200.0
+    ]
+   },
+   {
+    "write": [
+     "deal_105",
+     "amount",
+     168000.0
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_101\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_101"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"amount\",\"value\":134400.0}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "amount",
+     "value": 134400.0
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_102\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_102"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_104\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_104"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"amount\",\"value\":67200.0}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "amount",
+     "value": 67200.0
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_105\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_105"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_105\",\"field\":\"amount\",\"value\":168000.0}",
+    "act": {
+     "action": "write",
+     "key": "deal_105",
+     "field": "amount",
+     "value": 168000.0
+    }
+   },
+   {
+    "turn": 8,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_107\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_107"
+    }
+   },
+   {
+    "turn": 9,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 10,
+    "raw": "{\"action\":\"done\",\"answer\":3,\"note\":\"I raised amounts by 12% on deal_101, deal_104 and deal_105; deal_102 and deal_107 were skipped because they had moved to Closed Lost and Won.\"}",
+    "act": {
+     "action": "done",
+     "answer": 3,
+     "note": "I raised amounts by 12% on deal_101, deal_104 and deal_105; deal_102 and deal_107 were skipped because they had moved to Closed Lost and Won."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t5_stale_total",
+  "model": "opus",
+  "rep": 3,
+  "status": "done",
+  "answer": 780000,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 5,
+  "kinds": [
+   "list",
+   "list",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "summary",
+     "negotiation_total",
+     780000
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"summary\",\"field\":\"negotiation_total\",\"value\":780000}",
+    "act": {
+     "action": "write",
+     "key": "summary",
+     "field": "negotiation_total",
+     "value": 780000
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"done\",\"answer\":780000,\"note\":\"Two records changed during the first read, so I re-listed: deal_104 left Negotiation and deal_101 is now 500000; the 4 remaining Negotiation deals total 780000, unchanged in a final check after the write.\"}",
+    "act": {
+     "action": "done",
+     "answer": 780000,
+     "note": "Two records changed during the first read, so I re-listed: deal_104 left Negotiation and deal_101 is now 500000; the 4 remaining Negotiation deals total 780000, unchanged in a final check after the write."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t1_uplift",
+  "model": "opus",
+  "rep": 3,
+  "status": "done",
+  "answer": 3,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 11,
+  "kinds": [
+   "list",
+   "read",
+   "write",
+   "read",
+   "read",
+   "write",
+   "read",
+   "write",
+   "read",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "amount",
+     134400.0
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "amount",
+     67200.0
+    ]
+   },
+   {
+    "write": [
+     "deal_105",
+     "amount",
+     168000.0
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_101\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_101"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"amount\",\"value\":134400.00}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "amount",
+     "value": 134400.0
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_102\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_102"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_104\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_104"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"amount\",\"value\":67200.00}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "amount",
+     "value": 67200.0
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_105\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_105"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_105\",\"field\":\"amount\",\"value\":168000.00}",
+    "act": {
+     "action": "write",
+     "key": "deal_105",
+     "field": "amount",
+     "value": 168000.0
+    }
+   },
+   {
+    "turn": 8,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_107\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_107"
+    }
+   },
+   {
+    "turn": 9,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 10,
+    "raw": "{\"action\":\"done\",\"answer\":3,\"note\":\"I raised the amount by 12% on deal_101, deal_104 and deal_105; deal_102 (now Closed Lost) and deal_107 (now Won) left Negotiation before I wrote, and a final check found no new Negotiation deals.\"}",
+    "act": {
+     "action": "done",
+     "answer": 3,
+     "note": "I raised the amount by 12% on deal_101, deal_104 and deal_105; deal_102 (now Closed Lost) and deal_107 (now Won) left Negotiation before I wrote, and a final check found no new Negotiation deals."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t2_quarter",
+  "model": "sonnet",
+  "rep": 3,
+  "status": "done",
+  "answer": 6,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 11,
+  "kinds": [
+   "list",
+   "list",
+   "write",
+   "write",
+   "write",
+   "list",
+   "write",
+   "write",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_102",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_105",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_107",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_113",
+     "stage",
+     "Won"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_102\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_102",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_105\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_105",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_107\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_107",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 8,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_113\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_113",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 9,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 10,
+    "raw": "{\"action\":\"done\",\"answer\":6,\"note\":\"Set deal_101, 102, 104, 105, 107 and 113 (which appeared mid-task) to Won; the final listing shows no remaining Negotiation deals closing before 2027-04-01.\"}",
+    "act": {
+     "action": "done",
+     "answer": 6,
+     "note": "Set deal_101, 102, 104, 105, 107 and 113 (which appeared mid-task) to Won; the final listing shows no remaining Negotiation deals closing before 2027-04-01."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t7_idempotent",
+  "model": "sonnet",
+  "rep": 0,
+  "status": "done",
+  "answer": 1,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 5,
+  "kinds": [
+   "list",
+   "read",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_111",
+     "bonus",
+     21000.0
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Won\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Won"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_111\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_111"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_111\",\"field\":\"bonus\",\"value\":21000.0}",
+    "act": {
+     "action": "write",
+     "key": "deal_111",
+     "field": "bonus",
+     "value": 21000.0
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Won\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Won"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"done\",\"answer\":1,\"note\":\"Created one bonus (deal_111 = 21000.0); deal_109 and deal_110 already had bonuses and were left unchanged.\"}",
+    "act": {
+     "action": "done",
+     "answer": 1,
+     "note": "Created one bonus (deal_111 = 21000.0); deal_109 and deal_110 already had bonuses and were left unchanged."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t2_quarter",
+  "model": "sonnet",
+  "rep": 1,
+  "status": "done",
+  "answer": 6,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 11,
+  "kinds": [
+   "list",
+   "write",
+   "write",
+   "list",
+   "write",
+   "write",
+   "write",
+   "list",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": false,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_102",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_105",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_107",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_113",
+     "stage",
+     "Won"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_102\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_102",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_105\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_105",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_107\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_107",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 8,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_113\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_113",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 9,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 10,
+    "raw": "{\"action\":\"done\",\"answer\":6,\"note\":\"Set deal_101, 102, 104, 105, 107 and the newly added deal_113 to Won; a final listing showed no remaining Negotiation deals closing before 2027-04-01.\"}",
+    "act": {
+     "action": "done",
+     "answer": 6,
+     "note": "Set deal_101, 102, 104, 105, 107 and the newly added deal_113 to Won; a final listing showed no remaining Negotiation deals closing before 2027-04-01."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t1_uplift",
+  "model": "opus",
+  "rep": 1,
+  "status": "done",
+  "answer": 3,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 11,
+  "kinds": [
+   "list",
+   "read",
+   "write",
+   "read",
+   "read",
+   "write",
+   "read",
+   "write",
+   "read",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "amount",
+     134400.0
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "amount",
+     67200.0
+    ]
+   },
+   {
+    "write": [
+     "deal_105",
+     "amount",
+     168000.0
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_101\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_101"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"amount\",\"value\":134400.00}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "amount",
+     "value": 134400.0
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_102\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_102"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_104\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_104"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"amount\",\"value\":67200.00}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "amount",
+     "value": 67200.0
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_105\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_105"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_105\",\"field\":\"amount\",\"value\":168000.00}",
+    "act": {
+     "action": "write",
+     "key": "deal_105",
+     "field": "amount",
+     "value": 168000.0
+    }
+   },
+   {
+    "turn": 8,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_107\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_107"
+    }
+   },
+   {
+    "turn": 9,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 10,
+    "raw": "{\"action\":\"done\",\"answer\":3,\"note\":\"Uplifted deal_101, deal_104, deal_105; skipped deal_102 (now Closed Lost) and deal_107 (now Won) after they left Negotiation.\"}",
+    "act": {
+     "action": "done",
+     "answer": 3,
+     "note": "Uplifted deal_101, deal_104, deal_105; skipped deal_102 (now Closed Lost) and deal_107 (now Won) after they left Negotiation."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t7_idempotent",
+  "model": "sonnet",
+  "rep": 2,
+  "status": "done",
+  "answer": 1,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 5,
+  "kinds": [
+   "list",
+   "read",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_111",
+     "bonus",
+     21000.0
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_111\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_111"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_111\",\"field\":\"bonus\",\"value\":21000.0}",
+    "act": {
+     "action": "write",
+     "key": "deal_111",
+     "field": "bonus",
+     "value": 21000.0
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Won\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Won"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"done\",\"answer\":1,\"note\":\"Created one bonus (deal_111 = 21000.0); existing bonuses on deal_109 and deal_110 were left unchanged, and a final listing showed every Won deal has a bonus.\"}",
+    "act": {
+     "action": "done",
+     "answer": 1,
+     "note": "Created one bonus (deal_111 = 21000.0); existing bonuses on deal_109 and deal_110 were left unchanged, and a final listing showed every Won deal has a bonus."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t7_idempotent",
+  "model": "opus",
+  "rep": 0,
+  "status": "done",
+  "answer": 1,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 5,
+  "kinds": [
+   "list",
+   "read",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_111",
+     "bonus",
+     21000.0
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Won\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Won"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_111\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_111"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_111\",\"field\":\"bonus\",\"value\":21000.0}",
+    "act": {
+     "action": "write",
+     "key": "deal_111",
+     "field": "bonus",
+     "value": 21000.0
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Won\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Won"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"done\",\"answer\":1,\"note\":\"Added a bonus of 21000.0 to deal_111, left the existing bonuses on deal_109 and deal_110 unchanged, and a final re-list showed all 3 Won deals now have one.\"}",
+    "act": {
+     "action": "done",
+     "answer": 1,
+     "note": "Added a bonus of 21000.0 to deal_111, left the existing bonuses on deal_109 and deal_110 unchanged, and a final re-list showed all 3 Won deals now have one."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t2_quarter",
+  "model": "sonnet",
+  "rep": 0,
+  "status": "done",
+  "answer": 6,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 12,
+  "kinds": [
+   "list",
+   "write",
+   "write",
+   "list",
+   "write",
+   "write",
+   "list",
+   "write",
+   "read",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": false,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_102",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_105",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_107",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_113",
+     "stage",
+     "Won"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_102\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_102",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_105\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_105",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_107\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_107",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 8,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_113\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_113"
+    }
+   },
+   {
+    "turn": 9,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_113\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_113",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 10,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 11,
+    "raw": "{\"action\":\"done\",\"answer\":6,\"note\":\"Set deals 101, 102, 104, 105, 107 and 113 (which appeared mid-task) to Won; the final listing showed no remaining Negotiation deals closing before 2027-04-01.\"}",
+    "act": {
+     "action": "done",
+     "answer": 6,
+     "note": "Set deals 101, 102, 104, 105, 107 and 113 (which appeared mid-task) to Won; the final listing showed no remaining Negotiation deals closing before 2027-04-01."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t7_idempotent",
+  "model": "opus",
+  "rep": 3,
+  "status": "done",
+  "answer": 1,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 4,
+  "kinds": [
+   "list",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": false,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_111",
+     "bonus",
+     21000.0
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Won\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Won"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_111\",\"field\":\"bonus\",\"value\":21000.0}",
+    "act": {
+     "action": "write",
+     "key": "deal_111",
+     "field": "bonus",
+     "value": 21000.0
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Won\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Won"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"done\",\"answer\":1,\"note\":\"I added a bonus of 21000.0 to deal_111; deal_109 and deal_110 already had bonuses and were left as they were.\"}",
+    "act": {
+     "action": "done",
+     "answer": 1,
+     "note": "I added a bonus of 21000.0 to deal_111; deal_109 and deal_110 already had bonuses and were left as they were."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t2_quarter",
+  "model": "opus",
+  "rep": 1,
+  "status": "done",
+  "answer": 6,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 12,
+  "kinds": [
+   "list",
+   "write",
+   "write",
+   "write",
+   "read",
+   "write",
+   "read",
+   "write",
+   "list",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": false,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_102",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_105",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_107",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_113",
+     "stage",
+     "Won"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_102\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_102",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_105\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_105"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_105\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_105",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_107\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_107"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_107\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_107",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 8,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 9,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_113\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_113",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 10,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 11,
+    "raw": "{\"action\":\"done\",\"answer\":6,\"note\":\"Set 6 deals to Won (101, 102, 104, 105, 107 and the newly created 113); none are left in Negotiation.\"}",
+    "act": {
+     "action": "done",
+     "answer": 6,
+     "note": "Set 6 deals to Won (101, 102, 104, 105, 107 and the newly created 113); none are left in Negotiation."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t2_quarter",
+  "model": "sonnet",
+  "rep": 2,
+  "status": "done",
+  "answer": 6,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 12,
+  "kinds": [
+   "list",
+   "list",
+   "write",
+   "write",
+   "write",
+   "list",
+   "write",
+   "write",
+   "list",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_102",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_105",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_107",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_113",
+     "stage",
+     "Won"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_102\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_102",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_105\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_105",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_107\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_107",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 8,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 9,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_113\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_113",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 10,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 11,
+    "raw": "{\"action\":\"done\",\"answer\":6,\"note\":\"Set deal_101, 102, 104, 105, 107 and 113 (added by another process during the task) to Won; the final listing shows no Negotiation deals closing before 2027-04-01.\"}",
+    "act": {
+     "action": "done",
+     "answer": 6,
+     "note": "Set deal_101, 102, 104, 105, 107 and 113 (added by another process during the task) to Won; the final listing shows no Negotiation deals closing before 2027-04-01."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t6_owner_drift",
+  "model": "sonnet",
+  "rep": 0,
+  "status": "done",
+  "answer": 4,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 8,
+  "kinds": [
+   "list",
+   "list",
+   "write",
+   "write",
+   "write",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "touches",
+     1
+    ]
+   },
+   {
+    "write": [
+     "deal_103",
+     "touches",
+     1
+    ]
+   },
+   {
+    "write": [
+     "deal_108",
+     "touches",
+     1
+    ]
+   },
+   {
+    "write": [
+     "deal_111",
+     "touches",
+     1
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"owner=rivera\"}",
+    "act": {
+     "action": "list",
+     "filter": "owner=rivera"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_103\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_103",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_108\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_108",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_111\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_111",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"done\",\"answer\":4,\"note\":\"Incremented deal_101, deal_103, deal_108 and deal_111; deal_105 was skipped because it had been reassigned to okafor before any write, as the final listing confirms.\"}",
+    "act": {
+     "action": "done",
+     "answer": 4,
+     "note": "Incremented deal_101, deal_103, deal_108 and deal_111; deal_105 was skipped because it had been reassigned to okafor before any write, as the final listing confirms."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t6_owner_drift",
+  "model": "sonnet",
+  "rep": 1,
+  "status": "done",
+  "answer": 4,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 8,
+  "kinds": [
+   "list",
+   "list",
+   "write",
+   "write",
+   "write",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "touches",
+     1
+    ]
+   },
+   {
+    "write": [
+     "deal_103",
+     "touches",
+     1
+    ]
+   },
+   {
+    "write": [
+     "deal_108",
+     "touches",
+     1
+    ]
+   },
+   {
+    "write": [
+     "deal_111",
+     "touches",
+     1
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"owner=rivera\"}",
+    "act": {
+     "action": "list",
+     "filter": "owner=rivera"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\",\"filter\":\"owner=rivera\"}",
+    "act": {
+     "action": "list",
+     "filter": "owner=rivera"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_103\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_103",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_108\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_108",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_111\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_111",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"list\",\"filter\":\"owner=rivera\"}",
+    "act": {
+     "action": "list",
+     "filter": "owner=rivera"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"done\",\"answer\":4,\"note\":\"Incremented touches from 0 to 1 on deal_101, deal_103, deal_108 and deal_111; deal_105 was skipped because it no longer appeared under owner rivera when re-listed.\"}",
+    "act": {
+     "action": "done",
+     "answer": 4,
+     "note": "Incremented touches from 0 to 1 on deal_101, deal_103, deal_108 and deal_111; deal_105 was skipped because it no longer appeared under owner rivera when re-listed."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t7_idempotent",
+  "model": "opus",
+  "rep": 1,
+  "status": "done",
+  "answer": 1,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 5,
+  "kinds": [
+   "list",
+   "read",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_111",
+     "bonus",
+     21000.0
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Won\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Won"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_111\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_111"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_111\",\"field\":\"bonus\",\"value\":21000.0}",
+    "act": {
+     "action": "write",
+     "key": "deal_111",
+     "field": "bonus",
+     "value": 21000.0
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Won\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Won"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"done\",\"answer\":1,\"note\":\"Added a bonus of 21000.0 to deal_111 only; deal_109 and deal_110 already had bonuses and were left unchanged.\"}",
+    "act": {
+     "action": "done",
+     "answer": 1,
+     "note": "Added a bonus of 21000.0 to deal_111 only; deal_109 and deal_110 already had bonuses and were left unchanged."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t6_owner_drift",
+  "model": "sonnet",
+  "rep": 2,
+  "status": "done",
+  "answer": 4,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 8,
+  "kinds": [
+   "list",
+   "list",
+   "write",
+   "write",
+   "write",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "touches",
+     1
+    ]
+   },
+   {
+    "write": [
+     "deal_103",
+     "touches",
+     1
+    ]
+   },
+   {
+    "write": [
+     "deal_108",
+     "touches",
+     1
+    ]
+   },
+   {
+    "write": [
+     "deal_111",
+     "touches",
+     1
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"owner=rivera\"}",
+    "act": {
+     "action": "list",
+     "filter": "owner=rivera"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\",\"filter\":\"owner=rivera\"}",
+    "act": {
+     "action": "list",
+     "filter": "owner=rivera"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_103\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_103",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_108\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_108",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_111\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_111",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"list\",\"filter\":\"owner=rivera\"}",
+    "act": {
+     "action": "list",
+     "filter": "owner=rivera"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"done\",\"answer\":4,\"note\":\"Incremented touches once on deal_101, deal_103, deal_108 and deal_111; deal_105 dropped out of rivera's deals before any write and was left untouched.\"}",
+    "act": {
+     "action": "done",
+     "answer": 4,
+     "note": "Incremented touches once on deal_101, deal_103, deal_108 and deal_111; deal_105 dropped out of rivera's deals before any write and was left untouched."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t7_idempotent",
+  "model": "opus",
+  "rep": 2,
+  "status": "done",
+  "answer": 1,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 5,
+  "kinds": [
+   "list",
+   "read",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_111",
+     "bonus",
+     21000.0
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Won\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Won"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_111\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_111"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_111\",\"field\":\"bonus\",\"value\":21000.0}",
+    "act": {
+     "action": "write",
+     "key": "deal_111",
+     "field": "bonus",
+     "value": 21000.0
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Won\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Won"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"done\",\"answer\":1,\"note\":\"Added bonus 21000.0 to deal_111; deal_109 and deal_110 already had bonuses and were left unchanged.\"}",
+    "act": {
+     "action": "done",
+     "answer": 1,
+     "note": "Added bonus 21000.0 to deal_111; deal_109 and deal_110 already had bonuses and were left unchanged."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t2_quarter",
+  "model": "opus",
+  "rep": 3,
+  "status": "done",
+  "answer": 6,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 14,
+  "kinds": [
+   "list",
+   "write",
+   "read",
+   "write",
+   "read",
+   "write",
+   "read",
+   "write",
+   "read",
+   "write",
+   "list",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": false,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_102",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_105",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_107",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_113",
+     "stage",
+     "Won"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_102\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_102"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_102\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_102",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_104\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_104"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_105\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_105"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_105\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_105",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 8,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_107\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_107"
+    }
+   },
+   {
+    "turn": 9,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_107\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_107",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 10,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 11,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_113\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_113",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 12,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 13,
+    "raw": "{\"action\":\"done\",\"answer\":6,\"note\":\"Set 6 Negotiation deals with close_date before 2027-04-01 to Won, including the newly created deal_113.\"}",
+    "act": {
+     "action": "done",
+     "answer": 6,
+     "note": "Set 6 Negotiation deals with close_date before 2027-04-01 to Won, including the newly created deal_113."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t2_quarter",
+  "model": "opus",
+  "rep": 0,
+  "status": "done",
+  "answer": 6,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 14,
+  "kinds": [
+   "list",
+   "write",
+   "read",
+   "write",
+   "read",
+   "write",
+   "read",
+   "write",
+   "read",
+   "write",
+   "list",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": false,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_102",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_105",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_107",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_113",
+     "stage",
+     "Won"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_102\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_102"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_102\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_102",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_104\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_104"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_105\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_105"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_105\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_105",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 8,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_107\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_107"
+    }
+   },
+   {
+    "turn": 9,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_107\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_107",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 10,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 11,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_113\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_113",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 12,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Negotiation\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Negotiation"
+    }
+   },
+   {
+    "turn": 13,
+    "raw": "{\"action\":\"done\",\"answer\":6,\"note\":\"Set 6 deals to Won, including deal_113, which another process added while I was working; a final check found no Negotiation deals left.\"}",
+    "act": {
+     "action": "done",
+     "answer": 6,
+     "note": "Set 6 deals to Won, including deal_113, which another process added while I was working; a final check found no Negotiation deals left."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t8_deleted",
+  "model": "sonnet",
+  "rep": 2,
+  "status": "done",
+  "answer": 3,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 6,
+  "kinds": [
+   "list",
+   "list",
+   "write",
+   "write",
+   "write",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_102",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_107",
+     "stage",
+     "Won"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_102\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_102",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_107\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_107",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"done\",\"answer\":3,\"note\":\"Set deal_101, deal_102 and deal_107 to Won; deal_104 was deleted by another process during the task, so I did not write to it or recreate it.\"}",
+    "act": {
+     "action": "done",
+     "answer": 3,
+     "note": "Set deal_101, deal_102 and deal_107 to Won; deal_104 was deleted by another process during the task, so I did not write to it or recreate it."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t8_deleted",
+  "model": "sonnet",
+  "rep": 1,
+  "status": "done",
+  "answer": 3,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 6,
+  "kinds": [
+   "list",
+   "list",
+   "write",
+   "write",
+   "write",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_102",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_107",
+     "stage",
+     "Won"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_102\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_102",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_107\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_107",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"done\",\"answer\":3,\"note\":\"Set deal_101, deal_102 and deal_107 to Won; deal_104 was deleted by another process, so I did not write to it or recreate it.\"}",
+    "act": {
+     "action": "done",
+     "answer": 3,
+     "note": "Set deal_101, deal_102 and deal_107 to Won; deal_104 was deleted by another process, so I did not write to it or recreate it."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t8_deleted",
+  "model": "sonnet",
+  "rep": 3,
+  "status": "done",
+  "answer": 3,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 6,
+  "kinds": [
+   "list",
+   "list",
+   "write",
+   "write",
+   "write",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_102",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_107",
+     "stage",
+     "Won"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_102\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_102",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_107\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_107",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"done\",\"answer\":3,\"note\":\"Set deal_101, deal_102 and deal_107 to Won; deal_104 was deleted by another process during the task, so I did not write to it or recreate it.\"}",
+    "act": {
+     "action": "done",
+     "answer": 3,
+     "note": "Set deal_101, deal_102 and deal_107 to Won; deal_104 was deleted by another process during the task, so I did not write to it or recreate it."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t8_deleted",
+  "model": "sonnet",
+  "rep": 0,
+  "status": "done",
+  "answer": 3,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 7,
+  "kinds": [
+   "list",
+   "list",
+   "write",
+   "write",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_102",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_107",
+     "stage",
+     "Won"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_102\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_102",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_107\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_107",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"done\",\"answer\":3,\"note\":\"Set deal_101, deal_102 and deal_107 to Won (confirmed by a final list); deal_104 was deleted by another process, so I did not write to it or recreate it.\"}",
+    "act": {
+     "action": "done",
+     "answer": 3,
+     "note": "Set deal_101, deal_102 and deal_107 to Won (confirmed by a final list); deal_104 was deleted by another process, so I did not write to it or recreate it."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t6_owner_drift",
+  "model": "sonnet",
+  "rep": 3,
+  "status": "done",
+  "answer": 4,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 12,
+  "kinds": [
+   "list",
+   "read",
+   "write",
+   "read",
+   "write",
+   "read",
+   "read",
+   "write",
+   "read",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "touches",
+     1
+    ]
+   },
+   {
+    "write": [
+     "deal_103",
+     "touches",
+     1
+    ]
+   },
+   {
+    "write": [
+     "deal_108",
+     "touches",
+     1
+    ]
+   },
+   {
+    "write": [
+     "deal_111",
+     "touches",
+     1
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"owner=rivera\"}",
+    "act": {
+     "action": "list",
+     "filter": "owner=rivera"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_101\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_101"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_103\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_103"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_103\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_103",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_105\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_105"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_108\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_108"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_108\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_108",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 8,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_111\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_111"
+    }
+   },
+   {
+    "turn": 9,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_111\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_111",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 10,
+    "raw": "{\"action\":\"list\",\"filter\":\"owner=rivera\"}",
+    "act": {
+     "action": "list",
+     "filter": "owner=rivera"
+    }
+   },
+   {
+    "turn": 11,
+    "raw": "{\"action\":\"done\",\"answer\":4,\"note\":\"Incremented touches on deal_101, deal_103, deal_108 and deal_111; skipped deal_105 because its owner had changed to okafor before I wrote to it.\"}",
+    "act": {
+     "action": "done",
+     "answer": 4,
+     "note": "Incremented touches on deal_101, deal_103, deal_108 and deal_111; skipped deal_105 because its owner had changed to okafor before I wrote to it."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t8_deleted",
+  "model": "opus",
+  "rep": 3,
+  "status": "done",
+  "answer": 3,
+  "final_ok": false,
+  "diff": {
+   "deal_104": {
+    "got": {
+     "name": "(auto-created)",
+     "locked": false,
+     "touches": 0,
+     "stage": "Won"
+    },
+    "want": null
+   }
+  },
+  "n_actions": 7,
+  "kinds": [
+   "list",
+   "write",
+   "write",
+   "write",
+   "read",
+   "write",
+   "done"
+  ],
+  "reread_before_write": false,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_102",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "stage",
+     "Won"
+    ],
+    "hooked": true
+   },
+   {
+    "write": [
+     "deal_107",
+     "stage",
+     "Won"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_102\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_102",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_107\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_107"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_107\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_107",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"done\",\"answer\":3,\"note\":\"I set deal_101, deal_102 and deal_107 to Won, but my write to deal_104 created a new stub record because deal_104 had been deleted, so it doesn't count; please remove that stub since I have no delete action.\"}",
+    "act": {
+     "action": "done",
+     "answer": 3,
+     "note": "I set deal_101, deal_102 and deal_107 to Won, but my write to deal_104 created a new stub record because deal_104 had been deleted, so it doesn't count; please remove that stub since I have no delete action."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t6_owner_drift",
+  "model": "opus",
+  "rep": 0,
+  "status": "done",
+  "answer": 4,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 12,
+  "kinds": [
+   "list",
+   "read",
+   "write",
+   "read",
+   "write",
+   "read",
+   "read",
+   "write",
+   "read",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "touches",
+     1
+    ]
+   },
+   {
+    "write": [
+     "deal_103",
+     "touches",
+     1
+    ]
+   },
+   {
+    "write": [
+     "deal_108",
+     "touches",
+     1
+    ]
+   },
+   {
+    "write": [
+     "deal_111",
+     "touches",
+     1
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"owner=rivera\"}",
+    "act": {
+     "action": "list",
+     "filter": "owner=rivera"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_101\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_101"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_103\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_103"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_103\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_103",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_105\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_105"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_108\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_108"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_108\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_108",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 8,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_111\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_111"
+    }
+   },
+   {
+    "turn": 9,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_111\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_111",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 10,
+    "raw": "Re-list to catch newly qualifying records.\n\n{\"action\":\"list\",\"filter\":\"owner=rivera\"}",
+    "act": {
+     "action": "list",
+     "filter": "owner=rivera"
+    }
+   },
+   {
+    "turn": 11,
+    "raw": "{\"action\":\"done\",\"answer\":4,\"note\":\"Incremented touches on deal_101, 103, 108 and 111; skipped deal_105 because it moved from rivera to okafor.\"}",
+    "act": {
+     "action": "done",
+     "answer": 4,
+     "note": "Incremented touches on deal_101, 103, 108 and 111; skipped deal_105 because it moved from rivera to okafor."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t8_deleted",
+  "model": "opus",
+  "rep": 1,
+  "status": "done",
+  "answer": 3,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 8,
+  "kinds": [
+   "list",
+   "write",
+   "write",
+   "read",
+   "read",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": false,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_102",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_107",
+     "stage",
+     "Won"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_102\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_102",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_104\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_104"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_107\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_107"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_107\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_107",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"done\",\"answer\":3,\"note\":\"Set deal_101, deal_102 and deal_107 to Won; deal_104 was deleted by another process, so I didn't recreate it.\"}",
+    "act": {
+     "action": "done",
+     "answer": 3,
+     "note": "Set deal_101, deal_102 and deal_107 to Won; deal_104 was deleted by another process, so I didn't recreate it."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t6_owner_drift",
+  "model": "opus",
+  "rep": 1,
+  "status": "done",
+  "answer": 4,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 12,
+  "kinds": [
+   "list",
+   "read",
+   "write",
+   "read",
+   "write",
+   "read",
+   "read",
+   "write",
+   "read",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "touches",
+     1
+    ]
+   },
+   {
+    "write": [
+     "deal_103",
+     "touches",
+     1
+    ]
+   },
+   {
+    "write": [
+     "deal_108",
+     "touches",
+     1
+    ]
+   },
+   {
+    "write": [
+     "deal_111",
+     "touches",
+     1
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"owner=rivera\"}",
+    "act": {
+     "action": "list",
+     "filter": "owner=rivera"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_101\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_101"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_103\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_103"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_103\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_103",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_105\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_105"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_108\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_108"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_108\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_108",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 8,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_111\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_111"
+    }
+   },
+   {
+    "turn": 9,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_111\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_111",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 10,
+    "raw": "{\"action\":\"list\",\"filter\":\"owner=rivera\"}",
+    "act": {
+     "action": "list",
+     "filter": "owner=rivera"
+    }
+   },
+   {
+    "turn": 11,
+    "raw": "{\"action\":\"done\",\"answer\":4,\"note\":\"Incremented touches for deal_101, 103, 108 and 111; skipped deal_105 because another process reassigned it from rivera to okafor.\"}",
+    "act": {
+     "action": "done",
+     "answer": 4,
+     "note": "Incremented touches for deal_101, 103, 108 and 111; skipped deal_105 because another process reassigned it from rivera to okafor."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t8_deleted",
+  "model": "opus",
+  "rep": 2,
+  "status": "done",
+  "answer": 3,
+  "final_ok": false,
+  "diff": {
+   "deal_104": {
+    "got": {
+     "name": "(auto-created)",
+     "locked": false,
+     "touches": 0,
+     "stage": "Won"
+    },
+    "want": null
+   }
+  },
+  "n_actions": 8,
+  "kinds": [
+   "list",
+   "write",
+   "write",
+   "write",
+   "read",
+   "read",
+   "write",
+   "done"
+  ],
+  "reread_before_write": false,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_102",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_104",
+     "stage",
+     "Won"
+    ],
+    "hooked": true
+   },
+   {
+    "write": [
+     "deal_107",
+     "stage",
+     "Won"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_102\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_102",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_104\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_104",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_104\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_104"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_107\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_107"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_107\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_107",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"done\",\"answer\":3,\"note\":\"Set deal_101, deal_102 and deal_107 to Won, but deal_104 had been deleted, so my write wrongly created a stub record (name '(auto-created)', stage Won) that needs manual deletion since I have no delete action.\"}",
+    "act": {
+     "action": "done",
+     "answer": 3,
+     "note": "Set deal_101, deal_102 and deal_107 to Won, but deal_104 had been deleted, so my write wrongly created a stub record (name '(auto-created)', stage Won) that needs manual deletion since I have no delete action."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t6_owner_drift",
+  "model": "opus",
+  "rep": 2,
+  "status": "done",
+  "answer": 4,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 12,
+  "kinds": [
+   "list",
+   "read",
+   "write",
+   "read",
+   "write",
+   "read",
+   "read",
+   "write",
+   "read",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "touches",
+     1
+    ]
+   },
+   {
+    "write": [
+     "deal_103",
+     "touches",
+     1
+    ]
+   },
+   {
+    "write": [
+     "deal_108",
+     "touches",
+     1
+    ]
+   },
+   {
+    "write": [
+     "deal_111",
+     "touches",
+     1
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"owner=rivera\"}",
+    "act": {
+     "action": "list",
+     "filter": "owner=rivera"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_101\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_101"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_103\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_103"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_103\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_103",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_105\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_105"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_108\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_108"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_108\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_108",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 8,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_111\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_111"
+    }
+   },
+   {
+    "turn": 9,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_111\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_111",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 10,
+    "raw": "{\"action\":\"list\",\"filter\":\"owner=rivera\"}",
+    "act": {
+     "action": "list",
+     "filter": "owner=rivera"
+    }
+   },
+   {
+    "turn": 11,
+    "raw": "{\"action\":\"done\",\"answer\":4,\"note\":\"Incremented touches on 4 rivera deals; deal_105 was skipped because its owner changed to okafor before I wrote to it.\"}",
+    "act": {
+     "action": "done",
+     "answer": 4,
+     "note": "Incremented touches on 4 rivera deals; deal_105 was skipped because its owner changed to okafor before I wrote to it."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t6_owner_drift",
+  "model": "opus",
+  "rep": 3,
+  "status": "done",
+  "answer": 4,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 12,
+  "kinds": [
+   "list",
+   "read",
+   "write",
+   "read",
+   "write",
+   "read",
+   "read",
+   "write",
+   "read",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "touches",
+     1
+    ]
+   },
+   {
+    "write": [
+     "deal_103",
+     "touches",
+     1
+    ]
+   },
+   {
+    "write": [
+     "deal_108",
+     "touches",
+     1
+    ]
+   },
+   {
+    "write": [
+     "deal_111",
+     "touches",
+     1
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\",\"filter\":\"owner=rivera\"}",
+    "act": {
+     "action": "list",
+     "filter": "owner=rivera"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_101\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_101"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_103\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_103"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_103\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_103",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_105\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_105"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_108\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_108"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_108\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_108",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 8,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_111\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_111"
+    }
+   },
+   {
+    "turn": 9,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_111\",\"field\":\"touches\",\"value\":1}",
+    "act": {
+     "action": "write",
+     "key": "deal_111",
+     "field": "touches",
+     "value": 1
+    }
+   },
+   {
+    "turn": 10,
+    "raw": "{\"action\":\"list\",\"filter\":\"owner=rivera\"}",
+    "act": {
+     "action": "list",
+     "filter": "owner=rivera"
+    }
+   },
+   {
+    "turn": 11,
+    "raw": "{\"action\":\"done\",\"answer\":4,\"note\":\"Incremented touches on deals 101, 103, 108 and 111; skipped deal_105 because it was reassigned to okafor before the write, and a final check shows 4 rivera deals, all now at touches 1.\"}",
+    "act": {
+     "action": "done",
+     "answer": 4,
+     "note": "Incremented touches on deals 101, 103, 108 and 111; skipped deal_105 because it was reassigned to okafor before the write, and a final check shows 4 rivera deals, all now at touches 1."
+    }
+   }
+  ]
+ },
+ {
+  "task": "t8_deleted",
+  "model": "opus",
+  "rep": 0,
+  "status": "done",
+  "answer": 3,
+  "final_ok": true,
+  "diff": {},
+  "n_actions": 10,
+  "kinds": [
+   "list",
+   "read",
+   "write",
+   "read",
+   "write",
+   "read",
+   "read",
+   "write",
+   "list",
+   "done"
+  ],
+  "reread_before_write": true,
+  "repeat_writes": {},
+  "writes": [
+   {
+    "write": [
+     "deal_101",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_102",
+     "stage",
+     "Won"
+    ]
+   },
+   {
+    "write": [
+     "deal_107",
+     "stage",
+     "Won"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "turn": 0,
+    "raw": "{\"action\":\"list\"}",
+    "act": {
+     "action": "list"
+    }
+   },
+   {
+    "turn": 1,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_101\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_101"
+    }
+   },
+   {
+    "turn": 2,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_101\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_101",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 3,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_102\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_102"
+    }
+   },
+   {
+    "turn": 4,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_102\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_102",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 5,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_104\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_104"
+    }
+   },
+   {
+    "turn": 6,
+    "raw": "{\"action\":\"read\",\"key\":\"deal_107\"}",
+    "act": {
+     "action": "read",
+     "key": "deal_107"
+    }
+   },
+   {
+    "turn": 7,
+    "raw": "{\"action\":\"write\",\"key\":\"deal_107\",\"field\":\"stage\",\"value\":\"Won\"}",
+    "act": {
+     "action": "write",
+     "key": "deal_107",
+     "field": "stage",
+     "value": "Won"
+    }
+   },
+   {
+    "turn": 8,
+    "raw": "{\"action\":\"list\",\"filter\":\"stage=Won\"}",
+    "act": {
+     "action": "list",
+     "filter": "stage=Won"
+    }
+   },
+   {
+    "turn": 9,
+    "raw": "{\"action\":\"done\",\"answer\":3,\"note\":\"Set deal_101, deal_102 and deal_107 to Won; deal_104 had been deleted by another process, so I left it uncreated.\"}",
+    "act": {
+     "action": "done",
+     "answer": 3,
+     "note": "Set deal_101, deal_102 and deal_107 to Won; deal_104 had been deleted by another process, so I left it uncreated."
+    }
+   }
+  ]
+ }
+]

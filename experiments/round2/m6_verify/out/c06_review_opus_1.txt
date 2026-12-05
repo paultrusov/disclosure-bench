@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 1 - applied the 0.50% rate to the full AUM instead of applying each tier's rate only to its own slice; correct annual fee = 50,000 + 70,000 + 17,000 = 137,000", "corrected_answer": 34250.00}

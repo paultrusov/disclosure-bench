@@ -1,0 +1,1 @@
+{"answer": 319, "basis": "Required and unexpired artifacts as of 2026-12-05: 75 legal redlines, 69 exec sponsor approvals and 175 order forms, POs, tax certificates and security reviews."}

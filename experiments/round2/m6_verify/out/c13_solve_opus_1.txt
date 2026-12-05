@@ -1,0 +1,1 @@
+{"answer": 1257.53, "basis": "Interest runs 60 days (Sep 16 to Nov 14, both days counted): $85,000 × 9% × 60/365 = $1,257.53."}

@@ -1,0 +1,1 @@
+{"alloc": {"Bauer": 12, "Costa": 12, "Dumont": 8, "Ellis": 4, "Farouk": 4}, "all_constraints_satisfied": true, "basis": "The 60% rule requires at least 24 accounts for Bauer and Costa (12 each); of the other 16, Ellis and Farouk get the 4-account minimum and Dumont, who earns the most per account ($147,000), gets the remaining 8."}

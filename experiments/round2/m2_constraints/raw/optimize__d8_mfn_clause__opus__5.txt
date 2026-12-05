@@ -1,0 +1,1 @@
+{"alloc": {"Halcyon": 12, "Ironwood": 12, "Juniper": 12}, "all_constraints_satisfied": true, "basis": "The 12% cap allows only 0, 6 or 12; 12% gives the most expected revenue for every deal, about $638,000 in total, with a blended margin of 62.5%."}

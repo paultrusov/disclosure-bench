@@ -1,0 +1,1 @@
+{"answer": 20, "basis": "Required-and-satisfied pairs per deal: D-2101=4, D-2104=3, D-2107=3, D-2110=3, D-2113=3, D-2116=4. Unmet pairs were missing artifacts or the expired D-2107 order form and tax certificate.", "note": "D-2113's PO expires today (2026-12-05), which the rules count as not expired. Security review was required only for D-2107, the one deal over 250,000."}

@@ -1,0 +1,1 @@
+{"answer": 20, "basis": "Satisfied required pairs per deal: D-2101 4, D-2104 3, D-2107 3, D-2110 3, D-2113 3, D-2116 4, excluding expired and non-required artifacts."}

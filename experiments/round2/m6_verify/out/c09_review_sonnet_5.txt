@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 3 - West quota multiplication (0.4625 x $5,200,000), carried into FINAL", "corrected_answer": 2405000}

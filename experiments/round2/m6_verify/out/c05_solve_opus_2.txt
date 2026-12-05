@@ -1,0 +1,1 @@
+{"answer": 30000, "basis": "0.80% of $14,250,000 is $114,000 a year; one quarter of that is $28,500, plus the $1,500 platform fee, for a quarterly invoice of $30,000."}

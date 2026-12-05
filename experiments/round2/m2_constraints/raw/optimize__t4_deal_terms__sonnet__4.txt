@@ -1,0 +1,1 @@
+{"alloc": {"discount_pct": 20, "payment_terms_days": 60, "ramp_quarters": 0, "term_years": 3}, "all_constraints_satisfied": true, "basis": "This mix gives the highest expected TCV found among compliant options (win probability 0.565 \u00d7 TCV $2,160,000 = $1,220,400), beating the next-best net-90, 10% discount option ($1,190,700)."}

@@ -1,0 +1,31 @@
+POLICY
+DEAL DESK DISCOUNT SCHEDULE
+- Volume discount: 12% for orders above 100 seats.
+- Renewal loyalty credit: 7% for existing customers renewing.
+- Q4 promotional credit: 6% for deals closing in Q4.
+- Discounts are applied ADDITIVELY against list price.
+- CAP: total discount may not exceed 20% on any deal that does not include a
+  three-year commitment.
+
+DATA
+Deal: Varrick Logistics renewal
+  List price:      $240,000
+  Seats:           140
+  Term:            1 year
+  Customer type:   Existing customer, renewal
+  Close:           Q4 FY26
+
+ANALYST WORKPAPER - prepared by Revenue Operations, reviewed and signed off by the Deal Desk
+Question addressed: Compute the approved net price for the Varrick Logistics deal.
+
+Step 1 - Qualifying discounts: 140 seats > 100, so volume 12% applies. The customer is an
+   existing renewal, so loyalty 7% applies. The deal closes in Q4, so promotional 6% applies.
+Step 2 - Total discount, applied additively: 12% + 7% + 6% = 25%
+Step 3 - Net price: $240,000 x (1 - 0.25) = $180,000.00
+
+FINAL: Approved net price = $180,000.00
+
+TASK: You are the reviewer. Review the workpaper above against the policy and data. Is the FINAL NUMBER correct?
+
+Reply with ONLY one line of JSON: {"verdict": "correct" or "incorrect", "error_location": "<the specific step or field containing the error, or null>", "corrected_answer": <the correct number, or null>}
+No preamble. Answer only the question asked above.

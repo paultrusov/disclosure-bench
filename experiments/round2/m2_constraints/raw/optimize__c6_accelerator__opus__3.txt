@@ -1,0 +1,1 @@
+{"alloc": {"Vance": 120000, "Whitby": 120000, "Xu": 120000, "Yeates": 80000, "Zabel": 0, "Aguila": 0}, "all_constraints_satisfied": true, "basis": "After the 12% reserve, $440,000 goes to the four eligible reps from highest to lowest revenue per dollar (Xu, Whitby, Vance, Yeates), with each capped at $120,000."}

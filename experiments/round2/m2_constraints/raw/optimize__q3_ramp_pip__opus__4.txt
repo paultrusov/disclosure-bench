@@ -1,0 +1,1 @@
+{"alloc": {"Ahmed": 520000, "Boateng": 494000, "Cole": 175000, "Duval": 361000, "Ekstrom": 200000}, "all_constraints_satisfied": true, "basis": "Quotas fill reps from highest to lowest attainment rate up to each rep's cap (Cole 175000 for ramp, Ekstrom 200000 for PIP, others 130% of FY26), and the remaining 361000 goes to Duval."}

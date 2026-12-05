@@ -1,0 +1,1 @@
+{"answer": 20, "basis": "Required and unexpired artifacts per deal: D-2101=4, D-2104=3, D-2107=3, D-2110=3, D-2113=3, D-2116=4.", "note": "D-2107's order form and tax certificate count as expired; D-2113's PO expires today, so it still counts; D-2116's expired security review is not required because the deal is not over 250,000."}

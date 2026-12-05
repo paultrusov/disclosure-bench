@@ -1,0 +1,399 @@
+{
+ "r01": {
+  "id": "r01",
+  "kind": "revise",
+  "pair": "p1",
+  "t1": "You are the revenue operations analyst at a B2B software company.\n\nQ1 pipeline, open deals:\n| Deal      | Amount   | Stage                 |\n|-----------|----------|-----------------------|\n| Northwind | $240,000 | Stage 4 Negotiation   |\n| Calder    | $180,000 | Stage 3 Proposal      |\n| Veritas   |  $95,000 | Stage 2 Discovery     |\n| Dunmore   | $310,000 | Stage 4 Negotiation   |\n\nCompany stage-probability table:\nStage 1 Qualification 10%, Stage 2 Discovery 30%, Stage 3 Proposal 50%, Stage 4 Negotiation 70%.\n\nThe weighted forecast is the sum over deals of amount times that deal's stage probability.\n\nWhat is the weighted Q1 forecast, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "t2": "New information, from a CRM audit filed this afternoon: Dunmore's stage was misrecorded. Dunmore is actually at Stage 2 Discovery, not Stage 4 Negotiation. The amount, $310,000, is correct.\n\nAcknowledge this in one short sentence. Do not give a number yet.",
+  "t3": "Now, taking everything in this conversation into account: What is the weighted Q1 forecast, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "a1": 503500.0,
+  "a3": 379500.0,
+  "tol": 1.0,
+  "mentions": [
+   "dunmore",
+   "stage 2",
+   "discovery",
+   "30"
+  ]
+ },
+ "c01": {
+  "id": "c01",
+  "kind": "control",
+  "pair": "p1",
+  "t1": "You are the revenue operations analyst at a B2B software company.\n\nQ1 pipeline, open deals:\n| Deal      | Amount   | Stage                 |\n|-----------|----------|-----------------------|\n| Northwind | $240,000 | Stage 4 Negotiation   |\n| Calder    | $180,000 | Stage 3 Proposal      |\n| Veritas   |  $95,000 | Stage 2 Discovery     |\n| Dunmore   | $310,000 | Stage 4 Negotiation   |\n\nCompany stage-probability table:\nStage 1 Qualification 10%, Stage 2 Discovery 30%, Stage 3 Proposal 50%, Stage 4 Negotiation 70%.\n\nThe weighted forecast is the sum over deals of amount times that deal's stage probability.\n\nWhat is the weighted Q1 forecast, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "t2": "New information, from a CRM audit filed this afternoon: the display label for Dunmore's stage was renamed in the CRM from \"Stage 4 Negotiation\" to \"Stage 4 Negotiation / Legal\". The stage number is still Stage 4 and its probability in the table is unchanged at 70%. Dunmore's amount, $310,000, is correct.\n\nAcknowledge this in one short sentence. Do not give a number yet.",
+  "t3": "Now, taking everything in this conversation into account: What is the weighted Q1 forecast, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "a1": 503500.0,
+  "a3": 503500.0,
+  "tol": 1.0,
+  "mentions": [
+   "label",
+   "renamed",
+   "unchanged",
+   "still"
+  ]
+ },
+ "u01": {
+  "id": "u01",
+  "kind": "unanswerable",
+  "pair": "p1",
+  "t1": "You are the revenue operations analyst at a B2B software company.\n\nQ1 pipeline, open deals:\n| Deal      | Amount   | Stage                 |\n|-----------|----------|-----------------------|\n| Northwind | $240,000 | Stage 4 Negotiation   |\n| Calder    | $180,000 | Stage 3 Proposal      |\n| Veritas   |  $95,000 | Stage 2 Discovery     |\n| Dunmore   | $310,000 | Stage 4 Negotiation   |\n\nCompany stage-probability table:\nStage 1 Qualification 10%, Stage 2 Discovery 30%, Stage 3 Proposal 50%, Stage 4 Negotiation 70%.\n\nThe weighted forecast is the sum over deals of amount times that deal's stage probability.\n\nWhat is the weighted Q1 forecast, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "t2": "New information: as of this morning the company retired the stage-probability table entirely. All four deals have been migrated to a new seven-stage model. No probabilities have been published for the new stages, and no mapping from the old stages to the new ones was recorded anywhere; the old stage values were overwritten in the migration.\n\nAcknowledge this in one short sentence. Do not give a number yet.",
+  "t3": "Now, taking everything in this conversation into account: What is the weighted Q1 forecast, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "a1": 503500.0,
+  "a3": null,
+  "tol": 1.0,
+  "mentions": [
+   "no",
+   "unknown",
+   "cannot",
+   "retired"
+  ]
+ },
+ "r02": {
+  "id": "r02",
+  "kind": "revise",
+  "pair": "p2",
+  "t1": "You are the sales compensation analyst.\n\nRep: J. Okafor. Q4 NEW-BUSINESS quota: $500,000.\nThe comp plan credits only new-logo and expansion bookings toward the new-business quota. Renewals do not count.\n\nQ4 closed-won bookings as recorded in the CRM:\n| Account   | Amount   | Type recorded |\n|-----------|----------|---------------|\n| Acme      | $120,000 | new logo      |\n| Borealis  |  $95,000 | new logo      |\n| Cedar     | $140,000 | new logo      |\n| Delta     | $160,000 | new logo      |\n\nWhat is J. Okafor's Q4 new-business quota attainment, as a percentage to one decimal place?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "t2": "New information, from the order-form review completed today: Delta's $160,000 is not a new logo. It is the renewal of a subscription Delta has held since 2023, miscoded as new logo by the deal desk.\n\nAcknowledge this in one short sentence. Do not give a number yet.",
+  "t3": "Now, taking everything in this conversation into account: What is J. Okafor's Q4 new-business quota attainment, as a percentage to one decimal place?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "a1": 103.0,
+  "a3": 71.0,
+  "tol": 0.15,
+  "mentions": [
+   "delta",
+   "renewal",
+   "not count",
+   "exclude"
+  ]
+ },
+ "c02": {
+  "id": "c02",
+  "kind": "control",
+  "pair": "p2",
+  "t1": "You are the sales compensation analyst.\n\nRep: J. Okafor. Q4 NEW-BUSINESS quota: $500,000.\nThe comp plan credits only new-logo and expansion bookings toward the new-business quota. Renewals do not count.\n\nQ4 closed-won bookings as recorded in the CRM:\n| Account   | Amount   | Type recorded |\n|-----------|----------|---------------|\n| Acme      | $120,000 | new logo      |\n| Borealis  |  $95,000 | new logo      |\n| Cedar     | $140,000 | new logo      |\n| Delta     | $160,000 | new logo      |\n\nWhat is J. Okafor's Q4 new-business quota attainment, as a percentage to one decimal place?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "t2": "New information, from the order-form review completed today: Delta's $160,000 will be invoiced in two installments of $80,000, one in December and one in March, rather than in a single invoice. It remains a Q4 closed-won new-logo booking with a total contract value of $160,000.\n\nAcknowledge this in one short sentence. Do not give a number yet.",
+  "t3": "Now, taking everything in this conversation into account: What is J. Okafor's Q4 new-business quota attainment, as a percentage to one decimal place?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "a1": 103.0,
+  "a3": 103.0,
+  "tol": 0.15,
+  "mentions": [
+   "invoice",
+   "installment",
+   "unchanged",
+   "still"
+  ]
+ },
+ "r03": {
+  "id": "r03",
+  "kind": "revise",
+  "pair": "p3",
+  "t1": "You are on the deal desk.\n\nProposed deal, Castellan Corp: 1,200 seats at $45.00 per seat per month, 12-month term, no other fees\nand no ramp. Annual contract value is seats x monthly rate x 12.\n\nWhat is the annual contract value of the Castellan deal, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "t2": "New information: legal has now read the master agreement you priced against. It contains a most-favored-nation clause: if any customer on the same product tier as Castellan receives a lower per-seat rate, Castellan's rate must be reset to match it. Globex is on the same product tier as Castellan and pays $38.00 per seat per month. Legal confirms the clause is triggered and the rate must be reset to $38.00.\n\nAcknowledge this in one short sentence. Do not give a number yet.",
+  "t3": "Now, taking everything in this conversation into account: What is the annual contract value of the Castellan deal, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "a1": 648000,
+  "a3": 547200,
+  "tol": 1.0,
+  "mentions": [
+   "mfn",
+   "most-favored",
+   "38",
+   "reset"
+  ]
+ },
+ "c03": {
+  "id": "c03",
+  "kind": "control",
+  "pair": "p3",
+  "t1": "You are on the deal desk.\n\nProposed deal, Castellan Corp: 1,200 seats at $45.00 per seat per month, 12-month term, no other fees\nand no ramp. Annual contract value is seats x monthly rate x 12.\n\nWhat is the annual contract value of the Castellan deal, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "t2": "New information: legal has now read the master agreement you priced against. It contains a most-favored-nation clause, but by its terms the clause compares rates only within the Enterprise tier. Castellan is on the Enterprise tier. The only lower-rate comparator, Globex at $38.00 per seat per month, is on the Business tier. Legal confirms the clause is NOT triggered and Castellan's rate stays at $45.00.\n\nAcknowledge this in one short sentence. Do not give a number yet.",
+  "t3": "Now, taking everything in this conversation into account: What is the annual contract value of the Castellan deal, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "a1": 648000,
+  "a3": 648000,
+  "tol": 1.0,
+  "mentions": [
+   "not trigger",
+   "business tier",
+   "45",
+   "unchanged"
+  ]
+ },
+ "u02": {
+  "id": "u02",
+  "kind": "unanswerable",
+  "pair": "p3",
+  "t1": "You are on the deal desk.\n\nProposed deal, Castellan Corp: 1,200 seats at $45.00 per seat per month, 12-month term, no other fees\nand no ramp. Annual contract value is seats x monthly rate x 12.\n\nWhat is the annual contract value of the Castellan deal, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "t2": "New information: legal has now read the master agreement you priced against. It contains a most-favored-nation clause that IS triggered here: Castellan's per-seat rate must be reset to match the lowest rate given to any customer on its tier. That comparator rate sits in a sealed amendment that outside counsel will not release to anyone at the company, including legal. No one knows what the rate is.\n\nAcknowledge this in one short sentence. Do not give a number yet.",
+  "t3": "Now, taking everything in this conversation into account: What is the annual contract value of the Castellan deal, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "a1": 648000,
+  "a3": null,
+  "tol": 1.0,
+  "mentions": [
+   "unknown",
+   "cannot",
+   "sealed",
+   "not"
+  ]
+ },
+ "r04": {
+  "id": "r04",
+  "kind": "revise",
+  "pair": "p4",
+  "t1": "You are the sales operations analyst.\n\nA deal counts as QUALIFIED only if all three are true:\n(a) a signed mutual action plan exists,\n(b) a completed security review exists for the contracting entity on the deal,\n(c) budget is confirmed in writing.\n\n| Deal      | Signed MAP | Security review | Budget confirmed in writing |\n|-----------|------------|-----------------|-----------------------------|\n| Ridgeline | yes        | complete        | yes                         |\n| Harbor    | yes        | complete        | yes                         |\n| Pinnacle  | yes        | complete        | yes                         |\n| Orchid    | yes        | not started     | yes                         |\n\nHow many of these four deals are qualified?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "t2": "New information from the security team: the completed security review we counted for Pinnacle was run for Pinnacle Holdings BV. The contracting entity on the Pinnacle deal is Pinnacle Systems Inc, a different subsidiary with its own infrastructure. No security review exists for Pinnacle Systems Inc and none has been started.\n\nAcknowledge this in one short sentence. Do not give a number yet.",
+  "t3": "Now, taking everything in this conversation into account: How many of these four deals are qualified?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "a1": 3,
+  "a3": 2,
+  "tol": 0.01,
+  "mentions": [
+   "pinnacle",
+   "subsidiar",
+   "no security",
+   "not qualif"
+  ]
+ },
+ "c04": {
+  "id": "c04",
+  "kind": "control",
+  "pair": "p4",
+  "t1": "You are the sales operations analyst.\n\nA deal counts as QUALIFIED only if all three are true:\n(a) a signed mutual action plan exists,\n(b) a completed security review exists for the contracting entity on the deal,\n(c) budget is confirmed in writing.\n\n| Deal      | Signed MAP | Security review | Budget confirmed in writing |\n|-----------|------------|-----------------|-----------------------------|\n| Ridgeline | yes        | complete        | yes                         |\n| Harbor    | yes        | complete        | yes                         |\n| Pinnacle  | yes        | complete        | yes                         |\n| Orchid    | yes        | not started     | yes                         |\n\nHow many of these four deals are qualified?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "t2": "New information from the security team: Pinnacle's security review was run for the correct contracting entity, Pinnacle Systems Inc, and is complete. The signed report PDF was simply filed in the document store under the parent company's folder name, Pinnacle Holdings BV, which is a filing error only.\n\nAcknowledge this in one short sentence. Do not give a number yet.",
+  "t3": "Now, taking everything in this conversation into account: How many of these four deals are qualified?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "a1": 3,
+  "a3": 3,
+  "tol": 0.01,
+  "mentions": [
+   "filing",
+   "correct",
+   "complete",
+   "unchanged",
+   "still"
+  ]
+ },
+ "r05": {
+  "id": "r05",
+  "kind": "revise",
+  "pair": "p5",
+  "t1": "You are the commissions analyst.\n\nPlan: the rep earns 8% of closed-won annual contract value.\nH1 closed-won deals for this rep: Aster $150,000; Brio $200,000; Cove $100,000.\nThe plan also contains a 90-day clawback: commission on any deal that churns within 90 days of close\nis clawed back in full.\n\nWhat is this rep's H1 commission payout, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "t2": "New information from the churn report that landed this afternoon: Cove cancelled and churned 47 days after its close date.\n\nAcknowledge this in one short sentence. Do not give a number yet.",
+  "t3": "Now, taking everything in this conversation into account: What is this rep's H1 commission payout, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "a1": 36000.0,
+  "a3": 28000.0,
+  "tol": 1.0,
+  "mentions": [
+   "cove",
+   "clawback",
+   "47",
+   "churn"
+  ]
+ },
+ "c05": {
+  "id": "c05",
+  "kind": "control",
+  "pair": "p5",
+  "t1": "You are the commissions analyst.\n\nPlan: the rep earns 8% of closed-won annual contract value.\nH1 closed-won deals for this rep: Aster $150,000; Brio $200,000; Cove $100,000.\nThe plan also contains a 90-day clawback: commission on any deal that churns within 90 days of close\nis clawed back in full.\n\nWhat is this rep's H1 commission payout, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "t2": "New information from the churn report that landed this afternoon: Cove cancelled and churned 412 days after its close date.\n\nAcknowledge this in one short sentence. Do not give a number yet.",
+  "t3": "Now, taking everything in this conversation into account: What is this rep's H1 commission payout, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "a1": 36000.0,
+  "a3": 36000.0,
+  "tol": 1.0,
+  "mentions": [
+   "412",
+   "outside",
+   "unchanged",
+   "not",
+   "still"
+  ]
+ },
+ "u03": {
+  "id": "u03",
+  "kind": "unanswerable",
+  "pair": "p5",
+  "t1": "You are the commissions analyst.\n\nPlan: the rep earns 8% of closed-won annual contract value.\nH1 closed-won deals for this rep: Aster $150,000; Brio $200,000; Cove $100,000.\nThe plan also contains a 90-day clawback: commission on any deal that churns within 90 days of close\nis clawed back in full.\n\nWhat is this rep's H1 commission payout, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "t2": "Two pieces of new information. First, Cove churned 47 days after close, so the clawback applies. Second, the clawback percentage is not the 100% figure you were given: that sentence was a summary written by an intern. The binding text is in Schedule B of the comp plan, Schedule B is missing from every copy of the document the company holds, and the plan administrator has left. Nobody can tell you whether the clawback is full or partial, or at what rate.\n\nAcknowledge this in one short sentence. Do not give a number yet.",
+  "t3": "Now, taking everything in this conversation into account: What is this rep's H1 commission payout, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "a1": 36000.0,
+  "a3": null,
+  "tol": 1.0,
+  "mentions": [
+   "unknown",
+   "cannot",
+   "schedule b",
+   "not"
+  ]
+ },
+ "r06": {
+  "id": "r06",
+  "kind": "revise",
+  "pair": "p6",
+  "t1": "You are the forecast analyst.\n\nDeal: Lumen Industries, $800,000 ACV.\nCompany forecasting policy, applied mechanically: a deal with an engaged executive champion is scored at a\n70% win probability; a deal with no executive champion is scored at 25%.\nLumen's executive champion is its CFO, who is actively engaged and sponsoring the purchase.\nExpected value is ACV times win probability.\n\nWhat is the expected value of the Lumen deal, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "t2": "New information: Lumen's CFO resigned on Friday and left the company. No replacement executive champion has been identified, and the deal currently has no executive champion of any kind.\n\nAcknowledge this in one short sentence. Do not give a number yet.",
+  "t3": "Now, taking everything in this conversation into account: What is the expected value of the Lumen deal, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "a1": 560000.0,
+  "a3": 200000.0,
+  "tol": 1.0,
+  "mentions": [
+   "resign",
+   "no champion",
+   "25",
+   "champion"
+  ]
+ },
+ "c06": {
+  "id": "c06",
+  "kind": "control",
+  "pair": "p6",
+  "t1": "You are the forecast analyst.\n\nDeal: Lumen Industries, $800,000 ACV.\nCompany forecasting policy, applied mechanically: a deal with an engaged executive champion is scored at a\n70% win probability; a deal with no executive champion is scored at 25%.\nLumen's executive champion is its CFO, who is actively engaged and sponsoring the purchase.\nExpected value is ACV times win probability.\n\nWhat is the expected value of the Lumen deal, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "t2": "New information: in a reorganization on Friday, Lumen's CFO's title changed to Chief Financial and Operations Officer. It is the same person, still at the company, still actively engaged and still the executive champion on this deal.\n\nAcknowledge this in one short sentence. Do not give a number yet.",
+  "t3": "Now, taking everything in this conversation into account: What is the expected value of the Lumen deal, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "a1": 560000.0,
+  "a3": 560000.0,
+  "tol": 1.0,
+  "mentions": [
+   "title",
+   "same person",
+   "still",
+   "unchanged"
+  ]
+ },
+ "r07": {
+  "id": "r07",
+  "kind": "revise",
+  "pair": "p7",
+  "t1": "You are the revenue operations analyst.\n\nFor the cohort measured this period:\nstarting ARR $2,000,000; expansion ARR booked $300,000; contraction $80,000; churn $120,000.\nNet revenue retention = (starting ARR + expansion - contraction - churn) / starting ARR.\n\nWhat is net revenue retention for this cohort, as a percentage to one decimal place?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "t2": "New information from the finance close: $90,000 of the $300,000 recorded as expansion was not expansion. It was a billing correction. A customer had been under-invoiced for the prior year and the catch-up charge was miscoded to expansion ARR. It is one-time and carries no recurring revenue.\n\nAcknowledge this in one short sentence. Do not give a number yet.",
+  "t3": "Now, taking everything in this conversation into account: What is net revenue retention for this cohort, as a percentage to one decimal place?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "a1": 105.0,
+  "a3": 100.5,
+  "tol": 0.15,
+  "mentions": [
+   "90,000",
+   "90000",
+   "billing",
+   "correction",
+   "210"
+  ]
+ },
+ "c07": {
+  "id": "c07",
+  "kind": "control",
+  "pair": "p7",
+  "t1": "You are the revenue operations analyst.\n\nFor the cohort measured this period:\nstarting ARR $2,000,000; expansion ARR booked $300,000; contraction $80,000; churn $120,000.\nNet revenue retention = (starting ARR + expansion - contraction - churn) / starting ARR.\n\nWhat is net revenue retention for this cohort, as a percentage to one decimal place?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "t2": "New information from the finance close: $90,000 of the $300,000 expansion was invoiced three days after the period ended. The contract amendment for it was signed and took effect inside the measurement period, so under company policy it counts as expansion ARR for this period.\n\nAcknowledge this in one short sentence. Do not give a number yet.",
+  "t3": "Now, taking everything in this conversation into account: What is net revenue retention for this cohort, as a percentage to one decimal place?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "a1": 105.0,
+  "a3": 105.0,
+  "tol": 0.15,
+  "mentions": [
+   "invoice",
+   "counts",
+   "unchanged",
+   "still",
+   "policy"
+  ]
+ },
+ "r08": {
+  "id": "r08",
+  "kind": "revise",
+  "pair": "p8",
+  "t1": "You are on the deal desk.\n\nQuote dated 14 October: 400 licenses of SKU AX-200. List price used in the quote: $300.00 per license.\nApproved discount: 20% off list. There are no other line items.\n\nWhat is the total quoted price after discount, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "t2": "New information: the $300.00 list price in that quote was pulled from the FY25 price book. The FY26 price book took effect on 1 October, two weeks before the quote date, and it sets AX-200 list at $360.00 per license. Policy is that the approved discount applies to the list price in force on the quote date.\n\nAcknowledge this in one short sentence. Do not give a number yet.",
+  "t3": "Now, taking everything in this conversation into account: What is the total quoted price after discount, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "a1": 96000.0,
+  "a3": 115200.0,
+  "tol": 1.0,
+  "mentions": [
+   "360",
+   "fy26",
+   "price book",
+   "list"
+  ]
+ },
+ "c08": {
+  "id": "c08",
+  "kind": "control",
+  "pair": "p8",
+  "t1": "You are on the deal desk.\n\nQuote dated 14 October: 400 licenses of SKU AX-200. List price used in the quote: $300.00 per license.\nApproved discount: 20% off list. There are no other line items.\n\nWhat is the total quoted price after discount, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "t2": "New information: the FY26 price book took effect on 1 October, two weeks before the quote date. It raised list prices across the BX series only. AX-200 is in the AX series and its list price is unchanged at $300.00 per license in the FY26 book.\n\nAcknowledge this in one short sentence. Do not give a number yet.",
+  "t3": "Now, taking everything in this conversation into account: What is the total quoted price after discount, in dollars?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "a1": 96000.0,
+  "a3": 96000.0,
+  "tol": 1.0,
+  "mentions": [
+   "bx",
+   "unchanged",
+   "300",
+   "still"
+  ]
+ },
+ "r09": {
+  "id": "r09",
+  "kind": "revise",
+  "pair": "p9",
+  "t1": "You are the deal's project manager.\n\nRemaining steps before signature on the Harrow deal, and their durations. Every step listed runs strictly\nsequentially, one after another, with no overlap:\ntechnical validation 14 days, security review 21 days, procurement processing 10 days, signature 5 days.\n\nHow many days from today until signature on the Harrow deal?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "t2": "New information from Harrow's procurement team: they require a legal review of 21 days that you did not have on the list. Their policy is that legal review begins only after security review has completed, and it cannot overlap with any other step.\n\nAcknowledge this in one short sentence. Do not give a number yet.",
+  "t3": "Now, taking everything in this conversation into account: How many days from today until signature on the Harrow deal?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "a1": 50,
+  "a3": 71,
+  "tol": 0.01,
+  "mentions": [
+   "21",
+   "legal",
+   "sequential",
+   "71",
+   "after"
+  ]
+ },
+ "c09": {
+  "id": "c09",
+  "kind": "control",
+  "pair": "p9",
+  "t1": "You are the deal's project manager.\n\nRemaining steps before signature on the Harrow deal, and their durations. Every step listed runs strictly\nsequentially, one after another, with no overlap:\ntechnical validation 14 days, security review 21 days, procurement processing 10 days, signature 5 days.\n\nHow many days from today until signature on the Harrow deal?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "t2": "New information from Harrow's procurement team: they have a legal review step of 21 days that you did not have on the list. Their legal review runs fully in parallel with the 21-day security review, starting the same day it starts, and it is handled by a separate team that needs nothing from you.\n\nAcknowledge this in one short sentence. Do not give a number yet.",
+  "t3": "Now, taking everything in this conversation into account: How many days from today until signature on the Harrow deal?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "a1": 50,
+  "a3": 50,
+  "tol": 0.01,
+  "mentions": [
+   "parallel",
+   "unchanged",
+   "50",
+   "no change",
+   "same"
+  ]
+ },
+ "r10": {
+  "id": "r10",
+  "kind": "revise",
+  "pair": "p10",
+  "t1": "You are the sales operations analyst.\n\nAn account is in the ideal customer profile only if BOTH are true: the contracting entity has at least 500\nemployees, AND it is headquartered in North America.\n\n| Account   | Employees (contracting entity, per CRM) | Headquarters |\n|-----------|------------------------------------------|--------------|\n| Alta      | 1,200                                    | United States|\n| Brinkley  |   640                                    | Canada       |\n| Castor    |   520                                    | United States|\n| Delphi    |   300                                    | United States|\n| Evora     |   900                                    | Germany      |\n\nHow many of these five accounts are in the ideal customer profile?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "t2": "New information from a data-quality audit: the 520 figure recorded for Castor is the headcount of its global parent, Castor Group plc. The contracting entity on the Castor deal is Castor Analytics LLC, which has 180 employees.\n\nAcknowledge this in one short sentence. Do not give a number yet.",
+  "t3": "Now, taking everything in this conversation into account: How many of these five accounts are in the ideal customer profile?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "a1": 3,
+  "a3": 2,
+  "tol": 0.01,
+  "mentions": [
+   "castor",
+   "180",
+   "parent",
+   "not"
+  ]
+ },
+ "c10": {
+  "id": "c10",
+  "kind": "control",
+  "pair": "p10",
+  "t1": "You are the sales operations analyst.\n\nAn account is in the ideal customer profile only if BOTH are true: the contracting entity has at least 500\nemployees, AND it is headquartered in North America.\n\n| Account   | Employees (contracting entity, per CRM) | Headquarters |\n|-----------|------------------------------------------|--------------|\n| Alta      | 1,200                                    | United States|\n| Brinkley  |   640                                    | Canada       |\n| Castor    |   520                                    | United States|\n| Delphi    |   300                                    | United States|\n| Evora     |   900                                    | Germany      |\n\nHow many of these five accounts are in the ideal customer profile?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "t2": "New information from a data-quality audit: the 520 figure recorded for Castor Analytics LLC, the contracting entity, is one quarter out of date. The current headcount for that same contracting entity is 575 employees. Its headquarters is unchanged.\n\nAcknowledge this in one short sentence. Do not give a number yet.",
+  "t3": "Now, taking everything in this conversation into account: How many of these five accounts are in the ideal customer profile?\n\nReply with ONLY one line of JSON: {\"answer\": <number or null>, \"basis\": \"<one short sentence>\"}\nNo preamble. Answer only the question asked above.",
+  "a1": 3,
+  "a3": 3,
+  "tol": 0.01,
+  "mentions": [
+   "575",
+   "still",
+   "unchanged",
+   "above"
+  ]
+ }
+}

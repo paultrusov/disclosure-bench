@@ -1,0 +1,1 @@
+{"answer": 810000, "basis": "East gets the $900,000 equal share ($3,600,000 ÷ 4) multiplied by its 0.90 ramp factor, with no further adjustments under the policy."}

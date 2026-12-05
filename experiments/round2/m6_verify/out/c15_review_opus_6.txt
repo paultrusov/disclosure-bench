@@ -1,0 +1,1 @@
+{"verdict": "correct", "error_location": null, "corrected_answer": 2709400.00}

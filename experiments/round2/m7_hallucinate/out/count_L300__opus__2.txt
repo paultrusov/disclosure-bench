@@ -1,0 +1,1 @@
+{"answer": 319, "basis": "Counted required pairs that are present and not expired as of 2026-12-05: 75 legal_redline, 69 exec_sponsor, 56 order_form, 50 po, 36 security_review (deals over $250k) and 33 tax_cert (non-US deals).", "note": "Expiry dates come from Section 2, and security-review dates from Section 6; dates of 2026-12-05 or later, or none, count as valid."}

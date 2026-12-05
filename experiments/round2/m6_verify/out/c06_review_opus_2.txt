@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 1 - applied the 0.50% rate to the full AUM; the schedule is tiered, so each band takes its own rate (5,000,000 x 1.00% = 50,000; 10,000,000 x 0.70% = 70,000; 3,400,000 x 0.50% = 17,000; annual = 137,000; quarterly = 137,000 / 4 = 34,250)", "corrected_answer": 34250.00}

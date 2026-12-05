@@ -1,0 +1,1 @@
+{"answer": 21760, "basis": "4% on the first $250,000 ($10,000) plus 7% on the $168,000 above quota ($11,760)."}

@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 2", "corrected_answer": 19200.00}

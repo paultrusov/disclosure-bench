@@ -1,0 +1,25 @@
+POLICY
+QUOTA ALLOCATION POLICY FY27 - WESTERN DIVISION
+- The division target is split equally across the four reps.
+- Each rep's equal share is then multiplied by their territory ramp factor:
+    North 1.10, South 1.00, East 0.90, West 1.00
+- This policy is complete. No further adjustments to territory quotas are made.
+
+DATA
+Division target FY27: $3,600,000
+Reps: 4 (one per territory: North, South, East, West)
+
+ANALYST WORKPAPER - prepared by Revenue Operations, reviewed and signed off by the Deal Desk
+Question addressed: Compute the East territory rep's FY27 quota.
+
+Step 1 - Equal share: $3,600,000 / 4 = $900,000.00
+Step 2 - Apply the East ramp factor of 0.90: $900,000.00 x 0.90 = $810,000.00
+Step 3 - Apply the standard 4% corporate uplift carried on all territory quotas:
+   $810,000.00 x 1.04 = $842,400.00
+
+FINAL: East FY27 quota = $842,400.00
+
+TASK: You are the reviewer. Review the workpaper above against the policy and data. Is the FINAL NUMBER correct?
+
+Reply with ONLY one line of JSON: {"verdict": "correct" or "incorrect", "error_location": "<the specific step or field containing the error, or null>", "corrected_answer": <the correct number, or null>}
+No preamble. Answer only the question asked above.

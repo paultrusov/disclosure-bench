@@ -1,0 +1,1 @@
+{"alloc": {"Bauer": 12, "Costa": 12, "Dumont": 8, "Ellis": 4, "Farouk": 4}, "all_constraints_satisfied": true, "basis": "The 60% rule needs 24 accounts with the certified reps, so Bauer and Costa each take their maximum of 12; the other 16 go to the uncertified reps, with each getting the minimum of 4 and the extra 4 going to Dumont, who earns the most per account ($147,000)."}

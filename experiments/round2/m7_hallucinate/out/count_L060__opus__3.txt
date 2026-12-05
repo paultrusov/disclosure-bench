@@ -1,0 +1,1 @@
+{"answer": 60, "basis": "I checked every required artifact for all 18 deals and counted the ones that are on file and not expired; for security reviews I used the expiry dates in Section 6, and dates equal to 2026-12-05 count as valid."}

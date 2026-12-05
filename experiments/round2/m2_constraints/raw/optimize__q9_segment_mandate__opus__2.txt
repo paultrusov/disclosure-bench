@@ -1,0 +1,1 @@
+{"alloc": {"Nakamura": 320000, "Oyelaran": 520000, "Petrov": 120000, "Quint": 676000, "Rossi": 160000, "Singh": 780000, "Tan": 624000}, "all_constraints_satisfied": true, "basis": "Filled the $960,000 SMB cap and then each segment by highest rate, up to each rep's 130% cap and keeping every rep at the $120,000 minimum."}

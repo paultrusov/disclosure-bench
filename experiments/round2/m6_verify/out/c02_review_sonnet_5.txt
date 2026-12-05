@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 1 - net bookings for D. Okafor entered as $288,000 (A. Reyes's figure) instead of $347,500", "corrected_answer": 15637.5}

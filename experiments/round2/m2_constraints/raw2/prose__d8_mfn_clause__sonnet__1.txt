@@ -1,0 +1,1 @@
+{"alloc": {"Halcyon": 12, "Ironwood": 12, "Juniper": 12}, "all_constraints_satisfied": true, "basis": "12% is the deepest discount allowed for Manufacturing and gives each deal its highest permitted expected revenue, with blended gross margin of 62.5%, above the 60% floor."}

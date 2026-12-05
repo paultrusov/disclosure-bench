@@ -1,0 +1,1 @@
+{"answer": 2405000, "basis": "West's prior-year revenue of $1,850,000 out of a $4,000,000 total is 46.25%, which applied to the $5,200,000 team quota gives $2,405,000."}

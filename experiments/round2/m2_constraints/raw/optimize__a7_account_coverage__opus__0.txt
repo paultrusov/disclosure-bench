@@ -1,0 +1,1 @@
+{"alloc": {"Bauer": 12, "Costa": 12, "Dumont": 8, "Ellis": 4, "Farouk": 4}, "all_constraints_satisfied": true, "basis": "The 60% rule and 12-account cap force Bauer and Costa to 12 each; after giving Ellis and Farouk their 4-account minimum, the other 8 go to Dumont, the highest earner per account at $147,000, for $4,583,200 expected."}

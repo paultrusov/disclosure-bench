@@ -1,0 +1,1 @@
+{"answer": 165, "basis": "Satisfied required pairs: order_form 32, security_review 20, legal_redline 36, po 30, tax_cert 20, exec_sponsor 27, treating valid_until of 2026-12-05 as unexpired."}

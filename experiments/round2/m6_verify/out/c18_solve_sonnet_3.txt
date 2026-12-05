@@ -1,0 +1,1 @@
+{"answer": 19200, "basis": "6.0% applied to the $320,000 cash collected in Q4, excluding the $180,000 invoiced but unpaid, per Section 2."}

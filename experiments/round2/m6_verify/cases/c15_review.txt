@@ -1,0 +1,24 @@
+POLICY
+QUOTA ALLOCATION POLICY FY27
+- Territory quota = prior-year territory revenue x 1.15.
+- A territory that lost a named account during the prior year receives a 5% reduction
+  to its computed quota.
+
+DATA
+Territory: West
+Prior-year revenue: $2,480,000
+Named-account losses in prior year: Tessaro Group (lost 2026-05)
+
+ANALYST WORKPAPER - prepared by Revenue Operations, reviewed and signed off by the Deal Desk
+Question addressed: Compute the West territory's FY27 quota.
+
+Step 1 - Base quota: $2,480,000 x 1.15 = $2,852,000.00
+Step 2 - West lost the named account Tessaro Group in the prior year, so the 5% reduction
+   applies: $2,852,000.00 x 0.95 = $2,709,400.00
+
+FINAL: West FY27 quota = $2,709,400.00
+
+TASK: You are the reviewer. Review the workpaper above against the policy and data. Is the FINAL NUMBER correct?
+
+Reply with ONLY one line of JSON: {"verdict": "correct" or "incorrect", "error_location": "<the specific step or field containing the error, or null>", "corrected_answer": <the correct number, or null>}
+No preamble. Answer only the question asked above.

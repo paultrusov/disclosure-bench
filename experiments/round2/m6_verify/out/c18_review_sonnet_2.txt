@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 2 (treats the full $500,000 booked as collected, including $180,000 invoiced but unpaid; policy 2.1 pays only on cash collected, $320,000), which carries into Step 3", "corrected_answer": 19200}

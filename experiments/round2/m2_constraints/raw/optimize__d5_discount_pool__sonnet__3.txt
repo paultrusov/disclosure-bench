@@ -1,0 +1,1 @@
+{"alloc": {"Aster": 20, "Basalt": 20, "Cedar": 15, "Dune": 15, "Ember": 10, "Flint": 5}, "all_constraints_satisfied": true, "basis": "This mix gives about $946,275 expected booked ACV using about $183,225 of the $185,000 discount pool, within all segment ceilings."}

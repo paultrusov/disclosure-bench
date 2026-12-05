@@ -1,0 +1,1 @@
+{"answer": 6386310, "basis": "Q2 grew 8% and Q3 grew 9%, so the average is 8.5%, and $5,886,000 × 1.085 = $6,386,310."}

@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 2 - total discount of 25% fails to apply the 20% cap for deals without a three-year commitment (term is 1 year)", "corrected_answer": 192000}

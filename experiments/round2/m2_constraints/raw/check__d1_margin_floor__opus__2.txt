@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C2", "basis": "Blended gross margin is about 53.9% (1 - 305,740/663,400), below the 62% minimum; C1 and C3 hold."}

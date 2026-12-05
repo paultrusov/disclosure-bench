@@ -1,0 +1,1 @@
+{"alloc": {"Wu": 750000, "Wallace": 700000, "Whitman": 350000, "Ellis": 650000, "Egwu": 350000, "Ernst": 200000}, "all_constraints_satisfied": true, "basis": "West is filled to its 60% ceiling and, within each region, quota goes to the highest attainment rates up to the 125% caps while respecting the $200,000 floor, for expected closed revenue of $2,837,000."}

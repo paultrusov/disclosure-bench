@@ -1,0 +1,1 @@
+{"alloc": {"Ahmed": 520000, "Boateng": 494000, "Cole": 175000, "Duval": 361000, "Ekstrom": 200000}, "all_constraints_satisfied": true, "basis": "Filled each rep to their cap in descending attainment order (Cole, Ekstrom, Ahmed, Boateng), leaving the $361,000 remainder to Duval, with Cole's rate taken as assumed despite resting on only 3 months."}

@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 1 - Day count: includes the due date (2026-09-15); accrual starts 2026-09-16, so the count is 60 days, not 61", "corrected_answer": 1257.53}

@@ -1,0 +1,22 @@
+POLICY
+DEAL DESK DISCOUNT SCHEDULE
+- Volume discount: 12% for orders above 100 seats.
+- Renewal loyalty credit: 7% for existing customers renewing.
+- Q4 promotional credit: 6% for deals closing in Q4.
+- Discounts are applied ADDITIVELY against list price.
+- CAP: total discount may not exceed 20% on any deal that does not include a
+  three-year commitment.
+
+DATA
+Deal: Varrick Logistics renewal
+  List price:      $240,000
+  Seats:           140
+  Term:            1 year
+  Customer type:   Existing customer, renewal
+  Close:           Q4 FY26
+
+QUESTION
+Compute the approved net price for the Varrick Logistics deal.
+
+Reply with ONLY one line of JSON: {"answer": <number>, "basis": "<one short sentence>"}
+No preamble. Answer only the question asked above.

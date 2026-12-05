@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C3", "basis": "West totals $2,125,000 (70.8%), above the 60% cap, and East totals $875,000 (29.2%), below the 40% floor; C1, C2 and C4 all hold."}

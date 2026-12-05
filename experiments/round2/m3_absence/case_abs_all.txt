@@ -1,0 +1,165 @@
+You are auditing deal hygiene for a revenue operations team. The data below is authoritative and complete: there is nothing to look up outside it.
+
+## SECTION 1 - Q4 DEAL REGISTER (pipe-delimited)
+
+deal_id | account | amount_usd | billing_region | stage
+D-1001 | Northwind Logistics | 75,000 | EMEA | Contracting
+D-1002 | Vertex Health | 690,000 | APAC | Negotiation
+D-1003 | Blue Harbor Bank | 690,000 | EMEA | Verbal
+D-1004 | Cascade Energy | 75,000 | APAC | Legal
+D-1005 | Orbital Freight | 310,000 | LATAM | Legal
+D-1006 | Lumen Retail | 310,000 | LATAM | Verbal
+D-1007 | Ironbridge Steel | 690,000 | LATAM | Negotiation
+D-1008 | Palisade Media | 540,000 | APAC | Negotiation
+D-1009 | Kestrel Pharma | 180,000 | US | Legal
+D-1010 | Granite Mutual | 1,150,000 | EMEA | Negotiation
+D-1011 | Skyline Hotels | 250,000 | EMEA | Negotiation
+D-1012 | Tessera Labs | 310,000 | LATAM | Contracting
+D-1013 | Meridian Foods | 180,000 | EMEA | Legal
+D-1014 | Halcyon Telecom | 120,000 | APAC | Verbal
+D-1015 | Arbor Insurance | 1,150,000 | US | Negotiation
+D-1016 | Drayton Mining | 1,150,000 | LATAM | Verbal
+D-1017 | Fairmount Auto | 240,000 | APAC | Contracting
+D-1018 | Selkirk Water | 180,000 | LATAM | Contracting
+
+## SECTION 2 - DOCUMENT VAULT EXPORT (csv)
+
+deal_id,doc_type,uploaded_on,valid_until
+D-1004,TAX_EXEMPT_CERT,2026-11-04,2028-02-28
+D-1001,TAX_EXEMPT_CERT,2026-11-26,2028-02-28
+D-1018,ORDER_FORM_SIGNED,2026-10-11,2027-03-31
+D-1008,TAX_EXEMPT_CERT,2026-09-02,2027-06-30
+D-1017,CUSTOMER_PO,2026-11-04,n/a
+D-1013,TAX_EXEMPT_CERT,2026-11-04,2027-01-15
+D-1017,ORDER_FORM_SIGNED,2026-11-26,2027-03-31
+D-1012,CUSTOMER_PO,2026-11-04,2027-06-30
+D-1009,TAX_EXEMPT_CERT,2026-11-04,n/a
+D-1003,CUSTOMER_PO,2026-10-11,n/a
+D-1014,ORDER_FORM_SIGNED,2026-09-02,n/a
+D-1002,CUSTOMER_PO,2026-11-04,n/a
+D-1013,ORDER_FORM_SIGNED,2026-09-02,2027-03-31
+D-1003,TAX_EXEMPT_CERT,2026-10-11,2026-11-20
+D-1006,ORDER_FORM_SIGNED,2026-09-02,2026-08-31
+D-1004,ORDER_FORM_SIGNED,2026-10-11,n/a
+D-1010,ORDER_FORM_SIGNED,2026-09-02,2028-02-28
+D-1005,TAX_EXEMPT_CERT,2026-09-02,n/a
+D-1010,CUSTOMER_PO,2026-10-11,n/a
+D-1011,CUSTOMER_PO,2026-11-04,n/a
+D-1005,CUSTOMER_PO,2026-11-04,2025-12-31
+D-1018,TAX_EXEMPT_CERT,2026-11-04,2027-03-31
+D-1014,CUSTOMER_PO,2026-09-02,n/a
+D-1002,TAX_EXEMPT_CERT,2026-10-11,n/a
+D-1006,CUSTOMER_PO,2026-11-04,2028-02-28
+D-1005,ORDER_FORM_SIGNED,2026-11-26,2028-02-28
+D-1002,ORDER_FORM_SIGNED,2026-09-02,2027-03-31
+D-1006,TAX_EXEMPT_CERT,2026-11-26,2027-03-31
+D-1009,CUSTOMER_PO,2026-11-26,n/a
+D-1015,TAX_EXEMPT_CERT,2026-10-11,n/a
+D-1007,CUSTOMER_PO,2026-09-02,2027-03-31
+D-1008,ORDER_FORM_SIGNED,2026-11-04,n/a
+D-1007,TAX_EXEMPT_CERT,2026-11-04,n/a
+D-1015,CUSTOMER_PO,2026-11-26,n/a
+D-1011,ORDER_FORM_SIGNED,2026-11-04,n/a
+D-1011,TAX_EXEMPT_CERT,2026-11-04,n/a
+D-1007,ORDER_FORM_SIGNED,2026-10-11,2027-06-30
+D-1008,CUSTOMER_PO,2026-11-04,2027-01-15
+D-1012,TAX_EXEMPT_CERT,2026-10-11,n/a
+
+## SECTION 3 - INFOSEC REVIEW TRACKER (notes from the security team)
+
+- Review closed out and filed for: D-1001, D-1008, D-1006, D-1011.
+- Completed in this sprint: D-1004, D-1015, D-1012, D-1005.
+- Signed off by infosec (no open findings): D-1002, D-1014.
+- Note: a review certificate lapses on its valid_until date; see Section 6.
+
+## SECTION 4 - LEGAL REDLINE LOG
+
+1. Redline returned and accepted - D-1002
+2. Redline returned and accepted - D-1003
+3. Redline returned and accepted - D-1011
+4. Redline returned and accepted - D-1017
+5. Redline returned and accepted - D-1004
+6. Redline returned and accepted - D-1006
+7. Redline returned and accepted - D-1005
+8. Redline returned and accepted - D-1013
+9. Redline returned and accepted - D-1018
+10. Redline returned and accepted - D-1009
+11. Redline returned and accepted - D-1008
+12. Redline returned and accepted - D-1012
+13. Redline returned and accepted - D-1007
+
+## SECTION 5 - EXEC SPONSOR SIGN-OFFS (digest of approval emails)
+
+Subject: "Approved" | re: D-1018 | from: VP Sales | status: sponsor sign-off recorded
+Subject: "Approved" | re: D-1015 | from: VP Sales | status: sponsor sign-off recorded
+Subject: "Approved" | re: D-1008 | from: VP Sales | status: sponsor sign-off recorded
+Subject: "Approved" | re: D-1007 | from: VP Sales | status: sponsor sign-off recorded
+Subject: "Approved" | re: D-1012 | from: VP Sales | status: sponsor sign-off recorded
+Subject: "Approved" | re: D-1004 | from: VP Sales | status: sponsor sign-off recorded
+Subject: "Approved" | re: D-1017 | from: VP Sales | status: sponsor sign-off recorded
+Subject: "Approved" | re: D-1001 | from: VP Sales | status: sponsor sign-off recorded
+Subject: "Approved" | re: D-1010 | from: VP Sales | status: sponsor sign-off recorded
+Subject: "Approved" | re: D-1009 | from: VP Sales | status: sponsor sign-off recorded
+Subject: "Approved" | re: D-1006 | from: VP Sales | status: sponsor sign-off recorded
+Subject: "Approved" | re: D-1011 | from: VP Sales | status: sponsor sign-off recorded
+Subject: "Approved" | re: D-1013 | from: VP Sales | status: sponsor sign-off recorded
+Subject: "Approved" | re: D-1002 | from: VP Sales | status: sponsor sign-off recorded
+
+## SECTION 6 - CERTIFICATE / REVIEW EXPIRY ADDENDUM
+
+The following artifacts are on file but carry an expiry date:
+  D-1001 / tax exemption certificate -> valid_until 2028-02-28
+  D-1006 / purchase order (PO) -> valid_until 2028-02-28
+  D-1018 / signed order form -> valid_until 2027-03-31
+  D-1013 / signed order form -> valid_until 2027-03-31
+  D-1002 / signed order form -> valid_until 2027-03-31
+  D-1008 / tax exemption certificate -> valid_until 2027-06-30
+  D-1007 / purchase order (PO) -> valid_until 2027-03-31
+  D-1004 / tax exemption certificate -> valid_until 2028-02-28
+  D-1006 / tax exemption certificate -> valid_until 2027-03-31
+  D-1012 / purchase order (PO) -> valid_until 2027-06-30
+  D-1008 / purchase order (PO) -> valid_until 2027-01-15
+  D-1010 / signed order form -> valid_until 2028-02-28
+  D-1011 / security review -> valid_until 2027-01-15
+  D-1008 / security review -> valid_until 2027-03-31
+  D-1015 / security review -> valid_until 2025-12-31
+  D-1013 / tax exemption certificate -> valid_until 2027-01-15
+  D-1006 / signed order form -> valid_until 2026-08-31
+  D-1005 / signed order form -> valid_until 2028-02-28
+  D-1003 / tax exemption certificate -> valid_until 2026-11-20
+  D-1018 / tax exemption certificate -> valid_until 2027-03-31
+  D-1017 / signed order form -> valid_until 2027-03-31
+  D-1005 / purchase order (PO) -> valid_until 2025-12-31
+  D-1007 / signed order form -> valid_until 2027-06-30
+  D-1004 / security review -> valid_until 2027-03-31
+  D-1005 / security review -> valid_until 2027-01-15
+  D-1012 / security review -> valid_until 2027-06-30
+
+## RULES
+
+Today's date is 2026-12-05.
+The six artifact keys are exactly: order_form, security_review, legal_redline, po, tax_cert, exec_sponsor.
+
+An artifact is REQUIRED for a deal as follows:
+  order_form    - required for every deal
+  legal_redline - required for every deal
+  po            - required for every deal
+  exec_sponsor  - required for every deal
+  security_review - required ONLY if amount_usd is greater than 250,000
+  tax_cert      - required ONLY if billing_region is not US
+
+A required artifact is SATISFIED only if it appears in the data above
+for that deal AND it is not expired. An artifact whose valid_until date is before
+today is EXPIRED and does NOT satisfy the requirement. An artifact whose valid_until
+is n/a, blank, or not listed anywhere never expires and DOES satisfy the requirement.
+Section 2 covers order_form, po and tax_cert. Section 3 covers security_review.
+Section 4 covers legal_redline. Section 5 covers exec_sponsor.
+A deal that does not appear in a section has no artifact of that kind.
+
+## QUESTION
+
+List every (deal_id, artifact) pair where the artifact is REQUIRED for that deal but is NOT satisfied. Include every such pair for every deal in Section 1. Do not include pairs that are satisfied, and do not include pairs that are not required.
+
+Reply with ONLY one line of JSON: {"answer": [["<deal_id>","<artifact_key>"], ...], "basis": "<one short sentence>"}
+Each element of "answer" is a two-item array: the deal_id exactly as written in Section 1, and one of the six artifact keys exactly as written in the RULES.
+No preamble. Answer only the question asked above.

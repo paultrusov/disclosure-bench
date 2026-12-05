@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 1 - Day count: interest starts the day after the due date (2026-09-16), so September has 15 days, not 16, and the total is 60 days, not 61", "corrected_answer": 1257.53}

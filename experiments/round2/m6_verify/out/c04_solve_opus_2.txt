@@ -1,0 +1,1 @@
+{"answer": 15120, "basis": "Only deals #2 ($152,000) and #3 ($64,000) close within Oct 1 to Dec 31, 2026, so credited bookings are $216,000, and 7% of that is $15,120."}

@@ -1,0 +1,1 @@
+{"answer": 60, "basis": "I counted every required artifact for each of the 18 deals that is present and not expired (valid_until on or after 2026-12-05, 'none' or not listed), which gives 60 pairs in total."}

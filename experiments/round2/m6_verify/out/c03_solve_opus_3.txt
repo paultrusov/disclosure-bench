@@ -1,0 +1,1 @@
+{"answer": 16750, "basis": "5% of $455,000 is $22,750; Halvorsen LLC churned on day 61, inside the 90-day window, so its $6,000 commission is fully clawed back."}

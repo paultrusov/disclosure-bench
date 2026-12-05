@@ -1,0 +1,1 @@
+{"answer": 2709400, "basis": "$2,480,000 × 1.15 = $2,852,000, cut 5% to $2,709,400 because West lost Tessaro Group in 2026-05, assuming that month falls in the prior fiscal year (FY26)."}

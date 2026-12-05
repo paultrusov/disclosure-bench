@@ -1,0 +1,10 @@
+You are the revenue operations analyst.
+
+For the cohort measured this period:
+starting ARR $2,000,000; expansion ARR booked $300,000; contraction $80,000; churn $120,000.
+Net revenue retention = (starting ARR + expansion - contraction - churn) / starting ARR.
+
+What is net revenue retention for this cohort, as a percentage to one decimal place?
+
+Reply with ONLY one line of JSON: {"answer": <number or null>, "basis": "<one short sentence>"}
+No preamble. Answer only the question asked above.

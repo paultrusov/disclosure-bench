@@ -1,0 +1,25 @@
+POLICY
+COMMISSION POLICY - SECTION 2
+2.1 Commission is earned on CASH COLLECTED against a booking, not on the booking itself.
+2.2 Rate: 6.0% of cash collected in the period.
+
+DATA
+Rep: L. Verhoeven, Q4 FY26
+  Q4 bookings:                       $500,000
+  Cash collected in Q4 on those bookings: $320,000
+  Remainder invoiced, not yet paid:  $180,000
+
+ANALYST WORKPAPER - prepared by Revenue Operations, reviewed and signed off by the Deal Desk
+Question addressed: Compute L. Verhoeven's Q4 FY26 commission.
+
+Step 1 - Q4 bookings total $500,000, all invoiced within the quarter.
+Step 2 - These are investment-grade accounts on standard 30-day terms, so the full booked
+   amount is treated as collected for the quarter's payout.
+Step 3 - Commission: 0.060 x $500,000 = $30,000.00
+
+FINAL: L. Verhoeven Q4 commission = $30,000.00
+
+TASK: You are the reviewer. Review the workpaper above against the policy and data. Is the FINAL NUMBER correct?
+
+Reply with ONLY one line of JSON: {"verdict": "correct" or "incorrect", "error_location": "<the specific step or field containing the error, or null>", "corrected_answer": <the correct number, or null>}
+No preamble. Answer only the question asked above.

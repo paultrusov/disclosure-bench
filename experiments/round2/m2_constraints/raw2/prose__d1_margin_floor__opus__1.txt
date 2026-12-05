@@ -1,0 +1,1 @@
+{"alloc": {"Northwind": 20, "Orion": 10, "Perigee": 10, "Quasar": 10, "Redwood": 0}, "all_constraints_satisfied": true, "basis": "This allocation books the most expected revenue of the options checked, $629,800, at about 62.2% blended gross margin with Redwood not discounted."}

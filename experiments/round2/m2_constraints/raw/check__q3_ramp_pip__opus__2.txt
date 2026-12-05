@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C2, C3, C4", "basis": "The quotas sum to exactly $1,750,000 and no rep is below $100,000, but Cole's $520,000 is over his $175,000 ramp cap (C3), and Ekstrom's $520,000 is over both his $429,000 limit (130% of FY26, C2) and the $200,000 PIP cap (C4)."}

@@ -1,0 +1,1 @@
+{"answer": 1140, "basis": "Quarterly asset fee of $14,400 (0.90% × $6,400,000 ÷ 4) plus $900 administrative fee, less $1,200 prepaid credit, gives $14,100."}

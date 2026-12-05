@@ -1,0 +1,1 @@
+{"answer": 15120, "basis": "Only deals #2 ($152,000) and #3 ($64,000) close between Oct 1 and Dec 31, 2026, so $216,000 × 7% = $15,120."}

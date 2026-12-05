@@ -1,0 +1,1 @@
+{"alloc": {"Vance": 120000, "Whitby": 120000, "Xu": 120000, "Yeates": 80000, "Zabel": 0, "Aguila": 0}, "all_constraints_satisfied": true, "basis": "After the 12% reserve, $440,000 goes to the eligible reps with the highest revenue per dollar, each up to the $120,000 cap, for $3,472,000 in total incremental revenue."}

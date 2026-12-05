@@ -1,0 +1,1 @@
+{"answer": 2709400, "basis": "$2,480,000 × 1.15 = $2,852,000, cut 5% to $2,709,400 for losing Tessaro Group in 2026-05, assuming that falls in the prior year (the policy doesn't define FY dates)."}

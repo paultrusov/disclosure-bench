@@ -1,0 +1,1 @@
+{"answer": 60, "basis": "Counted required artifacts present and not expired as of 2026-12-05 across all 18 deals, applying Section 6 expiry dates (including for security reviews) and treating a valid_until equal to today as still valid."}

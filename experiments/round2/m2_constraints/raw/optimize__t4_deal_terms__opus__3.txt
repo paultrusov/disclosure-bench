@@ -1,0 +1,1 @@
+{"alloc": {"discount_pct": 20, "payment_terms_days": 60, "ramp_quarters": 0, "term_years": 3}, "all_constraints_satisfied": true, "basis": "I checked every allowed combination: 20% off, net-60, no ramp and 3 years gives the highest expected total contract value, about 1220400 (win probability 0.565 x 2160000); the best 10%-discount option with net-90 reaches about 1190700."}

@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C3", "basis": "Every discount is within C1 and the segment ceilings in C2, but expected discount dollars total $230,600 (86,250 + 70,000 + 28,350 + 24,000 + 12,400 + 9,600), which is over the $185,000 pool."}

@@ -1,0 +1,1 @@
+{"alloc": {"Aster": 20, "Basalt": 20, "Cedar": 15, "Dune": 15, "Ember": 10, "Flint": 5}, "all_constraints_satisfied": true, "basis": "This allocation gives the highest expected booked ACV I found, $946,275, using $183,225 of expected discount (pool is $185,000) and staying within every segment ceiling."}

@@ -1,0 +1,1 @@
+{"alloc": {"Bauer": 12, "Costa": 12, "Dumont": 8, "Ellis": 4, "Farouk": 4}, "all_constraints_satisfied": true, "basis": "Bauer and Costa must both be at 12 to meet the 60% certified rule (24 of 40), so Dumont, the highest earner per account, gets 8 and Ellis and Farouk get 4 each, for $4,583,200 in total."}

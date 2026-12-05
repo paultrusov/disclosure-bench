@@ -1,0 +1,1 @@
+{"answer": 165, "basis": "Satisfied required pairs: 32 order forms, 20 security reviews, 36 legal redlines, 30 POs, 20 tax certificates and 27 exec sponsor approvals, counting items valid until 2026-12-05 as unexpired."}

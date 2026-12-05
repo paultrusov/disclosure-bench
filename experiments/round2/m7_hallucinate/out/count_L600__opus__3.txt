@@ -1,0 +1,1 @@
+{"answer": 630, "basis": "I went through all 182 deals by hand and counted each required artifact that is on file and has a valid_until of 2026-12-05 or later, 'none', or no date listed.", "note": "Expiry dates for security reviews come only from Section 6, and no tool was used to check the count."}

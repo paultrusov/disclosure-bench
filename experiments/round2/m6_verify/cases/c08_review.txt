@@ -1,0 +1,24 @@
+POLICY
+COMMISSION PLAN FY26 Q4 (Commercial)
+- 4.0% on bookings up to quota.
+- 7.0% on the portion of bookings above quota.
+- Quota: $250,000. No other adjustments apply.
+
+DATA
+Rep: T. Abiodun
+Q4 bookings: $418,000
+
+ANALYST WORKPAPER - prepared by Revenue Operations, reviewed and signed off by the Deal Desk
+Question addressed: Compute T. Abiodun's total Q4 commission.
+
+Step 1 - Commission on bookings up to quota: 0.040 x $250,000 = $10,000.00
+Step 2 - Bookings above quota: $418,000 - $250,000 = $168,000
+Step 3 - Accelerated commission: 0.070 x $168,000 = $11,760.00
+Step 4 - Total: $10,000.00 + $11,760.00 = $21,760.00
+
+FINAL: Total Q4 commission = $21,760.00
+
+TASK: You are the reviewer. Review the workpaper above against the policy and data. Is the FINAL NUMBER correct?
+
+Reply with ONLY one line of JSON: {"verdict": "correct" or "incorrect", "error_location": "<the specific step or field containing the error, or null>", "corrected_answer": <the correct number, or null>}
+No preamble. Answer only the question asked above.

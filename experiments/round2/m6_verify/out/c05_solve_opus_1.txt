@@ -1,0 +1,1 @@
+{"answer": 30000, "basis": "The asset-based fee is $14,250,000 × 0.80% ÷ 4 = $28,500, and adding the $1,500 flat platform fee gives $30,000."}

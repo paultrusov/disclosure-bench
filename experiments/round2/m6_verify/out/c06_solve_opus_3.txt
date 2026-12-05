@@ -1,0 +1,1 @@
+{"answer": 34250, "basis": "The annual fee is $50,000 + $70,000 + $17,000 = $137,000, and one quarter of that is $34,250."}

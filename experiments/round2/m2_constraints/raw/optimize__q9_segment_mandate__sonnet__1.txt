@@ -1,0 +1,1 @@
+{"alloc": {"Nakamura": 320000, "Oyelaran": 520000, "Petrov": 120000, "Quint": 676000, "Rossi": 160000, "Singh": 780000, "Tan": 624000}, "all_constraints_satisfied": true, "basis": "SMB is filled to its 30% cap ($960,000) and each segment's quota goes to the highest attainment rates first, up to the 130% caps, while respecting the $120,000 floor and the $3,200,000 total."}

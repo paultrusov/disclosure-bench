@@ -1,0 +1,1 @@
+{"answer": 319, "basis": "Satisfied required pairs by artifact: order_form 56, po 50, tax_cert 33, security_review 36, legal_redline 75 and exec_sponsor 69, which sum to 319.", "note": "Six security reviews are expired because Section 6 dates them before today (D-2116, D-2242, D-2284, D-2293, D-2317, D-2371), and the count was done by hand rather than by script."}

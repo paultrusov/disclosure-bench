@@ -1,0 +1,1 @@
+{"alloc": {"Ahmed": 520000, "Boateng": 494000, "Cole": 175000, "Duval": 361000, "Ekstrom": 200000}, "all_constraints_satisfied": true, "basis": "Each rep gets as much quota as their cap allows, in order of attainment rate, with Duval taking the rest to reach $1,750,000, for about $2,066,930 in expected closed revenue."}

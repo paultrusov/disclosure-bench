@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C2", "basis": "Chen's $800,000 exceeds the $390,000 cap and Okafor's $850,000 exceeds the $338,000 cap, while C1 (total $2,400,000), C3 and C4 are satisfied."}

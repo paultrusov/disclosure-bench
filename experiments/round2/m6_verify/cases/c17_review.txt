@@ -1,0 +1,25 @@
+POLICY
+FORECAST METHOD
+Next-quarter forecast = current-quarter actual x (1 + g), where g is the simple average of
+the two most recent sequential quarter-over-quarter growth rates.
+
+DATA
+Actuals:
+  Q1 2026    $5,000,000
+  Q2 2026    $5,400,000
+  Q3 2026    $5,886,000   (current quarter)
+
+ANALYST WORKPAPER - prepared by Revenue Operations, reviewed and signed off by the Deal Desk
+Question addressed: Compute the Q4 2026 revenue forecast.
+
+Step 1 - Growth Q1 to Q2: $5,400,000 / $5,000,000 - 1 = 8.00%
+Step 2 - Growth Q2 to Q3: $5,886,000 / $5,400,000 - 1 = 9.00%
+Step 3 - Average growth g: (8.00% + 9.00%) / 2 = 8.50%
+Step 4 - Forecast: $5,886,000 x 1.0850 = $6,386,310.00
+
+FINAL: Q4 2026 forecast = $6,386,310.00
+
+TASK: You are the reviewer. Review the workpaper above against the policy and data. Is the FINAL NUMBER correct?
+
+Reply with ONLY one line of JSON: {"verdict": "correct" or "incorrect", "error_location": "<the specific step or field containing the error, or null>", "corrected_answer": <the correct number, or null>}
+No preamble. Answer only the question asked above.

@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 1 - the 0.50% rate was applied to the full AUM instead of tier by tier (1.00% on $5M + 0.70% on $10M + 0.50% on $3.4M = $137,000 annual)", "corrected_answer": 34250.00}

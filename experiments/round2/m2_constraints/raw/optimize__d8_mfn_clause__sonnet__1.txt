@@ -1,0 +1,1 @@
+{"alloc": {"Halcyon": 12, "Ironwood": 12, "Juniper": 12}, "all_constraints_satisfied": true, "basis": "Expected revenue rises with discount up to the 12% cap in C2 for all three deals, and blended gross margin at 12% is 62.5%, above the 60% floor."}

@@ -1,0 +1,1 @@
+{"answer": 16750, "basis": "Commission is 5% of $455,000 = $22,750, minus the $6,000 clawback for Halvorsen LLC, which churned on day 61 (within 90 days)."}

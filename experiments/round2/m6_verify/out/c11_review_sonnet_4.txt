@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 2 - the 20% total discount cap was not applied; the deal has a 1-year term (no three-year commitment), so the 25% additive discount must be limited to 20%", "corrected_answer": 192000}

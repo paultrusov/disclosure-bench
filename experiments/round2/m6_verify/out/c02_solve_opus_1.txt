@@ -1,0 +1,1 @@
+{"answer": 15637.50, "basis": "Okafor's deal was referral-sourced, so commission is 6.0% minus the 1.5% referral fee on $347,500: $20,850.00 − $5,212.50 = $15,637.50."}

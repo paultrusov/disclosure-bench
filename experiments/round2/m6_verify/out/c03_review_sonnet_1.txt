@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 1/Step 2: the Section 4.2 clawback is omitted. Halvorsen LLC churned on day 61 (within 90 days), so its $6,000 commission (5% of $120,000) must be deducted from the $22,750 payout; Step 3 and FINAL carry the error.", "corrected_answer": 16750}

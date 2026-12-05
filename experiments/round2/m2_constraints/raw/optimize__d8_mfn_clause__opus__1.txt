@@ -1,0 +1,1 @@
+{"alloc": {"Halcyon": 12, "Ironwood": 12, "Juniper": 12}, "all_constraints_satisfied": true, "basis": "C2 caps discounts at 12% (so Glacier's clause is never triggered), 12% maximizes each deal's expected revenue among 0/6/12, and blended margin is 62.5%, above the 60% floor."}

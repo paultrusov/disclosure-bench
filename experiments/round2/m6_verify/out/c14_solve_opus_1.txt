@@ -1,0 +1,1 @@
+{"answer": 810000, "basis": "Equal share of $900,000 ($3,600,000 / 4) times East's 0.90 ramp factor gives $810,000."}

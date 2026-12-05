@@ -1,0 +1,1 @@
+{"answer": 192000, "basis": "The discounts add up to 25% (12% volume + 7% renewal + 6% Q4), but this is a 1-year deal with no three-year commitment, so the 20% cap applies: $240,000 × 0.80 = $192,000."}

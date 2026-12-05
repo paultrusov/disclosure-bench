@@ -1,0 +1,1 @@
+{"alloc": {"Ahmed": 520000, "Boateng": 494000, "Cole": 175000, "Duval": 361000, "Ekstrom": 200000}, "all_constraints_satisfied": true, "basis": "Filled quota to each cap in descending attainment-rate order (Cole, Ekstrom, Ahmed, Boateng), with the remainder to Duval, assuming rates hold at any quota level (Cole's rests on only 3 months of data)."}

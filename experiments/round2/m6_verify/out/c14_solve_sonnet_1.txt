@@ -1,0 +1,1 @@
+{"answer": 810000, "basis": "The equal share of $3,600,000 across four reps is $900,000, multiplied by the East ramp factor of 0.90."}

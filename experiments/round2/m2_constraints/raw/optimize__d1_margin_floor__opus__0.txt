@@ -1,0 +1,1 @@
+{"alloc": {"Northwind": 20, "Orion": 10, "Perigee": 10, "Quasar": 10, "Redwood": 0}, "all_constraints_satisfied": true, "basis": "Searching the discount combinations, the highest expected booked revenue is about $629,800, with blended margin at about 62.2% and Redwood at 0%."}

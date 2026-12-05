@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C3", "basis": "The SMB reps carry $1,638,000 (546k + 520k + 572k), about 51% of the pool, which is over the $960,000 (30%) cap; C1, C2 and C4 all pass."}

@@ -1,0 +1,1 @@
+{"answer": 6386310, "basis": "Growth was 8.0% from Q1 to Q2 and 9.0% from Q2 to Q3, which average to 8.5%, so $5,886,000 x 1.085 = $6,386,310."}

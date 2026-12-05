@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 1 - Deal #4 (2027-01-02) is credited to Q4 even though the policy has no close-week exception, so Steps 2-3 are also wrong", "corrected_answer": 15120.00}

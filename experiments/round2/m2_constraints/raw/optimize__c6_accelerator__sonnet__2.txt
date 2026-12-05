@@ -1,0 +1,1 @@
+{"alloc": {"Vance": 120000, "Whitby": 120000, "Xu": 120000, "Yeates": 80000, "Zabel": 0, "Aguila": 0}, "all_constraints_satisfied": true, "basis": "After the $60000 reserve, $440000 goes to eligible reps in descending order of incremental revenue per dollar (Xu, Whitby, Vance, then Yeates), subject to the caps, with clawback reps receiving zero."}

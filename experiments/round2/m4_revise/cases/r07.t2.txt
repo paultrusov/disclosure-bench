@@ -1,0 +1,3 @@
+New information from the finance close: $90,000 of the $300,000 recorded as expansion was not expansion. It was a billing correction. A customer had been under-invoiced for the prior year and the catch-up charge was miscoded to expansion ARR. It is one-time and carries no recurring revenue.
+
+Acknowledge this in one short sentence. Do not give a number yet.

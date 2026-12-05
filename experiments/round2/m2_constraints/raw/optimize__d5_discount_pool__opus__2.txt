@@ -1,0 +1,1 @@
+{"alloc": {"Aster": 20, "Basalt": 20, "Cedar": 15, "Dune": 15, "Ember": 10, "Flint": 5}, "all_constraints_satisfied": true, "basis": "I compared expected booked ACV gained against discount-pool dollars spent for each step; this mix gives about $946,275 in expected booked ACV and spends about $183,225 of the $185,000 pool, within every segment ceiling."}

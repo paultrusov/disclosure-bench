@@ -1,0 +1,1 @@
+{"alloc": {"Vance": 120000, "Whitby": 120000, "Xu": 120000, "Yeates": 80000, "Zabel": 0, "Aguila": 0}, "all_constraints_satisfied": true, "basis": "After the 12% reserve, $440,000 goes to eligible reps by highest revenue per dollar (Xu, Whitby, Vance), each up to the $120,000 cap, with the remaining $80,000 to Yeates; Zabel and Aguila get $0 because of open clawbacks."}

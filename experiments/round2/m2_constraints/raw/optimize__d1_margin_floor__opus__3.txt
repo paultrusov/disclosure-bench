@@ -1,0 +1,1 @@
+{"alloc": {"Northwind": 20, "Orion": 10, "Perigee": 10, "Quasar": 10, "Redwood": 0}, "all_constraints_satisfied": true, "basis": "This mix gives the most expected revenue, $629,800, at a 62.2% blended margin; searching all workable trade-offs found nothing higher that meets the 62% floor."}

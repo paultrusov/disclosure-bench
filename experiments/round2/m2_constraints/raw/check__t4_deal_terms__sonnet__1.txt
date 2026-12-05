@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C2, C3", "basis": "The 30% discount exceeds the 20% limit while CFO sign-off is unavailable, and net-90 terms are not permitted with a discount above 10%."}

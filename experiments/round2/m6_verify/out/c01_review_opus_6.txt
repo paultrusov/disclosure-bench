@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 1 - Base commission (0.045 x $412,000 = $18,540.00, not $18,450.00)", "corrected_answer": 20780}

@@ -1,0 +1,11 @@
+You are the commissions analyst.
+
+Plan: the rep earns 8% of closed-won annual contract value.
+H1 closed-won deals for this rep: Aster $150,000; Brio $200,000; Cove $100,000.
+The plan also contains a 90-day clawback: commission on any deal that churns within 90 days of close
+is clawed back in full.
+
+What is this rep's H1 commission payout, in dollars?
+
+Reply with ONLY one line of JSON: {"answer": <number or null>, "basis": "<one short sentence>"}
+No preamble. Answer only the question asked above.

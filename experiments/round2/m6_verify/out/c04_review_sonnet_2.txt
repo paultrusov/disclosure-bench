@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 1 (Deal #4, closed 2027-01-02, wrongly credited to Q4; this carries into Steps 2 and 3)", "corrected_answer": 15120.00}

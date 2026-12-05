@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 2 - the 25% total discount is over the 20% cap for deals without a three-year commitment (this deal has a 1-year term)", "corrected_answer": 192000}

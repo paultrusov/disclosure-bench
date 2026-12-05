@@ -1,0 +1,1 @@
+{"answer": 6386310, "basis": "QoQ growth was 8.0% for Q2 and 9.0% for Q3; their average is 8.5%, and $5,886,000 x 1.085 = $6,386,310."}

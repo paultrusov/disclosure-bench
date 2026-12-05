@@ -1,0 +1,1 @@
+{"answer": 8978200, "basis": "Q2 to Q3 2026 sequential growth was 10% (8,162,000 / 7,420,000), applied to the Q3 2026 actual of $8,162,000."}

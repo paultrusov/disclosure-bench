@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C2", "basis": "The total is exactly $2,400,000 and C3 and C4 hold, but Chen's $800,000 is above his $390,000 cap and Okafor's $850,000 is above her $338,000 cap (130% of FY26 quota)."}

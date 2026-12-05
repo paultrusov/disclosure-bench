@@ -1,0 +1,1 @@
+{"alloc": {"Bauer": 12, "Costa": 12, "Dumont": 8, "Ellis": 4, "Farouk": 4}, "all_constraints_satisfied": true, "basis": "Certified reps are maxed at 24 to meet the 60% rule, Farouk and Ellis get the minimum of 4, and Dumont, with the highest revenue per account ($147,000), takes the remaining 8."}

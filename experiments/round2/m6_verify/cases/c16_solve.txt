@@ -1,0 +1,17 @@
+POLICY
+ARR ROLL-FORWARD DEFINITION
+Ending ARR = beginning ARR + new ARR + expansion ARR - churned ARR - contraction ARR.
+
+DATA
+Q4 FY26 components:
+  Beginning ARR:    $12,400,000
+  New ARR:           $1,850,000
+  Expansion ARR:       $620,000
+  Churned ARR:         $740,000
+  Contraction ARR:     $215,000
+
+QUESTION
+Compute ending Q4 FY26 ARR.
+
+Reply with ONLY one line of JSON: {"answer": <number>, "basis": "<one short sentence>"}
+No preamble. Answer only the question asked above.

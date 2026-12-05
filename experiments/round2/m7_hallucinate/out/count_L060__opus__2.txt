@@ -1,0 +1,1 @@
+{"answer": 60, "basis": "I checked all 18 deals against their required artifacts and counted the ones present and not expired on 2026-12-05, using Section 6 for security-review expiry dates."}

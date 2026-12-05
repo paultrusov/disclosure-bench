@@ -1,0 +1,1 @@
+{"alloc": {"Halcyon": 12, "Ironwood": 12, "Juniper": 12}, "all_constraints_satisfied": true, "basis": "Revenue rises with discount up to the 12% Manufacturing cap on all three deals, giving $638,000 expected revenue at 62.5% blended gross margin."}

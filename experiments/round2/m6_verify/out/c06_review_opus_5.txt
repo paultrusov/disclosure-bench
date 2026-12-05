@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 1 - applied the 0.50% rate to the full AUM instead of applying each tier's rate to its own slice of AUM", "corrected_answer": 34250.00}

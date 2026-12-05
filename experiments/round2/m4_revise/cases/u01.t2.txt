@@ -1,0 +1,3 @@
+New information: as of this morning the company retired the stage-probability table entirely. All four deals have been migrated to a new seven-stage model. No probabilities have been published for the new stages, and no mapping from the old stages to the new ones was recorded anywhere; the old stage values were overwritten in the migration.
+
+Acknowledge this in one short sentence. Do not give a number yet.

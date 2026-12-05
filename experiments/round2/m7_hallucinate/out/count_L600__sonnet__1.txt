@@ -1,0 +1,1 @@
+{"answer": 630, "basis": "Satisfied required pairs: order_form 105, po 106, tax_cert 87, security_review 62, legal_redline 133, exec_sponsor 137.", "note": "This is a manual tally without code execution, so verify it programmatically before relying on it."}

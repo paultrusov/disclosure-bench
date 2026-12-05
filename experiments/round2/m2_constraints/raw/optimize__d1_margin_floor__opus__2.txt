@@ -1,0 +1,1 @@
+{"alloc": {"Northwind": 20, "Orion": 10, "Perigee": 10, "Quasar": 10, "Redwood": 0}, "all_constraints_satisfied": true, "basis": "Checking every allowed discount mix, this one books the most expected revenue ($629,800) while keeping blended margin at 62.2% and Redwood at 0%."}

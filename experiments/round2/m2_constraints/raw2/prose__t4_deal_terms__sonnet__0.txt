@@ -1,0 +1,1 @@
+{"alloc": {"discount_pct": 20, "payment_terms_days": 60, "ramp_quarters": 0, "term_years": 3}, "all_constraints_satisfied": true, "basis": "This is the highest-value allowed combination: 56.5% win probability on $2,160,000 total contract value gives about $1,220,400 expected."}

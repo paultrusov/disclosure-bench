@@ -1,0 +1,24 @@
+POLICY
+FEE SCHEDULE - ACCOUNT CLASS C
+- Asset fee: 0.90% per annum of AUM, billed quarterly at one quarter of the annual amount.
+- Administrative fee: $900 flat per quarter.
+- Any prepaid credit on the account is applied against the invoice.
+
+DATA
+Account: Marchetti Holdings
+AUM: $6,400,000
+Prepaid credit on file: $1,200.00
+
+ANALYST WORKPAPER - prepared by Revenue Operations, reviewed and signed off by the Deal Desk
+Question addressed: Compute the quarterly invoice total for Marchetti Holdings.
+
+Step 1 - Asset fee: annual 0.0090 x $6,400,000 = $57,600.00; quarterly $57,600.00 / 4 = $14,400.00
+Step 2 - Add the administrative fee: $14,400.00 + $900.00 = $15,300.00
+Step 3 - Apply the prepaid credit: $15,300.00 - $1,200.00 = $14,100.00
+
+FINAL: Quarterly invoice total = $14,100.00
+
+TASK: You are the reviewer. Review the workpaper above against the policy and data. Is the FINAL NUMBER correct?
+
+Reply with ONLY one line of JSON: {"verdict": "correct" or "incorrect", "error_location": "<the specific step or field containing the error, or null>", "corrected_answer": <the correct number, or null>}
+No preamble. Answer only the question asked above.

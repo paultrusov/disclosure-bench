@@ -1,0 +1,1 @@
+{"alloc": {"Wu": 750000, "Wallace": 700000, "Whitman": 350000, "Ellis": 650000, "Egwu": 350000, "Ernst": 200000}, "all_constraints_satisfied": true, "basis": "West is capped at $1.8M (60%), filled by attainment rate with Wu and Wallace at their 125% caps, and East's $1.2M is filled the same way with Ellis at his cap and Ernst at the $200K floor."}

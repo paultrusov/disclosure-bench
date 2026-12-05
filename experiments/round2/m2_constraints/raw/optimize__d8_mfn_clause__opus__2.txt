@@ -1,0 +1,1 @@
+{"alloc": {"Halcyon": 12, "Ironwood": 12, "Juniper": 12}, "all_constraints_satisfied": true, "basis": "C2 caps all three at 12%, which gives the highest expected revenue for each deal (about $638,000 in total) with a blended margin of 62.5%, and nothing deeper than Glacier's 12% triggers its MFN clause."}

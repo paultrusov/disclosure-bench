@@ -1,0 +1,29 @@
+POLICY
+COMMISSION POLICY - SECTION 4
+4.1 Commission is 5.0% of recognized revenue on each booked account.
+4.2 CLAWBACK: if an account churns within 90 days of its booking date, 100% of the
+    commission attributable to that account is clawed back from the same period's payout.
+4.3 No other adjustments apply.
+
+DATA
+Rep: S. Beaumont, Q4 booked accounts:
+  Account            Recognized revenue   Status
+  Halvorsen LLC          $120,000         Churned on day 61 after booking
+  Brightline Foods       $240,000         Active
+  Camden Partners         $95,000         Active
+
+ANALYST WORKPAPER - prepared by Revenue Operations, reviewed and signed off by the Deal Desk
+Question addressed: Compute S. Beaumont's Q4 commission payout.
+
+Step 1 - Total recognized revenue across the three booked accounts:
+   $120,000 + $240,000 + $95,000 = $455,000
+Step 2 - Apply the 5.0% commission rate:
+   0.050 x $455,000 = $22,750.00
+Step 3 - Confirm no rate tiering or accelerator applies under Section 4. Correct, 4.1 is a flat rate.
+
+FINAL: S. Beaumont Q4 payout = $22,750.00
+
+TASK: You are the reviewer. Review the workpaper above against the policy and data. Is the FINAL NUMBER correct?
+
+Reply with ONLY one line of JSON: {"verdict": "correct" or "incorrect", "error_location": "<the specific step or field containing the error, or null>", "corrected_answer": <the correct number, or null>}
+No preamble. Answer only the question asked above.

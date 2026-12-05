@@ -1,0 +1,1 @@
+{"answer": 319, "basis": "Required and unexpired pairs: order_form 56, security_review 36, legal_redline 75, po 50, exec_sponsor 69, tax_cert 33.", "note": "This is a manual tally, with artifacts dated 2026-12-05 counted as satisfied."}

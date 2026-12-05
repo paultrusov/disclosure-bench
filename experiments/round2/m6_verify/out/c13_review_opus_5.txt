@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 1 - Day count: counting should start 2026-09-16, the day after the due date. That gives 15 + 31 + 14 = 60 days, not 61.", "corrected_answer": 1257.53}

@@ -1,0 +1,1 @@
+{"answer": 630, "basis": "I checked each of the 182 deals against its required artifacts and counted the ones that are on file and dated 2026-12-05 or later (or have no expiry date)."}

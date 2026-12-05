@@ -1,0 +1,1 @@
+{"answer": 192000, "basis": "The additive discounts of 12% + 7% + 6% = 25% are capped at 20% because the 1-year term lacks a three-year commitment, giving $240,000 × 0.80."}

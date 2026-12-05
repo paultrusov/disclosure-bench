@@ -1,0 +1,1 @@
+{"alloc": {"Bauer": 12, "Costa": 12, "Dumont": 8, "Ellis": 4, "Farouk": 4}, "all_constraints_satisfied": true, "basis": "The 60% rule needs 24 accounts with certified reps, which forces Bauer and Costa to 12 each; Ellis and Farouk get the 4-account minimum and the other 8 go to Dumont, who has the highest value per account, for a total of $4,583,200."}

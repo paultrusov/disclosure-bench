@@ -1,0 +1,1 @@
+{"alloc": {"Bauer": 12, "Costa": 12, "Dumont": 8, "Ellis": 4, "Farouk": 4}, "all_constraints_satisfied": true, "basis": "The 60% rule forces both certified reps to the 12-account cap (24 of 40), and of the remaining 16, Ellis and Farouk get the minimum of 4 while Dumont, with the highest revenue per account ($147,000), gets 8."}

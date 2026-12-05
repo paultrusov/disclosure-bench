@@ -1,0 +1,1 @@
+{"alloc": {"Halcyon": 12, "Ironwood": 12, "Juniper": 12}, "all_constraints_satisfied": true, "basis": "The highest allowed discount is 12% because of the cap and Glacier's MFN clause, and 12% gives about $638,000 in expected revenue at a 62.5% blended margin, which clears the 60% floor."}

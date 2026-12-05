@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C1, C2, C3, C4", "basis": "The payouts add up to $500,000 instead of $440,000 (C1). Whitby, Xu and Zabel each get $150,000, above the $120,000 cap (C2). Whitby's payout is over his $135,000 limit and Xu's is over her $127,500 limit (C3). Zabel and Aguila have open clawbacks but are not at $0 (C4)."}

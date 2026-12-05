@@ -1,0 +1,1 @@
+{"answer": 19200, "basis": "Commission is 6.0% of the $320,000 cash collected in Q4 (policy 2.1 and 2.2); the unpaid $180,000 earns nothing until collected."}

@@ -1,0 +1,1 @@
+{"alloc": {"Ahmed": 520000, "Boateng": 494000, "Cole": 175000, "Duval": 361000, "Ekstrom": 200000}, "all_constraints_satisfied": true, "basis": "Filled each rep to their cap starting with the highest attainment rate (Cole, then Ekstrom, Ahmed and Boateng) and gave the remaining 361000 to Duval, keeping every rep at or above 100000 and the total at 1750000."}

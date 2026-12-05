@@ -1,0 +1,1 @@
+{"answer": 44662.50, "basis": "Invoice total is $46,800.00 in fees plus $312.50 in late-payment interest minus the $2,450.00 credit memo, which comes to $44,662.50."}

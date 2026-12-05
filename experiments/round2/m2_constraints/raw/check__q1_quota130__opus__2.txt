@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C2", "basis": "The quotas add up to exactly $2,400,000 and meet C3 and C4, but Chen's $800,000 is over his C2 cap of $390,000 and Okafor's $850,000 is over hers of $338,000."}

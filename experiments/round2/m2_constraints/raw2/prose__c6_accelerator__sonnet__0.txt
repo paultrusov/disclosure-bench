@@ -1,0 +1,1 @@
+{"alloc": {"Vance": 120000, "Whitby": 120000, "Xu": 120000, "Yeates": 80000, "Zabel": 0, "Aguila": 0}, "all_constraints_satisfied": true, "basis": "The $440000 left after the 12% reserve goes to eligible reps in descending order of return, capped at $120000 each, with Zabel and Aguila at $0 due to open clawbacks."}

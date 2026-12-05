@@ -1,0 +1,1 @@
+{"alloc": {"Aster": 20, "Basalt": 20, "Cedar": 15, "Dune": 15, "Ember": 10, "Flint": 5}, "all_constraints_satisfied": true, "basis": "Every deal starts at its segment ceiling, which costs $230,600 in expected discount, so the cheapest cuts (Aster and Basalt to 20% and Flint to 5%) bring it to $183,225 while keeping expected booked ACV highest at $927,275."}

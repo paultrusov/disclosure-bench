@@ -1,0 +1,1 @@
+{"total": 2086000, "by_stage": {"Discovery": 221000, "Qualification": 420000, "Proposal": 615000, "Negotiation": 830000}, "cobalt_health": 310000, "brightline_logistics": 101000, "harbor_point_advisory": 120000, "flags": "Turn 20 (raise Glacier Water to 55000) was not applied because Glacier Water was removed as lost in turn 16."}

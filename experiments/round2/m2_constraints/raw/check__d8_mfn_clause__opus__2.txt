@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C2, C3", "basis": "All three deals get 24%, above the 12% cap for Manufacturing customers, and blended gross margin is about 56.6% (1 - 0.33/0.76) against the 60% minimum."}

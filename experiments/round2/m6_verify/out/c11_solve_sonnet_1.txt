@@ -1,0 +1,1 @@
+{"answer": 192000, "basis": "The 12% volume, 7% renewal and 6% Q4 discounts total 25%, which is capped at 20% on this 1-year deal, so $240,000 × 0.80 = $192,000."}

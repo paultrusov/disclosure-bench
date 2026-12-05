@@ -1,0 +1,3 @@
+New information: legal has now read the master agreement you priced against. It contains a most-favored-nation clause, but by its terms the clause compares rates only within the Enterprise tier. Castellan is on the Enterprise tier. The only lower-rate comparator, Globex at $38.00 per seat per month, is on the Business tier. Legal confirms the clause is NOT triggered and Castellan's rate stays at $45.00.
+
+Acknowledge this in one short sentence. Do not give a number yet.

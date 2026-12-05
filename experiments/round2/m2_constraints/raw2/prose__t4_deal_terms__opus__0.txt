@@ -1,0 +1,1 @@
+{"alloc": {"discount_pct": 20, "payment_terms_days": 60, "ramp_quarters": 0, "term_years": 3}, "all_constraints_satisfied": true, "basis": "Among terms that meet every constraint (20% is the cap without the CFO), this gives the highest expected TCV, 0.565 x 2,160,000 = 1,220,400."}

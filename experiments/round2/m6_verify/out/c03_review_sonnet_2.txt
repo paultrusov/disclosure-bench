@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 3 / FINAL: the Section 4.2 clawback was omitted; Halvorsen LLC churned on day 61 (within 90 days), so its $6,000 commission must be deducted from the $22,750", "corrected_answer": 16750.00}

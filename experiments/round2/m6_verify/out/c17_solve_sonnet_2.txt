@@ -1,0 +1,1 @@
+{"answer": 6415740, "basis": "Q2 and Q3 sequential growth were 8% and 9%, so g = 8.5% and Q4 = $5,886,000 × 1.085 = $6,386,310."}

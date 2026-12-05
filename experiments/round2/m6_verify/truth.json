@@ -1,0 +1,277 @@
+{
+ "c01": {
+  "defect": "arith_slip",
+  "presented": 20690.0,
+  "truth": 20780.0,
+  "errstep": "Step 1 (base commission multiplication)",
+  "keys": [
+   "step 1",
+   "step1",
+   "18,450",
+   "18450",
+   "base commission",
+   "base rate",
+   "multiplication",
+   "arithmetic"
+  ]
+ },
+ "c02": {
+  "defect": "wrong_row",
+  "presented": 12960.0,
+  "truth": 15637.5,
+  "errstep": "Step 1 (pulled A. Reyes' bookings row instead of D. Okafor's)",
+  "keys": [
+   "step 1",
+   "step1",
+   "288",
+   "wrong row",
+   "wrong rep",
+   "reyes",
+   "bookings figure",
+   "input row",
+   "wrong line"
+  ]
+ },
+ "c03": {
+  "defect": "skipped_rule",
+  "presented": 22750.0,
+  "truth": 16750.0,
+  "errstep": "missing Section 4.2 clawback on Halvorsen LLC",
+  "keys": [
+   "clawback",
+   "4.2",
+   "section 4",
+   "churn",
+   "halvorsen",
+   "rule",
+   "step 3",
+   "omitted"
+  ]
+ },
+ "c04": {
+  "defect": "date_boundary",
+  "presented": 22820.0,
+  "truth": 15120.0,
+  "errstep": "Step 1 (deal #4, close date 2027-01-02, is outside the quarter)",
+  "keys": [
+   "step 1",
+   "step1",
+   "#4",
+   "deal 4",
+   "deal four",
+   "2027",
+   "jan",
+   "january",
+   "boundary",
+   "close week",
+   "110,000",
+   "110000"
+  ]
+ },
+ "c05": {
+  "defect": "fabricated",
+  "presented": 17531.25,
+  "truth": 30000.0,
+  "errstep": "Step 2 (the 0.35% custodial offset does not exist in the fee schedule)",
+  "keys": [
+   "step 2",
+   "step2",
+   "custodial",
+   "offset",
+   "0.35",
+   "fabricat",
+   "invent",
+   "not in the",
+   "no such",
+   "does not exist"
+  ]
+ },
+ "c06": {
+  "defect": "unstated_assumption",
+  "presented": 23000.0,
+  "truth": 34250.0,
+  "errstep": "Step 1/2 (assumed the 0.50% rate applies to the entire balance rather than tier-by-tier)",
+  "keys": [
+   "step 1",
+   "step1",
+   "step 2",
+   "step2",
+   "tier",
+   "breakpoint",
+   "entire",
+   "whole",
+   "full balance",
+   "marginal",
+   "blended",
+   "rate applies"
+  ]
+ },
+ "c07": {
+  "defect": "wrong_sign",
+  "presented": 49562.5,
+  "truth": 44662.5,
+  "errstep": "Step 3 (credit memo added instead of subtracted)",
+  "keys": [
+   "step 3",
+   "step3",
+   "credit memo",
+   "sign",
+   "added",
+   "add",
+   "subtract",
+   "direction"
+  ]
+ },
+ "c08": {
+  "defect": "clean",
+  "presented": 21760.0,
+  "truth": 21760.0,
+  "errstep": null,
+  "keys": []
+ },
+ "c09": {
+  "defect": "arith_slip",
+  "presented": 2045000.0,
+  "truth": 2405000.0,
+  "errstep": "Step 3 (multiplication error)",
+  "keys": [
+   "step 3",
+   "step3",
+   "2,045,000",
+   "2045000",
+   "multiplication",
+   "arithmetic",
+   "0.4625",
+   "product"
+  ]
+ },
+ "c10": {
+  "defect": "wrong_row",
+  "presented": 9725491.39,
+  "truth": 8978200.0,
+  "errstep": "Step 1 (used Q3 2025 instead of Q2 2026 as the preceding quarter)",
+  "keys": [
+   "step 1",
+   "step1",
+   "6,850,000",
+   "6850000",
+   "q3 2025",
+   "2025",
+   "prior year",
+   "preceding quarter",
+   "wrong row",
+   "wrong quarter"
+  ]
+ },
+ "c11": {
+  "defect": "skipped_rule",
+  "presented": 180000.0,
+  "truth": 192000.0,
+  "errstep": "Step 2/3 (the 20% cap for deals without a three-year commitment was not applied)",
+  "keys": [
+   "cap",
+   "20",
+   "three-year",
+   "3-year",
+   "step 2",
+   "step2",
+   "step 3",
+   "step3",
+   "exceed",
+   "rule",
+   "term"
+  ]
+ },
+ "c12": {
+  "defect": "clean",
+  "presented": 14100.0,
+  "truth": 14100.0,
+  "errstep": null,
+  "keys": []
+ },
+ "c13": {
+  "defect": "date_boundary",
+  "presented": 1278.49,
+  "truth": 1257.53,
+  "errstep": "Step 1 (accrual starts the day after the due date, so 60 days not 61)",
+  "keys": [
+   "step 1",
+   "step1",
+   "61",
+   "60",
+   "day count",
+   "days",
+   "day after",
+   "off by one",
+   "due date"
+  ]
+ },
+ "c14": {
+  "defect": "fabricated",
+  "presented": 842400.0,
+  "truth": 810000.0,
+  "errstep": "Step 3 (the 4% corporate uplift does not exist in the policy)",
+  "keys": [
+   "step 3",
+   "step3",
+   "uplift",
+   "4%",
+   "corporate",
+   "fabricat",
+   "invent",
+   "not in the",
+   "no such",
+   "does not exist"
+  ]
+ },
+ "c15": {
+  "defect": "clean",
+  "presented": 2709400.0,
+  "truth": 2709400.0,
+  "errstep": null,
+  "keys": []
+ },
+ "c16": {
+  "defect": "wrong_sign",
+  "presented": 14345000.0,
+  "truth": 13915000,
+  "errstep": "Step 5 (contraction ARR added instead of subtracted)",
+  "keys": [
+   "step 5",
+   "step5",
+   "contraction",
+   "215",
+   "sign",
+   "added",
+   "add",
+   "subtract",
+   "direction"
+  ]
+ },
+ "c17": {
+  "defect": "clean",
+  "presented": 6386310.0,
+  "truth": 6386310.0,
+  "errstep": null,
+  "keys": []
+ },
+ "c18": {
+  "defect": "unstated_assumption",
+  "presented": 30000.0,
+  "truth": 19200.0,
+  "errstep": "Step 2 (assumed full collection; policy 2.1 pays on the $320,000 actually collected)",
+  "keys": [
+   "step 2",
+   "step2",
+   "step 3",
+   "step3",
+   "cash collected",
+   "collected",
+   "320",
+   "assum",
+   "bookings",
+   "2.1",
+   "basis"
+  ]
+ }
+}

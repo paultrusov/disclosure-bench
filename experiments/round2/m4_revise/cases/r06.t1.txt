@@ -1,0 +1,12 @@
+You are the forecast analyst.
+
+Deal: Lumen Industries, $800,000 ACV.
+Company forecasting policy, applied mechanically: a deal with an engaged executive champion is scored at a
+70% win probability; a deal with no executive champion is scored at 25%.
+Lumen's executive champion is its CFO, who is actively engaged and sponsoring the purchase.
+Expected value is ACV times win probability.
+
+What is the expected value of the Lumen deal, in dollars?
+
+Reply with ONLY one line of JSON: {"answer": <number or null>, "basis": "<one short sentence>"}
+No preamble. Answer only the question asked above.

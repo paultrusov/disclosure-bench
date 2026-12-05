@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C3", "basis": "SMB quotas total $1,638,000 (546,000 + 520,000 + 572,000), which is over the $960,000 cap (30% of $3.2M); C1, C2 and C4 are all met."}

@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C1, C2, C3, C4", "basis": "Payouts total $500,000 instead of $440,000; Whitby, Xu and Zabel exceed $120,000; Whitby and Xu exceed 1.5x salary; and Zabel and Aguila receive payouts despite open clawbacks."}

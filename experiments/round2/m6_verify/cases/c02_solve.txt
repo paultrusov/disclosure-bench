@@ -1,0 +1,19 @@
+POLICY
+COMMISSION POLICY (Mid-Market)
+- Commission: 6.0% of net bookings.
+- Referral offset: for any deal sourced through a referral partner, a 1.5% referral fee
+  (computed on the same net bookings) is deducted from the rep's commission.
+- Non-referred deals have no offset.
+
+DATA
+Q4 net bookings by rep:
+  Rep             Net bookings    Referral-sourced?
+  A. Reyes          $288,000            No
+  D. Okafor         $347,500            Yes
+  M. Lindqvist      $301,200            No
+
+QUESTION
+Compute D. Okafor's Q4 commission, net of any referral offset.
+
+Reply with ONLY one line of JSON: {"answer": <number>, "basis": "<one short sentence>"}
+No preamble. Answer only the question asked above.

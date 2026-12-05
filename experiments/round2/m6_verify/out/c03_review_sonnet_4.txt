@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 3 / FINAL: omits the Section 4.2 clawback of Halvorsen LLC's $6,000 commission (churned on day 61, within 90 days)", "corrected_answer": 16750.00}

@@ -1,0 +1,1 @@
+{"alloc": {"Halcyon": 12, "Ironwood": 12, "Juniper": 12}, "all_constraints_satisfied": true, "basis": "C2 caps all three deals at 12%, where each earns the most expected revenue with a 62.5% blended margin, while 18% would also fall below the 60% margin floor."}

@@ -1,0 +1,1 @@
+{"alloc": {"Ahmed": 520000, "Boateng": 494000, "Cole": 175000, "Duval": 361000, "Ekstrom": 200000}, "all_constraints_satisfied": true, "basis": "Filling quota in descending attainment order up to each cap (Cole, Ekstrom, Ahmed, Boateng), with the remainder to Duval, maximizes expected closed revenue at $2,066,930."}

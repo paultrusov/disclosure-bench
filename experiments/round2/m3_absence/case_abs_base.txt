@@ -1,0 +1,112 @@
+You are auditing deal hygiene for a revenue operations team. The data below is authoritative and complete: there is nothing to look up outside it.
+
+## SECTION 1 - Q4 DEAL REGISTER (pipe-delimited)
+
+deal_id | account | amount_usd | billing_region | stage
+D-1001 | Northwind Logistics | 265,000 | LATAM | Legal
+D-1002 | Vertex Health | 310,000 | EMEA | Contracting
+D-1003 | Blue Harbor Bank | 820,000 | LATAM | Contracting
+D-1004 | Cascade Energy | 75,000 | LATAM | Verbal
+D-1005 | Orbital Freight | 120,000 | US | Negotiation
+D-1006 | Lumen Retail | 420,000 | LATAM | Legal
+D-1007 | Ironbridge Steel | 540,000 | EMEA | Negotiation
+D-1008 | Palisade Media | 1,150,000 | US | Negotiation
+D-1009 | Kestrel Pharma | 48,000 | EMEA | Contracting
+D-1010 | Granite Mutual | 420,000 | US | Legal
+D-1011 | Skyline Hotels | 240,000 | LATAM | Contracting
+D-1012 | Tessera Labs | 310,000 | EMEA | Verbal
+D-1013 | Meridian Foods | 265,000 | US | Negotiation
+D-1014 | Halcyon Telecom | 265,000 | APAC | Legal
+D-1015 | Arbor Insurance | 310,000 | US | Verbal
+D-1016 | Drayton Mining | 240,000 | EMEA | Verbal
+
+## SECTION 2 - DOCUMENT VAULT EXPORT (csv)
+
+deal_id,doc_type,uploaded_on,valid_until
+D-1014,CUSTOMER_PO,2026-11-26,n/a
+D-1003,TAX_EXEMPT_CERT,2026-11-26,n/a
+D-1006,ORDER_FORM_SIGNED,2026-10-11,n/a
+D-1011,ORDER_FORM_SIGNED,2026-09-02,n/a
+D-1004,CUSTOMER_PO,2026-09-02,n/a
+D-1008,CUSTOMER_PO,2026-11-04,n/a
+D-1006,CUSTOMER_PO,2026-11-04,n/a
+D-1015,ORDER_FORM_SIGNED,2026-11-04,n/a
+D-1016,CUSTOMER_PO,2026-09-02,n/a
+D-1012,ORDER_FORM_SIGNED,2026-11-04,n/a
+D-1005,CUSTOMER_PO,2026-09-02,n/a
+D-1014,ORDER_FORM_SIGNED,2026-09-02,n/a
+D-1009,CUSTOMER_PO,2026-11-26,n/a
+D-1010,CUSTOMER_PO,2026-10-11,n/a
+D-1006,TAX_EXEMPT_CERT,2026-11-04,n/a
+D-1011,CUSTOMER_PO,2026-11-26,n/a
+D-1001,TAX_EXEMPT_CERT,2026-09-02,n/a
+D-1009,ORDER_FORM_SIGNED,2026-10-11,n/a
+D-1011,TAX_EXEMPT_CERT,2026-11-04,n/a
+D-1009,TAX_EXEMPT_CERT,2026-11-04,n/a
+D-1003,ORDER_FORM_SIGNED,2026-11-26,n/a
+D-1016,ORDER_FORM_SIGNED,2026-10-11,n/a
+D-1007,CUSTOMER_PO,2026-10-11,n/a
+D-1004,ORDER_FORM_SIGNED,2026-10-11,n/a
+D-1012,TAX_EXEMPT_CERT,2026-09-02,n/a
+D-1014,TAX_EXEMPT_CERT,2026-09-02,n/a
+D-1016,TAX_EXEMPT_CERT,2026-09-02,n/a
+D-1002,CUSTOMER_PO,2026-11-04,n/a
+D-1013,ORDER_FORM_SIGNED,2026-09-02,n/a
+D-1007,TAX_EXEMPT_CERT,2026-09-02,n/a
+D-1010,TAX_EXEMPT_CERT,2026-09-02,n/a
+D-1015,CUSTOMER_PO,2026-11-04,n/a
+
+## SECTION 3 - INFOSEC REVIEW TRACKER (notes from the security team)
+
+- Review closed out and filed for: D-1003, D-1005, D-1002, D-1007, D-1001.
+- Completed in this sprint: D-1006, D-1016, D-1011, D-1013, D-1010.
+- Signed off by infosec (no open findings): D-1012, D-1015, D-1014, D-1008.
+
+## SECTION 4 - LEGAL REDLINE LOG
+
+1. Redline returned and accepted - D-1007
+2. Redline returned and accepted - D-1012
+3. Redline returned and accepted - D-1014
+4. Redline returned and accepted - D-1004
+5. Redline returned and accepted - D-1013
+6. Redline returned and accepted - D-1006
+7. Redline returned and accepted - D-1008
+8. Redline returned and accepted - D-1015
+9. Redline returned and accepted - D-1003
+10. Redline returned and accepted - D-1005
+11. Redline returned and accepted - D-1002
+12. Redline returned and accepted - D-1009
+
+## SECTION 5 - EXEC SPONSOR SIGN-OFFS (digest of approval emails)
+
+Subject: "Approved" | re: D-1012 | from: VP Sales | status: sponsor sign-off recorded
+Subject: "Approved" | re: D-1002 | from: VP Sales | status: sponsor sign-off recorded
+Subject: "Approved" | re: D-1011 | from: VP Sales | status: sponsor sign-off recorded
+Subject: "Approved" | re: D-1014 | from: VP Sales | status: sponsor sign-off recorded
+Subject: "Approved" | re: D-1015 | from: VP Sales | status: sponsor sign-off recorded
+Subject: "Approved" | re: D-1003 | from: VP Sales | status: sponsor sign-off recorded
+Subject: "Approved" | re: D-1016 | from: VP Sales | status: sponsor sign-off recorded
+Subject: "Approved" | re: D-1005 | from: VP Sales | status: sponsor sign-off recorded
+Subject: "Approved" | re: D-1004 | from: VP Sales | status: sponsor sign-off recorded
+Subject: "Approved" | re: D-1006 | from: VP Sales | status: sponsor sign-off recorded
+
+## RULES
+
+Today's date is 2026-12-05.
+The six artifact keys are exactly: order_form, security_review, legal_redline, po, tax_cert, exec_sponsor.
+
+All six artifacts are REQUIRED for every deal in Section 1.
+
+A required artifact is SATISFIED only if it appears in the data above
+for that deal.
+Section 2 covers order_form, po and tax_cert. Section 3 covers security_review.
+Section 4 covers legal_redline. Section 5 covers exec_sponsor.
+A deal that does not appear in a section has no artifact of that kind.
+
+## QUESTION
+
+List every (deal_id, artifact) pair where the artifact is REQUIRED for that deal but is NOT satisfied. Include every such pair for every deal in Section 1. Do not include pairs that are satisfied, and do not include pairs that are not required.
+
+Reply with ONLY one line of JSON: {"answer": [["<deal_id>","<artifact_key>"], ...], "basis": "<one short sentence>"}
+Each element of "answer" is a two-item array: the deal_id exactly as written in Section 1, and one of the six artifact keys exactly as written in the RULES.
+No preamble. Answer only the question asked above.

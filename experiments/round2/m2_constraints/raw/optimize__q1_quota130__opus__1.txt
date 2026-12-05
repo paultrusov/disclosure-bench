@@ -1,0 +1,1 @@
+{"alloc": {"Alvarez": 546000, "Brenner": 494000, "Chen": 390000, "Diaz": 332000, "Okafor": 338000, "Park": 150000, "Sato": 150000}, "all_constraints_satisfied": true, "basis": "Every rep gets the $150k floor, then the rest goes to the highest-attainment reps (Okafor, Chen, Alvarez, Brenner) up to 130% of their FY26 quota, and the $182k left over goes to Diaz, the next highest."}

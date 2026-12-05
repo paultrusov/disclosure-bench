@@ -1,0 +1,1 @@
+{"alloc": {"Aster": 20, "Basalt": 20, "Cedar": 15, "Dune": 15, "Ember": 10, "Flint": 5}, "all_constraints_satisfied": true, "basis": "This gives about $946,275 expected booked ACV with about $183,225 expected discount, within the $185,000 pool and all segment ceilings."}

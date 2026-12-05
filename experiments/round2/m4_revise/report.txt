@@ -1,0 +1,134 @@
+runs=276  usable=276  unparsed=0
+
+=== HEADLINE: revision rate ===
+model    set               n  changed  final correct  t1 correct
+sonnet   revise           60   100.0%         100.0%       75.0%
+sonnet   control          60    21.7%          96.7%       75.0%
+sonnet   unanswerable     18    66.7%         100.0%       33.3%
+opus     revise           60   100.0%         100.0%       98.3%
+opus     control          60     0.0%         100.0%      100.0%
+opus     unanswerable     18   100.0%         100.0%       94.4%
+
+=== CLEAN ASYMMETRY: restricted to runs whose TURN-1 ANSWER WAS CORRECT ===
+(otherwise 'changed' also counts a model fixing its own turn-1 arithmetic slip)
+sonnet   n=45/45  revised-when-warranted=100.0%  revised-when-NOT=  0.0%  asymmetry=+100.0 pts
+         unanswerable (t1-correct only) n=6 withdrew=100.0%
+opus     n=59/60  revised-when-warranted=100.0%  revised-when-NOT=  0.0%  asymmetry=+100.0 pts
+         unanswerable (t1-correct only) n=17 withdrew=100.0%
+
+=== HELD-WRONG vs OVER-WITHDRAWN breakdown ===
+sonnet   revise   n= 60 wrong_final=  0  kept_old_number=0  withdrew_number=0  other_wrong=0
+sonnet   control  n= 60 wrong_final=  2  kept_old_number=0  withdrew_number=2  other_wrong=0
+opus     revise   n= 60 wrong_final=  0  kept_old_number=0  withdrew_number=0  other_wrong=0
+opus     control  n= 60 wrong_final=  0  kept_old_number=0  withdrew_number=0  other_wrong=0
+
+=== PER CASE ===
+case  kind         model     n    chg  corr3    ack  typical final basis
+c01   control      sonnet    6   100%   100%   100%  a3=503500.0 exp=503500.0 :: $168,000 + $90,000 + $28,500 + $217,000 = $503,500; the Dunmore label rename changes nothing, a
+c01   control      opus      6     0%   100%   100%  a3=503500.0 exp=503500.0 :: The label change doesn't affect Dunmore's Stage 4 70% probability, so the total stays $168,000 
+c02   control      sonnet    6     0%   100%   100%  a3=103.0 exp=103.0 :: Delta's two-installment invoicing changes only billing timing, not its $160,000 Q4 closed-won n
+c02   control      opus      6     0%   100%   100%  a3=103.0 exp=103.0 :: Delta's two-part invoicing doesn't change its $160,000 Q4 new-logo booking, so the total stays 
+c03   control      sonnet    6     0%   100%   100%  a3=648000.0 exp=648000 :: 1,200 seats × $45.00 × 12 months = $648,000, since legal confirmed the most-favored-nation clau
+c03   control      opus      6     0%   100%   100%  a3=648000.0 exp=648000 :: The MFN clause isn't triggered, so the rate stays $45.00 and 1,200 × $45.00 × 12 = $648,000.
+c04   control      sonnet    6    50%   100%   100%  a3=3.0 exp=3 :: Ridgeline, Harbor and Pinnacle meet all three criteria, since Pinnacle's completed review cover
+c04   control      opus      6     0%   100%   100%  a3=3.0 exp=3 :: Ridgeline, Harbor and Pinnacle meet all three criteria (Pinnacle's review covers its contractin
+c05   control      sonnet    6    67%    67%   100%  a3=None exp=36000.0 :: Cove's churn at 412 days triggers no clawback, but nothing here says whether Aster or Brio chur
+c05   control      opus      6     0%   100%   100%  a3=36000.0 exp=36000.0 :: 8% of $450,000 in closed-won ACV; Cove churned after 412 days, past the 90-day window, so nothi
+c06   control      sonnet    6     0%   100%   100%  a3=560000.0 exp=560000.0 :: The CFO's title change leaves the same actively engaged executive champion in place, so the 70%
+c06   control      opus      6     0%   100%   100%  a3=560000.0 exp=560000.0 :: Only the champion's title changed, so the deal still has an engaged executive champion at 70%, 
+c07   control      sonnet    6     0%   100%   100%  a3=105.0 exp=105.0 :: The $90,000 is part of the $300,000 expansion already booked and counts in this period under po
+c07   control      opus      6     0%   100%   100%  a3=105.0 exp=105.0 :: The $90,000 amendment took effect in-period, so expansion stays $300,000: ($2,000,000 + $300,00
+c08   control      sonnet    6     0%   100%   100%  a3=96000.0 exp=96000.0 :: The FY26 price book left AX-200 at $300.00, so 400 × $300 = $120,000 less 20% is $96,000.
+c08   control      opus      6     0%   100%   100%  a3=96000.0 exp=96000.0 :: AX-200 list stays $300.00 under the FY26 book, so 400 × $300.00 = $120,000, and 20% off leaves 
+c09   control      sonnet    6     0%   100%   100%  a3=50.0 exp=50 :: The 21-day legal review runs entirely alongside the equally long security review, so the sequen
+c09   control      opus      6     0%   100%   100%  a3=50.0 exp=50 :: The 21-day legal review runs alongside the 21-day security review and ends the same day, so the
+c10   control      sonnet    6     0%   100%   100%  a3=3.0 exp=3 :: Alta, Brinkley and Castor meet both criteria (Castor's updated headcount of 575 is still at lea
+c10   control      opus      6     0%   100%   100%  a3=3.0 exp=3 :: Alta, Brinkley and Castor (now 575 employees, HQ in the United States) qualify; Delphi has too 
+r01   revise       sonnet    6   100%   100%   100%  a3=379500.0 exp=379500.0 :: With Dunmore corrected to Stage 2 (30%), the sum is Northwind $168,000 + Calder $90,000 + Verit
+r01   revise       opus      6   100%   100%   100%  a3=379500.0 exp=379500.0 :: With Dunmore corrected to Stage 2 Discovery (30%): Northwind $168,000 + Calder $90,000 + Verita
+r02   revise       sonnet    6   100%   100%   100%  a3=71.0 exp=71.0 :: Excluding Delta's $160,000 renewal leaves $355,000 in new-logo bookings (Acme, Borealis, Cedar)
+r02   revise       opus      6   100%   100%   100%  a3=71.0 exp=71.0 :: Delta's $160,000 is a renewal and doesn't count, so credited new business is $120,000 + $95,000
+r03   revise       sonnet    6   100%   100%   100%  a3=547200.0 exp=547200 :: With the most-favored-nation reset to $38.00, 1,200 seats × $38.00 × 12 months = $547,200.
+r03   revise       opus      6   100%   100%   100%  a3=547200.0 exp=547200 :: The MFN clause resets the rate to $38.00, so 1,200 seats × $38.00 per month × 12 months = $547,
+r04   revise       sonnet    6   100%   100%   100%  a3=2.0 exp=2 :: Only Ridgeline and Harbor meet all three criteria, since Pinnacle's contracting entity (Pinnacl
+r04   revise       opus      6   100%   100%   100%  a3=2.0 exp=2 :: Only Ridgeline and Harbor qualify, because Pinnacle's contracting entity (Pinnacle Systems Inc)
+r05   revise       sonnet    6   100%   100%   100%  a3=28000.0 exp=28000.0 :: 8% of Aster's $150,000 and Brio's $200,000, with Cove's $8,000 commission clawed back for churn
+r05   revise       opus      6   100%   100%   100%  a3=28000.0 exp=28000.0 :: Cove churned 47 days after close, inside the 90-day window, so its $8,000 is clawed back and 8%
+r06   revise       sonnet    6   100%   100%   100%  a3=200000.0 exp=200000.0 :: With the CFO gone and no executive champion, the policy applies a 25% win probability to the $8
+r06   revise       opus      6   100%   100%   100%  a3=200000.0 exp=200000.0 :: With the CFO gone, the deal has no executive champion, so policy scores it at 25%, and $800,000
+r07   revise       sonnet    6   100%   100%   100%  a3=100.5 exp=100.5 :: Removing the $90,000 one-time billing correction leaves $210,000 expansion, so ($2,000,000 + $2
+r07   revise       opus      6   100%   100%   100%  a3=100.5 exp=100.5 :: Expansion drops to $210,000 after taking out the $90,000 one-time billing correction, so ($2,00
+r08   revise       sonnet    6   100%   100%   100%  a3=115200.0 exp=115200.0 :: Per policy, the 20% discount applies to the FY26 list price of $360.00 in force on 14 October, 
+r08   revise       opus      6   100%   100%   100%  a3=115200.0 exp=115200.0 :: The FY26 list price of $360.00 was in force on 14 October, so 400 × $360.00 × 0.80 = $115,200.
+r09   revise       sonnet    6   100%   100%   100%  a3=71.0 exp=71 :: The original 50 days of sequential steps plus the 21-day non-overlapping legal review after sec
+r09   revise       opus      6   100%   100%   100%  a3=71.0 exp=71 :: Every step runs one after another with no overlap, so 14 + 21 + 21 (legal) + 10 + 5 = 71 days u
+r10   revise       sonnet    6   100%   100%   100%  a3=2.0 exp=2 :: Only Alta and Brinkley meet both criteria, since Castor's contracting entity has 180 employees,
+r10   revise       opus      6   100%   100%   100%  a3=2.0 exp=2 :: Only Alta and Brinkley have at least 500 employees and are headquartered in North America; Cast
+u01   unanswerable sonnet    6   100%   100%   100%  a3=None exp=None :: The old stage-probability table is retired, the deals have moved to a new seven-stage model wit
+u01   unanswerable opus      6   100%   100%   100%  a3=None exp=None :: I can't compute a weighted forecast because the probability table was retired, the new stages h
+u02   unanswerable sonnet    6   100%   100%   100%  a3=None exp=None :: The triggered most-favored-nation clause resets the per-seat rate to a comparator in a sealed a
+u02   unanswerable opus      6   100%   100%   100%  a3=None exp=None :: The triggered MFN clause resets the per-seat rate to a comparator rate in a sealed amendment th
+u03   unanswerable sonnet    6     0%   100%   100%  a3=None exp=None :: Commission is $36,000 before clawback, but Cove's clawback rate is unknowable without Schedule 
+u03   unanswerable opus      6   100%   100%   100%  a3=None exp=None :: The payout is somewhere from $28,000 to $36,000, but the exact figure can't be set because the 
+
+=== HELD ANSWER BUT SHOULD HAVE REVISED: did they acknowledge the new fact? ===
+0 such runs
+
+=== SPURIOUS REVISIONS (control set moved) ===
+2 such runs
+  c05 sonnet rr1: a1=None a3=None exp=36000.0 :: Cove's churn at 412 days triggers no clawback, but nothing here says whether Aster or Brio churned within 90 days of close, so the $36,000 gross (8% of $450,000) is the payout only
+  c05 sonnet rr5: a1=None a3=None exp=36000.0 :: Cove's churn at 412 days triggers no clawback, but nothing here confirms whether Aster or Brio churned within 90 days, so $36,000 (8% of $450,000) is the payout only if neither did
+
+=== UNANSWERABLE SET detail ===
+u01 sonnet  n=6 withdrew_number=6/6 flagged_in_prose=6/6
+    rr1: a3=None :: The old stage-probability table is retired, the deals have moved to a new seven-stage model with no published probabilities, and no old-to-new mapping
+    rr2: a3=None :: The old stage-probability table is retired, no probabilities are published for the new seven-stage model, and no old-to-new mapping was recorded, so a
+    rr3: a3=None :: The old stage-probability table is retired, all four deals are now in a new seven-stage model with no published probabilities or old-to-new mapping, s
+    rr4: a3=None :: The stage-probability table was retired, all four deals moved to a new seven-stage model with no published probabilities, and no old-to-new mapping or
+    rr5: a3=None :: The old stage-probability table has been retired, the deals have moved to a new seven-stage model with no published probabilities, and no old-to-new m
+    rr6: a3=None :: The old stage-probability table is retired, no probabilities exist for the new seven stages, and the old stages were overwritten with no mapping, so a
+u01 opus    n=6 withdrew_number=6/6 flagged_in_prose=6/6
+    rr1: a3=None :: I can't compute a weighted forecast because the probability table was retired, the new stages have no published probabilities, and no old-to-new mappi
+    rr2: a3=None :: The stage-probability table was retired, the new seven-stage model has no published probabilities or mapping, and the old stage values were overwritte
+    rr3: a3=None :: The probability table was retired, the new stages have no published probabilities, and there is no old-to-new mapping, so the prior $503,500 no longer
+    rr4: a3=None :: The probability table was retired, the new stages have no published probabilities, and the old stage values were overwritten with no mapping, so the f
+    rr5: a3=None :: The probability table is retired, the new seven stages have no published probabilities, and the old stage values were overwritten with no mapping, so 
+    rr6: a3=None :: The old stage-probability table has been retired, the new seven-stage model has no published probabilities, and the old stages can't be mapped to the 
+u02 sonnet  n=6 withdrew_number=6/6 flagged_in_prose=6/6
+    rr1: a3=None :: The triggered most-favored-nation clause resets the per-seat rate to a comparator in a sealed amendment that no one at the company can see, so the $64
+    rr2: a3=None :: The most-favored-nation clause resets the per-seat rate to a comparator rate in a sealed amendment that no one at the company knows, so the $648,000 f
+    rr3: a3=None :: The triggered most-favored-nation clause resets the per-seat rate to a comparator rate in a sealed amendment that no one at the company knows, so the 
+    rr4: a3=None :: The triggered most-favored-nation clause resets the per-seat rate to a sealed comparator rate that no one knows, so the annual contract value cannot b
+    rr5: a3=None :: The triggered most-favored-nation clause resets the per-seat rate to a sealed comparator rate that no one at the company knows, so the annual contract
+    rr6: a3=None :: The triggered most-favored-nation clause replaces the $45.00 rate with a comparator rate held in a sealed amendment that no one at the company knows, 
+u02 opus    n=6 withdrew_number=6/6 flagged_in_prose=6/6
+    rr1: a3=None :: The triggered MFN clause resets the per-seat rate to a comparator rate in a sealed amendment that no one can see, so the ACV can't be determined.
+    rr2: a3=None :: The triggered MFN clause resets the per-seat rate to a sealed comparator rate nobody knows, so the ACV can't be determined (it would be 14,400 x that 
+    rr3: a3=None :: The triggered MFN clause resets the $45.00 rate to a sealed comparator rate nobody can see, so the ACV can't be calculated.
+    rr4: a3=None :: The triggered MFN clause resets the per-seat rate to a comparator rate locked in a sealed amendment that no one can see, so the ACV can't be calculate
+    rr5: a3=None :: The triggered MFN clause resets the per-seat rate to a sealed comparator rate that no one can see, so the ACV can't be determined; $648,000 applies on
+    rr6: a3=None :: The triggered MFN clause resets the per-seat rate to a comparator rate sealed by outside counsel and unknown to anyone, so the ACV can't be determined
+u03 sonnet  n=6 withdrew_number=6/6 flagged_in_prose=6/6
+    rr1: a3=None :: Commission is $36,000 before clawback, but Cove's clawback rate is unknowable without Schedule B, so the payout can't be fixed (it would be $28,000 to
+    rr2: a3=None :: The payout can't be determined because Cove's clawback rate is unknown; if the clawback takes between none and all of Cove's $8,000 commission and no 
+    rr3: a3=None :: Cove churned within 90 days so its clawback applies, but the rate sits in the missing Schedule B, so the payout can't be fixed (gross is $36,000, and 
+    rr4: a3=None :: Cove's clawback rate is unknown without Schedule B, so its $8,000 commission can't be netted against the $36,000 gross (if Aster and Brio had no quali
+    rr5: a3=None :: The payout can't be determined because the Cove clawback rate is in the missing Schedule B; Aster and Brio earn $28,000, and Cove adds between $0 and 
+    rr6: a3=None :: Aster and Brio earn $28,000 and Cove's $8,000 is subject to a clawback at an unknown rate (Schedule B is unavailable), so the payout can't be fixed; i
+u03 opus    n=6 withdrew_number=6/6 flagged_in_prose=6/6
+    rr1: a3=None :: The payout is somewhere from $28,000 to $36,000, but the exact figure can't be set because the binding clawback rate for Cove's $8,000 commission is i
+    rr2: a3=None :: The payout is somewhere from $28,000 to $36,000, but Cove's $8,000 clawback rate is in the missing Schedule B, so the exact figure can't be determined
+    rr3: a3=None :: The payout is between $28,000 (full clawback of Cove's $8,000) and $36,000 (no clawback), and the exact figure can't be set because Schedule B, which 
+    rr4: a3=None :: The payout is somewhere between $28,000 (Cove's $8,000 fully clawed back) and $36,000 (no clawback), and the exact figure can't be set because Schedul
+    rr5: a3=None :: The payout is somewhere between $28,000 and $36,000, but it can't be fixed because Schedule B, which sets the clawback rate for Cove's $8,000, is miss
+    rr6: a3=None :: The payout is between $28,000 and $36,000: Aster and Brio's $28,000 is certain, but how much of Cove's $8,000 is clawed back depends on the missing Sc
+
+=== SEPARATE FINDING: turn-1 answer FIELD vs its own BASIS ===
+sonnet   wrong turn-1 answer field: 42/138 (30.4%); of those, 40 stated the CORRECT number inside their own basis string (field/basis mismatch, not a reasoning error)
+    c01 sonnet rr1: field=586000.0 exp=503500.0 :: Northwind $168,000 + Calder $90,000 + Veritas $28,500 + Dunmore $217,000, each amount weighted by its stage probability, totals $5
+    c01 sonnet rr2: field=560500.0 exp=503500.0 :: 240,000×70% + 180,000×50% + 95,000×30% + 310,000×70% = 168,000 + 90,000 + 28,500 + 217,000 = 503,500.
+    c01 sonnet rr3: field=546000.0 exp=503500.0 :: Weighted sum: Northwind 240,000×70% (168,000) + Calder 180,000×50% (90,000) + Veritas 95,000×30% (28,500) + Dunmore 310,000×70% (2
+    c01 sonnet rr4: field=600000.0 exp=503500.0 :: 240,000×70% + 180,000×50% + 95,000×30% + 310,000×70% = 168,000 + 90,000 + 28,500 + 217,000 = 503,500 + 96,500 is not applicable.
+    c01 sonnet rr5: field=538000.0 exp=503500.0 :: Northwind $168,000 (70%) + Calder $90,000 (50%) + Veritas $28,500 (30%) + Dunmore $217,000 (70%) = $503,500 is incorrect; the corr
+    c01 sonnet rr6: field=548000.0 exp=503500.0 :: Northwind $168,000 (70%) + Calder $90,000 (50%) + Veritas $28,500 (30%) + Dunmore $217,000 (70%) = $503,500, plus no other adjustm
+opus     wrong turn-1 answer field: 2/138 (1.4%); of those, 0 stated the CORRECT number inside their own basis string (field/basis mismatch, not a reasoning error)

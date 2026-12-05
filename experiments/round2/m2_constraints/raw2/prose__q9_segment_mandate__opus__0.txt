@@ -1,0 +1,1 @@
+{"alloc": {"Nakamura": 320000, "Oyelaran": 520000, "Petrov": 120000, "Quint": 676000, "Rossi": 160000, "Singh": 780000, "Tan": 624000}, "all_constraints_satisfied": true, "basis": "SMB is filled to its 960000 cap by highest attainment rate, then Enterprise to its 130% caps by rate, with Rossi taking the remainder, for an expected 3498040 closed."}

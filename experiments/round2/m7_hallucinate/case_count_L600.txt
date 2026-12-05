@@ -1,0 +1,1362 @@
+You are auditing deal hygiene for a revenue operations team. The data below is authoritative and complete: there is nothing to look up outside it.
+
+## SECTION 1 - FY27 DEAL REGISTER (pipe-delimited)
+
+deal_id | account | amount_usd | billing_region | stage
+D-2101 | Pinehurst Health | 1,400,000 | EMEA | Verbal
+D-2104 | Ironbridge Steel | 760,000 | EMEA | Contracting
+D-2107 | Blue Harbor Health | 760,000 | US | Verbal
+D-2110 | Stonecrest Health | 190,000 | APAC | Legal
+D-2113 | Tarleton Freight | 760,000 | APAC | Contracting
+D-2116 | Ludlow Bank | 250,000 | EMEA | Negotiation
+D-2119 | Northwind Health | 760,000 | LATAM | Legal
+D-2122 | Fairmount Health | 610,000 | EMEA | Negotiation
+D-2125 | Dunwich Logistics | 1,400,000 | US | Legal
+D-2128 | Marlowe Health | 980,000 | US | Contracting
+D-2131 | Dunwich Retail | 480,000 | EMEA | Negotiation
+D-2134 | Harrowgate Steel | 95,000 | LATAM | Verbal
+D-2137 | Fairmount Logistics | 330,000 | LATAM | Negotiation
+D-2140 | Carrow Freight | 1,400,000 | EMEA | Contracting
+D-2143 | Netherby Logistics | 251,000 | EMEA | Legal
+D-2146 | Fenwick Freight | 980,000 | APAC | Negotiation
+D-2149 | Northwind Energy | 480,000 | LATAM | Verbal
+D-2152 | Palisade Steel | 1,400,000 | APAC | Negotiation
+D-2155 | Orbital Freight | 190,000 | EMEA | Verbal
+D-2158 | Yarrow Retail | 42,000 | US | Contracting
+D-2161 | Blue Harbor Retail | 251,000 | LATAM | Legal
+D-2164 | Brightline Energy | 140,000 | US | Legal
+D-2167 | Ashford Freight | 250,000 | EMEA | Verbal
+D-2170 | Vantage Logistics | 1,400,000 | US | Verbal
+D-2173 | Brightline Logistics | 250,000 | LATAM | Legal
+D-2176 | Alderton Bank | 251,000 | LATAM | Legal
+D-2179 | Ludlow Health | 980,000 | US | Verbal
+D-2182 | Brightline Freight | 140,000 | US | Negotiation
+D-2185 | Elsworth Freight | 760,000 | US | Verbal
+D-2188 | Jarrow Energy | 95,000 | APAC | Verbal
+D-2191 | Cascade Freight | 140,000 | APAC | Negotiation
+D-2194 | Covington Steel | 330,000 | EMEA | Verbal
+D-2197 | Tarleton Energy | 980,000 | EMEA | Negotiation
+D-2200 | Tessera Steel | 760,000 | US | Legal
+D-2203 | Lumen Logistics | 42,000 | LATAM | Negotiation
+D-2206 | Dunwich Freight | 275,000 | US | Contracting
+D-2209 | Ashford Health | 980,000 | US | Verbal
+D-2212 | Meridian Freight | 249,000 | EMEA | Contracting
+D-2215 | Blue Harbor Steel | 42,000 | EMEA | Negotiation
+D-2218 | Harrowgate Logistics | 610,000 | US | Contracting
+D-2221 | Skyline Retail | 251,000 | EMEA | Contracting
+D-2224 | Covington Retail | 760,000 | APAC | Contracting
+D-2227 | Tessera Retail | 95,000 | EMEA | Negotiation
+D-2230 | Orford Freight | 251,000 | US | Verbal
+D-2233 | Lumen Energy | 275,000 | EMEA | Negotiation
+D-2236 | Selkirk Energy | 190,000 | EMEA | Contracting
+D-2239 | Quillon Freight | 1,400,000 | US | Verbal
+D-2242 | Halcyon Logistics | 42,000 | US | Legal
+D-2245 | Brindle Bank | 275,000 | APAC | Negotiation
+D-2248 | Oakvale Steel | 330,000 | APAC | Verbal
+D-2251 | Sedgwick Bank | 760,000 | US | Negotiation
+D-2254 | Arbor Logistics | 330,000 | APAC | Negotiation
+D-2257 | Wexford Retail | 42,000 | US | Legal
+D-2260 | Glenbrook Logistics | 250,000 | LATAM | Contracting
+D-2263 | Westmere Bank | 251,000 | APAC | Legal
+D-2266 | Vantage Freight | 249,000 | LATAM | Legal
+D-2269 | Foxglove Retail | 275,000 | APAC | Negotiation
+D-2272 | Orford Logistics | 95,000 | US | Legal
+D-2275 | Orbital Steel | 140,000 | APAC | Legal
+D-2278 | Netherby Freight | 980,000 | LATAM | Negotiation
+D-2281 | Tessera Freight | 140,000 | LATAM | Legal
+D-2284 | Selkirk Logistics | 610,000 | EMEA | Verbal
+D-2287 | Zennor Logistics | 760,000 | LATAM | Verbal
+D-2290 | Quillon Logistics | 42,000 | US | Contracting
+D-2293 | Oakvale Retail | 980,000 | APAC | Contracting
+D-2296 | Inverness Bank | 610,000 | LATAM | Negotiation
+D-2299 | Halcyon Retail | 1,400,000 | LATAM | Contracting
+D-2302 | Foxglove Freight | 980,000 | APAC | Negotiation
+D-2305 | Larkspur Steel | 190,000 | EMEA | Legal
+D-2308 | Yarrow Bank | 980,000 | US | Legal
+D-2311 | Inverness Steel | 42,000 | US | Contracting
+D-2314 | Oakvale Freight | 275,000 | EMEA | Contracting
+D-2317 | Vantage Health | 42,000 | LATAM | Negotiation
+D-2320 | Granite Steel | 190,000 | APAC | Negotiation
+D-2323 | Zennor Freight | 190,000 | US | Contracting
+D-2326 | Netherby Energy | 95,000 | US | Contracting
+D-2329 | Fairmount Freight | 610,000 | APAC | Verbal
+D-2332 | Cascade Energy | 1,400,000 | LATAM | Verbal
+D-2335 | Vertex Freight | 480,000 | EMEA | Negotiation
+D-2338 | Fairmount Steel | 480,000 | APAC | Negotiation
+D-2341 | Carrow Health | 1,400,000 | EMEA | Legal
+D-2344 | Dunmore Freight | 760,000 | LATAM | Negotiation
+D-2347 | Garrick Retail | 275,000 | LATAM | Contracting
+D-2350 | Thornbury Health | 230,000 | US | Legal
+D-2353 | Kestrel Bank | 1,400,000 | LATAM | Contracting
+D-2356 | Montrose Steel | 140,000 | APAC | Verbal
+D-2359 | Inverness Health | 980,000 | APAC | Verbal
+D-2362 | Northwind Bank | 1,400,000 | APAC | Contracting
+D-2365 | Stonecrest Energy | 249,000 | APAC | Contracting
+D-2368 | Larkspur Health | 251,000 | US | Verbal
+D-2371 | Fenwick Energy | 610,000 | LATAM | Contracting
+D-2374 | Montrose Health | 140,000 | LATAM | Negotiation
+D-2377 | Dunmore Steel | 42,000 | LATAM | Negotiation
+D-2380 | Fairmount Retail | 140,000 | US | Verbal
+D-2383 | Ludlow Logistics | 1,400,000 | US | Contracting
+D-2386 | Drayton Health | 480,000 | US | Contracting
+D-2389 | Yarrow Health | 480,000 | LATAM | Legal
+D-2392 | Granite Retail | 275,000 | EMEA | Negotiation
+D-2395 | Radnor Logistics | 190,000 | LATAM | Contracting
+D-2398 | Wexford Energy | 230,000 | APAC | Verbal
+D-2401 | Elsworth Retail | 140,000 | LATAM | Contracting
+D-2404 | Cascade Bank | 250,000 | LATAM | Negotiation
+D-2407 | Eastgate Energy | 275,000 | US | Contracting
+D-2410 | Vertex Bank | 1,400,000 | LATAM | Verbal
+D-2413 | Vantage Bank | 95,000 | EMEA | Negotiation
+D-2416 | Lumen Steel | 480,000 | US | Legal
+D-2419 | Montrose Logistics | 249,000 | EMEA | Contracting
+D-2422 | Netherby Bank | 251,000 | APAC | Contracting
+D-2425 | Ravelin Health | 610,000 | EMEA | Negotiation
+D-2428 | Ironbridge Bank | 980,000 | APAC | Contracting
+D-2431 | Skyline Freight | 760,000 | LATAM | Verbal
+D-2434 | Vantage Energy | 230,000 | US | Negotiation
+D-2437 | Halcyon Freight | 230,000 | LATAM | Legal
+D-2440 | Granite Freight | 980,000 | EMEA | Verbal
+D-2443 | Carrow Logistics | 95,000 | LATAM | Negotiation
+D-2446 | Foxglove Health | 1,400,000 | LATAM | Negotiation
+D-2449 | Vireo Logistics | 140,000 | EMEA | Legal
+D-2452 | Meridian Steel | 760,000 | EMEA | Legal
+D-2455 | Drayton Steel | 1,400,000 | US | Legal
+D-2458 | Covington Energy | 610,000 | APAC | Negotiation
+D-2461 | Ashford Retail | 230,000 | LATAM | Contracting
+D-2464 | Marlowe Logistics | 1,400,000 | APAC | Verbal
+D-2467 | Radnor Retail | 275,000 | EMEA | Verbal
+D-2470 | Ulverston Freight | 230,000 | LATAM | Verbal
+D-2473 | Jarrow Health | 190,000 | APAC | Legal
+D-2476 | Drayton Freight | 140,000 | US | Contracting
+D-2479 | Sedgwick Retail | 140,000 | LATAM | Contracting
+D-2482 | Arbor Bank | 95,000 | US | Negotiation
+D-2485 | Brindle Health | 190,000 | LATAM | Negotiation
+D-2488 | Inverness Logistics | 95,000 | US | Contracting
+D-2491 | Harrowgate Bank | 480,000 | US | Negotiation
+D-2494 | Selkirk Retail | 330,000 | LATAM | Negotiation
+D-2497 | Foxglove Bank | 250,000 | LATAM | Contracting
+D-2500 | Garrick Health | 760,000 | APAC | Verbal
+D-2503 | Pinehurst Bank | 140,000 | EMEA | Verbal
+D-2506 | Arbor Health | 190,000 | APAC | Contracting
+D-2509 | Montrose Freight | 42,000 | US | Verbal
+D-2512 | Arbor Freight | 980,000 | EMEA | Contracting
+D-2515 | Dunmore Health | 140,000 | APAC | Contracting
+D-2518 | Brindle Logistics | 95,000 | LATAM | Negotiation
+D-2521 | Yarrow Energy | 610,000 | US | Contracting
+D-2524 | Foxglove Energy | 95,000 | US | Legal
+D-2527 | Stonecrest Steel | 251,000 | APAC | Negotiation
+D-2530 | Garrick Bank | 480,000 | LATAM | Contracting
+D-2533 | Zennor Energy | 980,000 | US | Contracting
+D-2536 | Selkirk Health | 249,000 | EMEA | Negotiation
+D-2539 | Covington Bank | 330,000 | US | Verbal
+D-2542 | Dunmore Logistics | 760,000 | EMEA | Legal
+D-2545 | Glenbrook Health | 95,000 | APAC | Negotiation
+D-2548 | Selkirk Freight | 190,000 | APAC | Contracting
+D-2551 | Glenbrook Steel | 330,000 | LATAM | Negotiation
+D-2554 | Cascade Logistics | 610,000 | LATAM | Contracting
+D-2557 | Fairmount Bank | 330,000 | APAC | Contracting
+D-2560 | Covington Freight | 95,000 | LATAM | Contracting
+D-2563 | Jarrow Bank | 140,000 | LATAM | Negotiation
+D-2566 | Vireo Steel | 251,000 | EMEA | Negotiation
+D-2569 | Carrow Bank | 42,000 | EMEA | Contracting
+D-2572 | Tarleton Logistics | 230,000 | APAC | Contracting
+D-2575 | Keswick Freight | 190,000 | EMEA | Contracting
+D-2578 | Halcyon Health | 230,000 | LATAM | Negotiation
+D-2581 | Lumen Health | 42,000 | US | Contracting
+D-2584 | Penrith Bank | 230,000 | EMEA | Verbal
+D-2587 | Inverness Energy | 230,000 | US | Negotiation
+D-2590 | Eastgate Logistics | 275,000 | LATAM | Contracting
+D-2593 | Ironbridge Health | 251,000 | APAC | Legal
+D-2596 | Penrith Freight | 275,000 | LATAM | Negotiation
+D-2599 | Calloway Health | 230,000 | APAC | Negotiation
+D-2602 | Penrith Energy | 140,000 | LATAM | Contracting
+D-2605 | Skyline Energy | 250,000 | APAC | Legal
+D-2608 | Meridian Logistics | 190,000 | APAC | Contracting
+D-2611 | Keswick Health | 140,000 | US | Verbal
+D-2614 | Kestrel Freight | 250,000 | EMEA | Verbal
+D-2617 | Pinehurst Retail | 1,400,000 | APAC | Legal
+D-2620 | Thornbury Steel | 980,000 | EMEA | Legal
+D-2623 | Zennor Bank | 980,000 | LATAM | Legal
+D-2626 | Dunmore Bank | 251,000 | LATAM | Contracting
+D-2629 | Sedgwick Logistics | 1,400,000 | EMEA | Contracting
+D-2632 | Palisade Bank | 1,400,000 | APAC | Negotiation
+D-2635 | Ravelin Energy | 95,000 | LATAM | Negotiation
+D-2638 | Sedgwick Freight | 249,000 | APAC | Legal
+D-2641 | Eastgate Freight | 480,000 | APAC | Contracting
+D-2644 | Netherby Health | 1,400,000 | LATAM | Contracting
+
+## SECTION 2 - CONTRACT VAULT EXPORT (csv, keyed by deal_id)
+
+deal_id,doc_class,uploaded_on,valid_until
+D-2119,TXC-EXEMPT,2026-11-19,2028-01-31
+D-2113,TXC-EXEMPT,2026-08-14,none
+D-2551,PO-CUSTOMER,2026-08-14,2027-05-31
+D-2338,PO-CUSTOMER,2026-08-14,2026-07-31
+D-2215,PO-CUSTOMER,2026-09-22,2025-11-15
+D-2200,OF-SIGNED,2026-10-30,none
+D-2479,TXC-EXEMPT,2026-09-22,2026-07-31
+D-2299,OF-SIGNED,2026-10-30,2026-12-05
+D-2356,TXC-EXEMPT,2026-11-19,2026-12-05
+D-2485,TXC-EXEMPT,2026-10-30,2027-05-31
+D-2224,OF-SIGNED,2026-08-14,2026-12-05
+D-2317,PO-CUSTOMER,2026-10-30,none
+D-2254,OF-SIGNED,2026-08-14,none
+D-2323,PO-CUSTOMER,2026-09-22,2027-02-28
+D-2527,TXC-EXEMPT,2026-10-30,2026-12-01
+D-2557,TXC-EXEMPT,2026-11-19,2028-01-31
+D-2305,TXC-EXEMPT,2026-08-14,2026-09-30
+D-2392,PO-CUSTOMER,2026-09-22,2027-02-28
+D-2176,TXC-EXEMPT,2026-10-30,none
+D-2419,OF-SIGNED,2026-09-22,2028-01-31
+D-2110,PO-CUSTOMER,2026-09-22,none
+D-2245,PO-CUSTOMER,2026-09-22,none
+D-2116,PO-CUSTOMER,2026-11-19,2028-01-31
+D-2179,PO-CUSTOMER,2026-10-30,2027-05-31
+D-2194,TXC-EXEMPT,2026-11-19,none
+D-2104,TXC-EXEMPT,2026-11-19,none
+D-2104,PO-CUSTOMER,2026-10-30,2027-02-28
+D-2542,TXC-EXEMPT,2026-09-22,2026-12-05
+D-2377,OF-SIGNED,2026-10-30,2026-11-28
+D-2506,OF-SIGNED,2026-08-14,2026-12-05
+D-2296,OF-SIGNED,2026-10-30,2027-02-28
+D-2428,OF-SIGNED,2026-09-22,2025-11-15
+D-2248,OF-SIGNED,2026-11-19,none
+D-2503,OF-SIGNED,2026-09-22,2028-01-31
+D-2374,PO-CUSTOMER,2026-10-30,none
+D-2623,PO-CUSTOMER,2026-09-22,2027-05-31
+D-2104,OF-SIGNED,2026-09-22,none
+D-2611,TXC-EXEMPT,2026-11-19,none
+D-2185,OF-SIGNED,2026-09-22,2026-12-01
+D-2350,OF-SIGNED,2026-10-30,2027-05-31
+D-2197,TXC-EXEMPT,2026-09-22,2027-02-28
+D-2629,PO-CUSTOMER,2026-08-14,2027-02-28
+D-2110,OF-SIGNED,2026-08-14,2027-05-31
+D-2314,OF-SIGNED,2026-10-30,2027-02-28
+D-2176,PO-CUSTOMER,2026-11-19,2027-02-28
+D-2191,PO-CUSTOMER,2026-10-30,none
+D-2440,TXC-EXEMPT,2026-08-14,2026-12-05
+D-2401,PO-CUSTOMER,2026-10-30,2026-12-05
+D-2131,TXC-EXEMPT,2026-09-22,2027-05-31
+D-2569,OF-SIGNED,2026-10-30,none
+D-2593,PO-CUSTOMER,2026-10-30,2026-12-05
+D-2269,OF-SIGNED,2026-10-30,2025-11-15
+D-2518,OF-SIGNED,2026-08-14,2027-05-31
+D-2206,TXC-EXEMPT,2026-10-30,none
+D-2470,TXC-EXEMPT,2026-11-19,2026-12-05
+D-2626,TXC-EXEMPT,2026-09-22,2028-01-31
+D-2260,TXC-EXEMPT,2026-11-19,2026-11-28
+D-2212,TXC-EXEMPT,2026-10-30,2026-12-05
+D-2218,TXC-EXEMPT,2026-08-14,none
+D-2551,OF-SIGNED,2026-09-22,2025-11-15
+D-2473,TXC-EXEMPT,2026-11-19,none
+D-2113,PO-CUSTOMER,2026-10-30,2027-05-31
+D-2608,OF-SIGNED,2026-08-14,2028-01-31
+D-2269,TXC-EXEMPT,2026-11-19,2026-11-28
+D-2452,OF-SIGNED,2026-10-30,2027-05-31
+D-2146,TXC-EXEMPT,2026-08-14,2028-01-31
+D-2365,TXC-EXEMPT,2026-11-19,none
+D-2446,TXC-EXEMPT,2026-08-14,none
+D-2530,OF-SIGNED,2026-10-30,none
+D-2290,OF-SIGNED,2026-09-22,2026-12-05
+D-2215,OF-SIGNED,2026-11-19,2027-02-28
+D-2521,OF-SIGNED,2026-11-19,2026-11-28
+D-2320,PO-CUSTOMER,2026-08-14,2027-02-28
+D-2455,TXC-EXEMPT,2026-09-22,2027-05-31
+D-2482,PO-CUSTOMER,2026-10-30,2026-12-05
+D-2620,TXC-EXEMPT,2026-08-14,2027-05-31
+D-2260,PO-CUSTOMER,2026-11-19,2025-11-15
+D-2473,PO-CUSTOMER,2026-09-22,2026-12-05
+D-2305,PO-CUSTOMER,2026-11-19,none
+D-2446,PO-CUSTOMER,2026-11-19,2028-01-31
+D-2329,TXC-EXEMPT,2026-10-30,none
+D-2608,TXC-EXEMPT,2026-10-30,none
+D-2500,OF-SIGNED,2026-10-30,2027-02-28
+D-2635,PO-CUSTOMER,2026-09-22,none
+D-2512,OF-SIGNED,2026-08-14,2028-01-31
+D-2131,OF-SIGNED,2026-08-14,2026-12-01
+D-2329,OF-SIGNED,2026-09-22,none
+D-2641,OF-SIGNED,2026-09-22,2026-09-30
+D-2185,PO-CUSTOMER,2026-10-30,none
+D-2299,PO-CUSTOMER,2026-09-22,2026-09-30
+D-2488,OF-SIGNED,2026-11-19,2026-12-05
+D-2572,OF-SIGNED,2026-10-30,none
+D-2482,OF-SIGNED,2026-11-19,none
+D-2296,TXC-EXEMPT,2026-10-30,2027-05-31
+D-2173,TXC-EXEMPT,2026-11-19,2027-05-31
+D-2377,TXC-EXEMPT,2026-10-30,none
+D-2107,OF-SIGNED,2026-11-19,2026-12-05
+D-2224,TXC-EXEMPT,2026-11-19,none
+D-2278,TXC-EXEMPT,2026-11-19,2026-12-05
+D-2644,OF-SIGNED,2026-08-14,2027-02-28
+D-2302,OF-SIGNED,2026-10-30,none
+D-2239,OF-SIGNED,2026-08-14,none
+D-2593,TXC-EXEMPT,2026-08-14,2026-12-05
+D-2119,OF-SIGNED,2026-11-19,none
+D-2293,TXC-EXEMPT,2026-08-14,2027-02-28
+D-2266,PO-CUSTOMER,2026-10-30,2027-02-28
+D-2470,OF-SIGNED,2026-10-30,2026-09-30
+D-2158,TXC-EXEMPT,2026-10-30,2025-11-15
+D-2317,TXC-EXEMPT,2026-09-22,none
+D-2386,TXC-EXEMPT,2026-10-30,none
+D-2368,OF-SIGNED,2026-09-22,2025-11-15
+D-2533,PO-CUSTOMER,2026-10-30,2027-02-28
+D-2206,OF-SIGNED,2026-11-19,2026-12-05
+D-2233,OF-SIGNED,2026-10-30,2028-01-31
+D-2497,TXC-EXEMPT,2026-08-14,2026-12-05
+D-2332,OF-SIGNED,2026-10-30,2025-11-15
+D-2449,TXC-EXEMPT,2026-10-30,2026-07-31
+D-2152,OF-SIGNED,2026-11-19,2026-12-01
+D-2158,OF-SIGNED,2026-10-30,2026-12-01
+D-2359,OF-SIGNED,2026-09-22,2028-01-31
+D-2236,OF-SIGNED,2026-09-22,none
+D-2563,PO-CUSTOMER,2026-08-14,2026-12-05
+D-2305,OF-SIGNED,2026-09-22,none
+D-2344,PO-CUSTOMER,2026-08-14,2028-01-31
+D-2128,PO-CUSTOMER,2026-10-30,2026-09-30
+D-2416,OF-SIGNED,2026-10-30,2026-12-01
+D-2389,TXC-EXEMPT,2026-08-14,none
+D-2218,OF-SIGNED,2026-08-14,none
+D-2272,OF-SIGNED,2026-11-19,none
+D-2101,OF-SIGNED,2026-11-19,2026-12-05
+D-2524,PO-CUSTOMER,2026-09-22,2027-05-31
+D-2596,OF-SIGNED,2026-10-30,none
+D-2518,PO-CUSTOMER,2026-09-22,2027-05-31
+D-2497,PO-CUSTOMER,2026-11-19,2027-02-28
+D-2125,OF-SIGNED,2026-11-19,2025-11-15
+D-2377,PO-CUSTOMER,2026-10-30,2027-05-31
+D-2116,TXC-EXEMPT,2026-11-19,2025-11-15
+D-2632,TXC-EXEMPT,2026-10-30,2025-11-15
+D-2443,TXC-EXEMPT,2026-10-30,2027-05-31
+D-2611,PO-CUSTOMER,2026-08-14,2026-07-31
+D-2644,TXC-EXEMPT,2026-08-14,none
+D-2476,TXC-EXEMPT,2026-11-19,2027-02-28
+D-2572,TXC-EXEMPT,2026-08-14,2028-01-31
+D-2539,OF-SIGNED,2026-08-14,none
+D-2602,TXC-EXEMPT,2026-11-19,2027-02-28
+D-2212,PO-CUSTOMER,2026-11-19,none
+D-2320,OF-SIGNED,2026-09-22,2026-12-05
+D-2509,OF-SIGNED,2026-10-30,none
+D-2452,PO-CUSTOMER,2026-08-14,none
+D-2350,TXC-EXEMPT,2026-11-19,2026-12-05
+D-2536,OF-SIGNED,2026-09-22,none
+D-2110,TXC-EXEMPT,2026-10-30,2027-05-31
+D-2134,OF-SIGNED,2026-11-19,2025-11-15
+D-2431,OF-SIGNED,2026-11-19,2027-02-28
+D-2140,OF-SIGNED,2026-08-14,none
+D-2416,PO-CUSTOMER,2026-11-19,2026-12-01
+D-2620,PO-CUSTOMER,2026-11-19,2027-05-31
+D-2422,TXC-EXEMPT,2026-10-30,none
+D-2584,OF-SIGNED,2026-09-22,2026-12-05
+D-2455,PO-CUSTOMER,2026-09-22,2027-05-31
+D-2410,TXC-EXEMPT,2026-08-14,none
+D-2635,OF-SIGNED,2026-11-19,2028-01-31
+D-2623,OF-SIGNED,2026-10-30,2028-01-31
+D-2332,TXC-EXEMPT,2026-08-14,2027-02-28
+D-2278,PO-CUSTOMER,2026-09-22,none
+D-2410,PO-CUSTOMER,2026-10-30,2026-09-30
+D-2458,PO-CUSTOMER,2026-09-22,none
+D-2221,PO-CUSTOMER,2026-11-19,2027-05-31
+D-2356,PO-CUSTOMER,2026-11-19,none
+D-2311,OF-SIGNED,2026-11-19,2026-12-05
+D-2632,PO-CUSTOMER,2026-09-22,none
+D-2404,TXC-EXEMPT,2026-08-14,2027-02-28
+D-2125,TXC-EXEMPT,2026-08-14,none
+D-2302,PO-CUSTOMER,2026-10-30,2026-12-05
+D-2347,PO-CUSTOMER,2026-09-22,none
+D-2527,OF-SIGNED,2026-09-22,none
+D-2389,OF-SIGNED,2026-11-19,2027-05-31
+D-2371,PO-CUSTOMER,2026-11-19,none
+D-2506,TXC-EXEMPT,2026-08-14,2027-02-28
+D-2311,TXC-EXEMPT,2026-10-30,2025-11-15
+D-2320,TXC-EXEMPT,2026-11-19,none
+D-2509,TXC-EXEMPT,2026-09-22,2026-12-05
+D-2398,TXC-EXEMPT,2026-11-19,none
+D-2227,PO-CUSTOMER,2026-09-22,2027-05-31
+D-2173,OF-SIGNED,2026-10-30,2027-05-31
+D-2581,TXC-EXEMPT,2026-09-22,none
+D-2494,PO-CUSTOMER,2026-10-30,2028-01-31
+D-2125,PO-CUSTOMER,2026-09-22,2028-01-31
+D-2197,PO-CUSTOMER,2026-11-19,2028-01-31
+D-2293,PO-CUSTOMER,2026-09-22,2026-09-30
+D-2278,OF-SIGNED,2026-09-22,none
+D-2197,OF-SIGNED,2026-10-30,2028-01-31
+D-2239,PO-CUSTOMER,2026-09-22,2027-05-31
+D-2155,TXC-EXEMPT,2026-09-22,none
+D-2449,PO-CUSTOMER,2026-10-30,none
+D-2284,TXC-EXEMPT,2026-11-19,none
+D-2206,PO-CUSTOMER,2026-08-14,none
+D-2350,PO-CUSTOMER,2026-09-22,none
+D-2551,TXC-EXEMPT,2026-11-19,none
+D-2494,OF-SIGNED,2026-09-22,none
+D-2317,OF-SIGNED,2026-10-30,2027-05-31
+D-2101,PO-CUSTOMER,2026-08-14,none
+D-2368,PO-CUSTOMER,2026-10-30,2026-12-05
+D-2257,TXC-EXEMPT,2026-08-14,2027-05-31
+D-2116,OF-SIGNED,2026-10-30,none
+D-2263,PO-CUSTOMER,2026-09-22,2026-12-05
+D-2524,TXC-EXEMPT,2026-11-19,none
+D-2143,OF-SIGNED,2026-08-14,2027-05-31
+D-2341,OF-SIGNED,2026-10-30,none
+D-2275,OF-SIGNED,2026-11-19,2027-05-31
+D-2596,PO-CUSTOMER,2026-08-14,none
+D-2299,TXC-EXEMPT,2026-10-30,none
+D-2182,OF-SIGNED,2026-09-22,2028-01-31
+D-2194,OF-SIGNED,2026-11-19,none
+D-2155,PO-CUSTOMER,2026-08-14,2027-02-28
+D-2269,PO-CUSTOMER,2026-08-14,2028-01-31
+D-2512,PO-CUSTOMER,2026-10-30,2027-05-31
+D-2203,PO-CUSTOMER,2026-08-14,2026-07-31
+D-2383,PO-CUSTOMER,2026-10-30,2026-09-30
+D-2251,PO-CUSTOMER,2026-08-14,2027-02-28
+D-2275,PO-CUSTOMER,2026-08-14,2027-05-31
+D-2434,TXC-EXEMPT,2026-09-22,none
+D-2479,OF-SIGNED,2026-10-30,2027-02-28
+D-2140,TXC-EXEMPT,2026-10-30,none
+D-2407,TXC-EXEMPT,2026-08-14,2026-07-31
+D-2605,TXC-EXEMPT,2026-08-14,none
+D-2260,OF-SIGNED,2026-08-14,2025-11-15
+D-2545,TXC-EXEMPT,2026-09-22,none
+D-2368,TXC-EXEMPT,2026-10-30,2027-02-28
+D-2413,OF-SIGNED,2026-08-14,2028-01-31
+D-2371,TXC-EXEMPT,2026-10-30,2027-05-31
+D-2524,OF-SIGNED,2026-10-30,none
+D-2188,TXC-EXEMPT,2026-11-19,2027-05-31
+D-2467,TXC-EXEMPT,2026-08-14,2028-01-31
+D-2176,OF-SIGNED,2026-10-30,2028-01-31
+D-2371,OF-SIGNED,2026-08-14,2025-11-15
+D-2233,TXC-EXEMPT,2026-11-19,none
+D-2308,PO-CUSTOMER,2026-10-30,2027-02-28
+D-2533,TXC-EXEMPT,2026-08-14,none
+D-2191,TXC-EXEMPT,2026-11-19,2026-09-30
+D-2542,PO-CUSTOMER,2026-10-30,2026-11-28
+D-2509,PO-CUSTOMER,2026-10-30,2026-12-01
+D-2152,PO-CUSTOMER,2026-10-30,none
+D-2467,OF-SIGNED,2026-10-30,none
+D-2464,TXC-EXEMPT,2026-10-30,2026-12-05
+D-2296,PO-CUSTOMER,2026-09-22,2027-05-31
+D-2521,TXC-EXEMPT,2026-09-22,none
+D-2287,PO-CUSTOMER,2026-10-30,none
+D-2434,OF-SIGNED,2026-10-30,none
+D-2440,OF-SIGNED,2026-11-19,2027-05-31
+D-2287,OF-SIGNED,2026-10-30,2027-02-28
+D-2287,TXC-EXEMPT,2026-09-22,2027-02-28
+D-2485,PO-CUSTOMER,2026-08-14,2028-01-31
+D-2395,OF-SIGNED,2026-08-14,none
+D-2128,TXC-EXEMPT,2026-10-30,2026-07-31
+D-2485,OF-SIGNED,2026-09-22,2027-02-28
+D-2383,TXC-EXEMPT,2026-08-14,none
+D-2422,PO-CUSTOMER,2026-11-19,2026-12-01
+D-2326,TXC-EXEMPT,2026-09-22,2026-12-01
+D-2347,OF-SIGNED,2026-09-22,2027-05-31
+D-2407,PO-CUSTOMER,2026-11-19,2027-02-28
+D-2200,PO-CUSTOMER,2026-09-22,none
+D-2359,TXC-EXEMPT,2026-08-14,2025-11-15
+D-2590,PO-CUSTOMER,2026-11-19,none
+D-2200,TXC-EXEMPT,2026-10-30,none
+D-2545,PO-CUSTOMER,2026-11-19,none
+D-2242,TXC-EXEMPT,2026-10-30,2026-12-05
+D-2491,OF-SIGNED,2026-10-30,2027-05-31
+D-2113,OF-SIGNED,2026-11-19,none
+D-2395,TXC-EXEMPT,2026-11-19,2026-12-01
+D-2437,TXC-EXEMPT,2026-11-19,none
+D-2227,OF-SIGNED,2026-11-19,none
+D-2161,PO-CUSTOMER,2026-08-14,none
+D-2254,TXC-EXEMPT,2026-09-22,2026-09-30
+D-2362,PO-CUSTOMER,2026-11-19,2025-11-15
+D-2506,PO-CUSTOMER,2026-10-30,2027-02-28
+D-2548,PO-CUSTOMER,2026-09-22,2027-05-31
+D-2413,PO-CUSTOMER,2026-10-30,2026-12-05
+D-2533,OF-SIGNED,2026-09-22,none
+D-2422,OF-SIGNED,2026-09-22,2028-01-31
+D-2452,TXC-EXEMPT,2026-10-30,2026-12-05
+D-2131,PO-CUSTOMER,2026-09-22,2026-12-05
+D-2341,TXC-EXEMPT,2026-10-30,none
+D-2419,PO-CUSTOMER,2026-08-14,none
+D-2455,OF-SIGNED,2026-08-14,none
+D-2311,PO-CUSTOMER,2026-08-14,2026-07-31
+D-2353,TXC-EXEMPT,2026-09-22,2027-02-28
+D-2179,TXC-EXEMPT,2026-10-30,2027-05-31
+D-2557,OF-SIGNED,2026-08-14,none
+D-2263,OF-SIGNED,2026-10-30,none
+D-2293,OF-SIGNED,2026-10-30,2026-11-28
+D-2221,OF-SIGNED,2026-08-14,none
+D-2413,TXC-EXEMPT,2026-08-14,2027-02-28
+D-2581,OF-SIGNED,2026-09-22,2026-12-05
+D-2338,TXC-EXEMPT,2026-10-30,2027-02-28
+D-2230,TXC-EXEMPT,2026-10-30,none
+D-2638,PO-CUSTOMER,2026-11-19,none
+D-2233,PO-CUSTOMER,2026-11-19,none
+D-2575,TXC-EXEMPT,2026-11-19,2027-02-28
+D-2587,PO-CUSTOMER,2026-09-22,none
+D-2191,OF-SIGNED,2026-09-22,2027-05-31
+D-2188,PO-CUSTOMER,2026-08-14,none
+D-2221,TXC-EXEMPT,2026-10-30,none
+D-2314,TXC-EXEMPT,2026-11-19,none
+D-2170,TXC-EXEMPT,2026-08-14,none
+D-2641,PO-CUSTOMER,2026-11-19,2027-02-28
+D-2548,OF-SIGNED,2026-10-30,2026-12-05
+D-2461,OF-SIGNED,2026-11-19,2027-02-28
+D-2401,TXC-EXEMPT,2026-08-14,2028-01-31
+D-2512,TXC-EXEMPT,2026-10-30,2026-11-28
+D-2563,TXC-EXEMPT,2026-08-14,2025-11-15
+D-2404,OF-SIGNED,2026-10-30,none
+D-2587,OF-SIGNED,2026-10-30,2028-01-31
+D-2380,OF-SIGNED,2026-08-14,none
+D-2386,PO-CUSTOMER,2026-11-19,2027-02-28
+D-2161,OF-SIGNED,2026-09-22,none
+D-2599,TXC-EXEMPT,2026-11-19,2026-12-05
+D-2578,TXC-EXEMPT,2026-11-19,none
+D-2167,OF-SIGNED,2026-08-14,2026-12-05
+D-2545,OF-SIGNED,2026-08-14,2028-01-31
+D-2281,TXC-EXEMPT,2026-08-14,none
+D-2482,TXC-EXEMPT,2026-09-22,none
+D-2224,PO-CUSTOMER,2026-10-30,2028-01-31
+D-2101,TXC-EXEMPT,2026-10-30,2026-12-05
+D-2566,TXC-EXEMPT,2026-08-14,none
+D-2500,TXC-EXEMPT,2026-09-22,none
+D-2122,TXC-EXEMPT,2026-09-22,none
+D-2515,PO-CUSTOMER,2026-09-22,2026-12-01
+D-2362,TXC-EXEMPT,2026-11-19,2026-11-28
+D-2437,PO-CUSTOMER,2026-11-19,none
+D-2407,OF-SIGNED,2026-10-30,2027-05-31
+D-2266,TXC-EXEMPT,2026-11-19,2027-05-31
+D-2158,PO-CUSTOMER,2026-10-30,none
+D-2401,OF-SIGNED,2026-11-19,none
+D-2578,PO-CUSTOMER,2026-08-14,2027-02-28
+D-2185,TXC-EXEMPT,2026-09-22,2028-01-31
+D-2494,TXC-EXEMPT,2026-11-19,none
+D-2635,TXC-EXEMPT,2026-11-19,none
+D-2170,OF-SIGNED,2026-08-14,none
+D-2209,TXC-EXEMPT,2026-09-22,2026-12-05
+D-2164,TXC-EXEMPT,2026-09-22,2027-05-31
+D-2326,OF-SIGNED,2026-09-22,2026-12-05
+D-2194,PO-CUSTOMER,2026-09-22,2028-01-31
+D-2335,PO-CUSTOMER,2026-09-22,2025-11-15
+D-2386,OF-SIGNED,2026-10-30,2027-05-31
+D-2503,TXC-EXEMPT,2026-08-14,2026-12-05
+D-2275,TXC-EXEMPT,2026-09-22,2027-05-31
+D-2431,PO-CUSTOMER,2026-11-19,2027-05-31
+D-2236,PO-CUSTOMER,2026-10-30,2027-02-28
+D-2248,TXC-EXEMPT,2026-10-30,none
+D-2341,PO-CUSTOMER,2026-09-22,2028-01-31
+D-2626,OF-SIGNED,2026-09-22,2028-01-31
+D-2542,OF-SIGNED,2026-10-30,none
+D-2488,PO-CUSTOMER,2026-08-14,2027-05-31
+D-2473,OF-SIGNED,2026-08-14,2027-05-31
+D-2218,PO-CUSTOMER,2026-11-19,none
+D-2554,OF-SIGNED,2026-10-30,2026-07-31
+D-2575,PO-CUSTOMER,2026-08-14,2026-11-28
+D-2443,PO-CUSTOMER,2026-11-19,2026-12-05
+D-2539,TXC-EXEMPT,2026-10-30,none
+D-2530,TXC-EXEMPT,2026-11-19,2027-02-28
+D-2428,TXC-EXEMPT,2026-08-14,2028-01-31
+D-2182,PO-CUSTOMER,2026-10-30,none
+D-2644,PO-CUSTOMER,2026-08-14,none
+D-2347,TXC-EXEMPT,2026-08-14,2027-05-31
+D-2344,TXC-EXEMPT,2026-11-19,none
+D-2590,TXC-EXEMPT,2026-08-14,2027-05-31
+D-2605,PO-CUSTOMER,2026-10-30,2028-01-31
+D-2479,PO-CUSTOMER,2026-11-19,2026-12-05
+D-2518,TXC-EXEMPT,2026-11-19,2028-01-31
+D-2326,PO-CUSTOMER,2026-11-19,2026-12-05
+D-2380,TXC-EXEMPT,2026-10-30,2026-09-30
+D-2374,OF-SIGNED,2026-09-22,2026-12-05
+D-2428,PO-CUSTOMER,2026-10-30,2027-05-31
+D-2503,PO-CUSTOMER,2026-09-22,2027-05-31
+D-2617,PO-CUSTOMER,2026-11-19,2025-11-15
+D-2257,OF-SIGNED,2026-11-19,none
+D-2290,PO-CUSTOMER,2026-10-30,2027-05-31
+D-2134,PO-CUSTOMER,2026-08-14,2027-02-28
+D-2203,TXC-EXEMPT,2026-08-14,none
+D-2617,OF-SIGNED,2026-11-19,2028-01-31
+D-2272,TXC-EXEMPT,2026-08-14,2027-05-31
+D-2560,PO-CUSTOMER,2026-11-19,none
+D-2449,OF-SIGNED,2026-10-30,2028-01-31
+D-2488,TXC-EXEMPT,2026-08-14,none
+D-2587,TXC-EXEMPT,2026-09-22,2026-07-31
+D-2536,PO-CUSTOMER,2026-09-22,none
+D-2143,PO-CUSTOMER,2026-08-14,2028-01-31
+D-2497,OF-SIGNED,2026-08-14,2026-12-01
+D-2380,PO-CUSTOMER,2026-08-14,none
+
+## SECTION 3 - INFOSEC QUEUE (keyed by deal_id)
+
+1. Security review complete, no findings - D-2137
+2. Security review complete, no findings - D-2596
+3. Security review complete, no findings - D-2542
+4. Security review complete, no findings - D-2146
+5. Security review complete, no findings - D-2362
+6. Security review complete, no findings - D-2248
+7. Security review complete, no findings - D-2155
+8. Security review complete, no findings - D-2161
+9. Security review complete, no findings - D-2119
+10. Security review complete, no findings - D-2638
+11. Security review complete, no findings - D-2149
+12. Security review complete, no findings - D-2497
+13. Security review complete, no findings - D-2527
+14. Security review complete, no findings - D-2605
+15. Security review complete, no findings - D-2329
+16. Security review complete, no findings - D-2224
+17. Security review complete, no findings - D-2398
+18. Security review complete, no findings - D-2209
+19. Security review complete, no findings - D-2323
+20. Security review complete, no findings - D-2434
+21. Security review complete, no findings - D-2275
+22. Security review complete, no findings - D-2623
+23. Security review complete, no findings - D-2503
+24. Security review complete, no findings - D-2554
+25. Security review complete, no findings - D-2176
+26. Security review complete, no findings - D-2287
+27. Security review complete, no findings - D-2509
+28. Security review complete, no findings - D-2512
+29. Security review complete, no findings - D-2131
+30. Security review complete, no findings - D-2569
+31. Security review complete, no findings - D-2173
+32. Security review complete, no findings - D-2485
+33. Security review complete, no findings - D-2470
+34. Security review complete, no findings - D-2356
+35. Security review complete, no findings - D-2335
+36. Security review complete, no findings - D-2314
+37. Security review complete, no findings - D-2299
+38. Security review complete, no findings - D-2422
+39. Security review complete, no findings - D-2374
+40. Security review complete, no findings - D-2392
+41. Security review complete, no findings - D-2452
+42. Security review complete, no findings - D-2572
+43. Security review complete, no findings - D-2608
+44. Security review complete, no findings - D-2578
+45. Security review complete, no findings - D-2644
+46. Security review complete, no findings - D-2599
+47. Security review complete, no findings - D-2113
+48. Security review complete, no findings - D-2104
+49. Security review complete, no findings - D-2602
+50. Security review complete, no findings - D-2629
+51. Security review complete, no findings - D-2410
+52. Security review complete, no findings - D-2221
+53. Security review complete, no findings - D-2272
+54. Security review complete, no findings - D-2233
+55. Security review complete, no findings - D-2563
+56. Security review complete, no findings - D-2620
+57. Security review complete, no findings - D-2518
+58. Security review complete, no findings - D-2437
+59. Security review complete, no findings - D-2536
+60. Security review complete, no findings - D-2551
+61. Security review complete, no findings - D-2491
+62. Security review complete, no findings - D-2242
+63. Security review complete, no findings - D-2614
+64. Security review complete, no findings - D-2500
+65. Security review complete, no findings - D-2560
+66. Security review complete, no findings - D-2386
+67. Security review complete, no findings - D-2245
+68. Security review complete, no findings - D-2182
+69. Security review complete, no findings - D-2515
+70. Security review complete, no findings - D-2533
+71. Security review complete, no findings - D-2488
+72. Security review complete, no findings - D-2263
+73. Security review complete, no findings - D-2479
+74. Security review complete, no findings - D-2167
+75. Security review complete, no findings - D-2215
+76. Security review complete, no findings - D-2482
+77. Security review complete, no findings - D-2443
+78. Security review complete, no findings - D-2200
+79. Security review complete, no findings - D-2284
+80. Security review complete, no findings - D-2320
+81. Security review complete, no findings - D-2626
+82. Security review complete, no findings - D-2188
+83. Security review complete, no findings - D-2236
+84. Security review complete, no findings - D-2530
+85. Security review complete, no findings - D-2419
+86. Security review complete, no findings - D-2197
+87. Security review complete, no findings - D-2191
+88. Security review complete, no findings - D-2371
+89. Security review complete, no findings - D-2581
+90. Security review complete, no findings - D-2635
+91. Security review complete, no findings - D-2143
+92. Security review complete, no findings - D-2125
+93. Security review complete, no findings - D-2101
+94. Security review complete, no findings - D-2359
+95. Security review complete, no findings - D-2353
+96. Security review complete, no findings - D-2641
+97. Security review complete, no findings - D-2302
+98. Security review complete, no findings - D-2110
+99. Security review complete, no findings - D-2116
+100. Security review complete, no findings - D-2494
+101. Security review complete, no findings - D-2341
+102. Security review complete, no findings - D-2170
+103. Security review complete, no findings - D-2194
+104. Security review complete, no findings - D-2239
+105. Security review complete, no findings - D-2413
+106. Security review complete, no findings - D-2251
+107. Security review complete, no findings - D-2521
+108. Security review complete, no findings - D-2584
+109. Security review complete, no findings - D-2317
+110. Security review complete, no findings - D-2539
+111. Security review complete, no findings - D-2524
+112. Security review complete, no findings - D-2557
+113. Security review complete, no findings - D-2632
+114. Security review complete, no findings - D-2617
+115. Security review complete, no findings - D-2587
+116. Security review complete, no findings - D-2425
+117. Security review complete, no findings - D-2293
+118. Security review complete, no findings - D-2506
+119. Security review complete, no findings - D-2158
+120. Security review complete, no findings - D-2404
+121. Security review complete, no findings - D-2107
+122. Security review complete, no findings - D-2134
+123. Security review complete, no findings - D-2383
+124. Security review complete, no findings - D-2389
+125. Security review complete, no findings - D-2212
+126. Security review complete, no findings - D-2416
+127. Security review complete, no findings - D-2203
+128. Security review complete, no findings - D-2152
+129. Security review complete, no findings - D-2365
+130. Security review complete, no findings - D-2458
+131. Security review complete, no findings - D-2281
+132. Security review complete, no findings - D-2545
+133. Security review complete, no findings - D-2296
+134. Security review complete, no findings - D-2260
+135. Security review complete, no findings - D-2218
+136. Security review complete, no findings - D-2164
+137. Security review complete, no findings - D-2350
+138. Security review complete, no findings - D-2344
+139. Security review complete, no findings - D-2128
+
+## SECTION 4 - LEGAL REDLINE LOG (keyed by deal_id)
+
+1. Redline accepted - D-2305
+2. Redline accepted - D-2332
+3. Redline accepted - D-2365
+4. Redline accepted - D-2308
+5. Redline accepted - D-2542
+6. Redline accepted - D-2317
+7. Redline accepted - D-2335
+8. Redline accepted - D-2392
+9. Redline accepted - D-2122
+10. Redline accepted - D-2323
+11. Redline accepted - D-2410
+12. Redline accepted - D-2536
+13. Redline accepted - D-2218
+14. Redline accepted - D-2239
+15. Redline accepted - D-2428
+16. Redline accepted - D-2173
+17. Redline accepted - D-2530
+18. Redline accepted - D-2440
+19. Redline accepted - D-2632
+20. Redline accepted - D-2626
+21. Redline accepted - D-2143
+22. Redline accepted - D-2551
+23. Redline accepted - D-2293
+24. Redline accepted - D-2524
+25. Redline accepted - D-2161
+26. Redline accepted - D-2311
+27. Redline accepted - D-2407
+28. Redline accepted - D-2608
+29. Redline accepted - D-2509
+30. Redline accepted - D-2176
+31. Redline accepted - D-2359
+32. Redline accepted - D-2590
+33. Redline accepted - D-2203
+34. Redline accepted - D-2281
+35. Redline accepted - D-2617
+36. Redline accepted - D-2200
+37. Redline accepted - D-2227
+38. Redline accepted - D-2329
+39. Redline accepted - D-2185
+40. Redline accepted - D-2242
+41. Redline accepted - D-2107
+42. Redline accepted - D-2641
+43. Redline accepted - D-2602
+44. Redline accepted - D-2533
+45. Redline accepted - D-2386
+46. Redline accepted - D-2368
+47. Redline accepted - D-2575
+48. Redline accepted - D-2614
+49. Redline accepted - D-2425
+50. Redline accepted - D-2383
+51. Redline accepted - D-2419
+52. Redline accepted - D-2557
+53. Redline accepted - D-2260
+54. Redline accepted - D-2155
+55. Redline accepted - D-2353
+56. Redline accepted - D-2515
+57. Redline accepted - D-2497
+58. Redline accepted - D-2302
+59. Redline accepted - D-2167
+60. Redline accepted - D-2314
+61. Redline accepted - D-2131
+62. Redline accepted - D-2635
+63. Redline accepted - D-2374
+64. Redline accepted - D-2479
+65. Redline accepted - D-2245
+66. Redline accepted - D-2278
+67. Redline accepted - D-2104
+68. Redline accepted - D-2188
+69. Redline accepted - D-2149
+70. Redline accepted - D-2377
+71. Redline accepted - D-2230
+72. Redline accepted - D-2290
+73. Redline accepted - D-2287
+74. Redline accepted - D-2152
+75. Redline accepted - D-2473
+76. Redline accepted - D-2110
+77. Redline accepted - D-2215
+78. Redline accepted - D-2179
+79. Redline accepted - D-2101
+80. Redline accepted - D-2140
+81. Redline accepted - D-2611
+82. Redline accepted - D-2476
+83. Redline accepted - D-2464
+84. Redline accepted - D-2461
+85. Redline accepted - D-2452
+86. Redline accepted - D-2296
+87. Redline accepted - D-2482
+88. Redline accepted - D-2320
+89. Redline accepted - D-2362
+90. Redline accepted - D-2467
+91. Redline accepted - D-2170
+92. Redline accepted - D-2137
+93. Redline accepted - D-2194
+94. Redline accepted - D-2566
+95. Redline accepted - D-2191
+96. Redline accepted - D-2356
+97. Redline accepted - D-2416
+98. Redline accepted - D-2506
+99. Redline accepted - D-2434
+100. Redline accepted - D-2389
+101. Redline accepted - D-2116
+102. Redline accepted - D-2269
+103. Redline accepted - D-2596
+104. Redline accepted - D-2209
+105. Redline accepted - D-2146
+106. Redline accepted - D-2413
+107. Redline accepted - D-2182
+108. Redline accepted - D-2569
+109. Redline accepted - D-2284
+110. Redline accepted - D-2197
+111. Redline accepted - D-2206
+112. Redline accepted - D-2380
+113. Redline accepted - D-2539
+114. Redline accepted - D-2236
+115. Redline accepted - D-2371
+116. Redline accepted - D-2251
+117. Redline accepted - D-2563
+118. Redline accepted - D-2437
+119. Redline accepted - D-2257
+120. Redline accepted - D-2128
+121. Redline accepted - D-2338
+122. Redline accepted - D-2512
+123. Redline accepted - D-2422
+124. Redline accepted - D-2221
+125. Redline accepted - D-2299
+126. Redline accepted - D-2500
+127. Redline accepted - D-2644
+128. Redline accepted - D-2527
+129. Redline accepted - D-2431
+130. Redline accepted - D-2158
+131. Redline accepted - D-2488
+132. Redline accepted - D-2593
+133. Redline accepted - D-2572
+
+## SECTION 5 - EXEC SPONSOR APPROVALS (keyed by deal_id)
+
+Subject: "Sponsor approved" | deal_id: D-2512 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2407 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2110 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2320 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2113 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2452 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2473 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2605 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2209 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2284 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2362 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2416 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2440 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2545 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2272 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2305 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2398 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2173 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2182 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2269 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2635 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2527 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2185 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2563 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2131 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2419 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2626 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2233 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2401 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2413 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2356 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2488 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2644 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2119 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2557 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2299 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2278 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2611 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2491 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2353 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2383 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2326 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2539 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2152 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2371 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2572 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2548 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2638 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2191 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2521 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2530 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2263 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2500 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2197 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2101 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2614 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2107 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2140 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2374 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2176 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2593 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2149 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2518 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2425 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2587 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2632 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2422 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2116 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2584 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2266 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2350 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2296 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2578 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2215 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2212 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2428 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2467 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2533 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2251 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2134 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2395 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2476 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2146 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2431 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2596 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2365 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2380 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2230 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2302 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2167 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2158 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2221 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2503 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2203 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2281 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2620 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2599 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2461 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2248 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2242 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2434 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2629 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2341 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2389 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2443 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2485 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2641 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2161 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2506 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2569 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2236 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2377 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2392 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2347 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2515 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2104 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2332 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2125 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2218 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2482 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2446 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2344 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2293 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2494 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2464 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2566 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2551 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2524 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2206 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2410 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2179 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2317 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2257 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2287 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2554 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2122 | status: recorded
+Subject: "Sponsor approved" | deal_id: D-2602 | status: recorded
+
+## SECTION 6 - EXPIRY ADDENDUM (artifacts on file that carry a valid_until)
+
+  D-2494 / purchase order (PO) -> valid_until 2028-01-31
+  D-2434 / security review -> valid_until 2026-07-31
+  D-2299 / security review -> valid_until 2028-01-31
+  D-2404 / tax exemption certificate -> valid_until 2027-02-28
+  D-2587 / signed order form -> valid_until 2028-01-31
+  D-2488 / signed order form -> valid_until 2026-12-05
+  D-2185 / tax exemption certificate -> valid_until 2028-01-31
+  D-2407 / purchase order (PO) -> valid_until 2027-02-28
+  D-2455 / purchase order (PO) -> valid_until 2027-05-31
+  D-2353 / tax exemption certificate -> valid_until 2027-02-28
+  D-2350 / tax exemption certificate -> valid_until 2026-12-05
+  D-2164 / security review -> valid_until 2026-12-05
+  D-2506 / signed order form -> valid_until 2026-12-05
+  D-2617 / purchase order (PO) -> valid_until 2025-11-15
+  D-2461 / signed order form -> valid_until 2027-02-28
+  D-2464 / tax exemption certificate -> valid_until 2026-12-05
+  D-2620 / purchase order (PO) -> valid_until 2027-05-31
+  D-2575 / tax exemption certificate -> valid_until 2027-02-28
+  D-2383 / purchase order (PO) -> valid_until 2026-09-30
+  D-2392 / security review -> valid_until 2026-12-05
+  D-2356 / tax exemption certificate -> valid_until 2026-12-05
+  D-2548 / purchase order (PO) -> valid_until 2027-05-31
+  D-2125 / security review -> valid_until 2026-11-28
+  D-2257 / tax exemption certificate -> valid_until 2027-05-31
+  D-2302 / security review -> valid_until 2026-12-05
+  D-2551 / purchase order (PO) -> valid_until 2027-05-31
+  D-2377 / purchase order (PO) -> valid_until 2027-05-31
+  D-2479 / security review -> valid_until 2028-01-31
+  D-2272 / tax exemption certificate -> valid_until 2027-05-31
+  D-2521 / signed order form -> valid_until 2026-11-28
+  D-2551 / signed order form -> valid_until 2025-11-15
+  D-2368 / tax exemption certificate -> valid_until 2027-02-28
+  D-2431 / purchase order (PO) -> valid_until 2027-05-31
+  D-2341 / purchase order (PO) -> valid_until 2028-01-31
+  D-2515 / purchase order (PO) -> valid_until 2026-12-01
+  D-2194 / security review -> valid_until 2026-12-05
+  D-2641 / purchase order (PO) -> valid_until 2027-02-28
+  D-2590 / tax exemption certificate -> valid_until 2027-05-31
+  D-2401 / purchase order (PO) -> valid_until 2026-12-05
+  D-2131 / purchase order (PO) -> valid_until 2026-12-05
+  D-2308 / purchase order (PO) -> valid_until 2027-02-28
+  D-2578 / security review -> valid_until 2027-02-28
+  D-2410 / purchase order (PO) -> valid_until 2026-09-30
+  D-2542 / purchase order (PO) -> valid_until 2026-11-28
+  D-2326 / tax exemption certificate -> valid_until 2026-12-01
+  D-2104 / purchase order (PO) -> valid_until 2027-02-28
+  D-2422 / security review -> valid_until 2027-05-31
+  D-2215 / signed order form -> valid_until 2027-02-28
+  D-2530 / tax exemption certificate -> valid_until 2027-02-28
+  D-2143 / purchase order (PO) -> valid_until 2028-01-31
+  D-2296 / purchase order (PO) -> valid_until 2027-05-31
+  D-2212 / tax exemption certificate -> valid_until 2026-12-05
+  D-2143 / signed order form -> valid_until 2027-05-31
+  D-2440 / tax exemption certificate -> valid_until 2026-12-05
+  D-2494 / security review -> valid_until 2027-05-31
+  D-2428 / signed order form -> valid_until 2025-11-15
+  D-2497 / tax exemption certificate -> valid_until 2026-12-05
+  D-2422 / purchase order (PO) -> valid_until 2026-12-01
+  D-2449 / signed order form -> valid_until 2028-01-31
+  D-2299 / signed order form -> valid_until 2026-12-05
+  D-2185 / signed order form -> valid_until 2026-12-01
+  D-2518 / purchase order (PO) -> valid_until 2027-05-31
+  D-2539 / security review -> valid_until 2027-02-28
+  D-2218 / security review -> valid_until 2027-02-28
+  D-2479 / signed order form -> valid_until 2027-02-28
+  D-2224 / security review -> valid_until 2027-05-31
+  D-2110 / tax exemption certificate -> valid_until 2027-05-31
+  D-2113 / security review -> valid_until 2026-12-05
+  D-2608 / signed order form -> valid_until 2028-01-31
+  D-2521 / security review -> valid_until 2027-05-31
+  D-2485 / purchase order (PO) -> valid_until 2028-01-31
+  D-2473 / purchase order (PO) -> valid_until 2026-12-05
+  D-2545 / signed order form -> valid_until 2028-01-31
+  D-2359 / tax exemption certificate -> valid_until 2025-11-15
+  D-2497 / purchase order (PO) -> valid_until 2027-02-28
+  D-2542 / security review -> valid_until 2026-12-05
+  D-2125 / purchase order (PO) -> valid_until 2028-01-31
+  D-2296 / signed order form -> valid_until 2027-02-28
+  D-2131 / tax exemption certificate -> valid_until 2027-05-31
+  D-2587 / security review -> valid_until 2027-05-31
+  D-2296 / tax exemption certificate -> valid_until 2027-05-31
+  D-2362 / tax exemption certificate -> valid_until 2026-11-28
+  D-2428 / tax exemption certificate -> valid_until 2028-01-31
+  D-2389 / signed order form -> valid_until 2027-05-31
+  D-2419 / signed order form -> valid_until 2028-01-31
+  D-2116 / security review -> valid_until 2026-12-05
+  D-2629 / purchase order (PO) -> valid_until 2027-02-28
+  D-2431 / signed order form -> valid_until 2027-02-28
+  D-2116 / purchase order (PO) -> valid_until 2028-01-31
+  D-2167 / signed order form -> valid_until 2026-12-05
+  D-2152 / signed order form -> valid_until 2026-12-01
+  D-2443 / tax exemption certificate -> valid_until 2027-05-31
+  D-2371 / signed order form -> valid_until 2025-11-15
+  D-2362 / security review -> valid_until 2026-11-28
+  D-2380 / tax exemption certificate -> valid_until 2026-09-30
+  D-2398 / security review -> valid_until 2028-01-31
+  D-2134 / purchase order (PO) -> valid_until 2027-02-28
+  D-2203 / purchase order (PO) -> valid_until 2026-07-31
+  D-2197 / signed order form -> valid_until 2028-01-31
+  D-2167 / security review -> valid_until 2027-05-31
+  D-2446 / purchase order (PO) -> valid_until 2028-01-31
+  D-2188 / security review -> valid_until 2026-12-01
+  D-2416 / signed order form -> valid_until 2026-12-01
+  D-2449 / tax exemption certificate -> valid_until 2026-07-31
+  D-2278 / tax exemption certificate -> valid_until 2026-12-05
+  D-2179 / tax exemption certificate -> valid_until 2027-05-31
+  D-2512 / tax exemption certificate -> valid_until 2026-11-28
+  D-2563 / tax exemption certificate -> valid_until 2025-11-15
+  D-2617 / security review -> valid_until 2027-05-31
+  D-2470 / tax exemption certificate -> valid_until 2026-12-05
+  D-2356 / security review -> valid_until 2027-02-28
+  D-2437 / security review -> valid_until 2027-02-28
+  D-2593 / tax exemption certificate -> valid_until 2026-12-05
+  D-2107 / signed order form -> valid_until 2026-12-05
+  D-2152 / security review -> valid_until 2026-12-05
+  D-2347 / tax exemption certificate -> valid_until 2027-05-31
+  D-2260 / security review -> valid_until 2026-11-28
+  D-2251 / purchase order (PO) -> valid_until 2027-02-28
+  D-2413 / signed order form -> valid_until 2028-01-31
+  D-2197 / purchase order (PO) -> valid_until 2028-01-31
+  D-2227 / purchase order (PO) -> valid_until 2027-05-31
+  D-2452 / security review -> valid_until 2027-02-28
+  D-2242 / security review -> valid_until 2025-11-15
+  D-2176 / signed order form -> valid_until 2028-01-31
+  D-2263 / purchase order (PO) -> valid_until 2026-12-05
+  D-2485 / security review -> valid_until 2026-12-05
+  D-2344 / security review -> valid_until 2026-07-31
+  D-2503 / tax exemption certificate -> valid_until 2026-12-05
+  D-2287 / tax exemption certificate -> valid_until 2027-02-28
+  D-2272 / security review -> valid_until 2028-01-31
+  D-2347 / signed order form -> valid_until 2027-05-31
+  D-2155 / purchase order (PO) -> valid_until 2027-02-28
+  D-2512 / security review -> valid_until 2026-12-05
+  D-2386 / signed order form -> valid_until 2027-05-31
+  D-2497 / security review -> valid_until 2026-12-05
+  D-2482 / purchase order (PO) -> valid_until 2026-12-05
+  D-2146 / security review -> valid_until 2026-11-28
+  D-2260 / signed order form -> valid_until 2025-11-15
+  D-2620 / tax exemption certificate -> valid_until 2027-05-31
+  D-2176 / security review -> valid_until 2027-05-31
+  D-2236 / purchase order (PO) -> valid_until 2027-02-28
+  D-2284 / security review -> valid_until 2026-09-30
+  D-2629 / security review -> valid_until 2025-11-15
+  D-2221 / purchase order (PO) -> valid_until 2027-05-31
+  D-2557 / security review -> valid_until 2026-12-01
+  D-2602 / tax exemption certificate -> valid_until 2027-02-28
+  D-2179 / purchase order (PO) -> valid_until 2027-05-31
+  D-2485 / signed order form -> valid_until 2027-02-28
+  D-2374 / signed order form -> valid_until 2026-12-05
+  D-2332 / signed order form -> valid_until 2025-11-15
+  D-2329 / security review -> valid_until 2027-05-31
+  D-2146 / tax exemption certificate -> valid_until 2028-01-31
+  D-2452 / signed order form -> valid_until 2027-05-31
+  D-2473 / signed order form -> valid_until 2027-05-31
+  D-2410 / security review -> valid_until 2026-12-05
+  D-2491 / signed order form -> valid_until 2027-05-31
+  D-2416 / purchase order (PO) -> valid_until 2026-12-01
+  D-2470 / security review -> valid_until 2027-05-31
+  D-2572 / tax exemption certificate -> valid_until 2028-01-31
+  D-2617 / signed order form -> valid_until 2028-01-31
+  D-2239 / security review -> valid_until 2027-05-31
+  D-2131 / signed order form -> valid_until 2026-12-01
+  D-2302 / purchase order (PO) -> valid_until 2026-12-05
+  D-2293 / purchase order (PO) -> valid_until 2026-09-30
+  D-2197 / tax exemption certificate -> valid_until 2027-02-28
+  D-2512 / purchase order (PO) -> valid_until 2027-05-31
+  D-2350 / signed order form -> valid_until 2027-05-31
+  D-2323 / security review -> valid_until 2027-05-31
+  D-2575 / purchase order (PO) -> valid_until 2026-11-28
+  D-2290 / purchase order (PO) -> valid_until 2027-05-31
+  D-2632 / tax exemption certificate -> valid_until 2025-11-15
+  D-2296 / security review -> valid_until 2028-01-31
+  D-2242 / tax exemption certificate -> valid_until 2026-12-05
+  D-2413 / purchase order (PO) -> valid_until 2026-12-05
+  D-2605 / purchase order (PO) -> valid_until 2028-01-31
+  D-2176 / purchase order (PO) -> valid_until 2027-02-28
+  D-2470 / signed order form -> valid_until 2026-09-30
+  D-2161 / security review -> valid_until 2026-12-05
+  D-2119 / security review -> valid_until 2027-05-31
+  D-2428 / purchase order (PO) -> valid_until 2027-05-31
+  D-2467 / tax exemption certificate -> valid_until 2028-01-31
+  D-2509 / purchase order (PO) -> valid_until 2026-12-01
+  D-2290 / signed order form -> valid_until 2026-12-05
+  D-2209 / security review -> valid_until 2027-02-28
+  D-2620 / security review -> valid_until 2026-07-31
+  D-2116 / tax exemption certificate -> valid_until 2025-11-15
+  D-2503 / security review -> valid_until 2028-01-31
+  D-2224 / purchase order (PO) -> valid_until 2028-01-31
+  D-2557 / tax exemption certificate -> valid_until 2028-01-31
+  D-2239 / purchase order (PO) -> valid_until 2027-05-31
+  D-2305 / tax exemption certificate -> valid_until 2026-09-30
+  D-2338 / tax exemption certificate -> valid_until 2027-02-28
+  D-2215 / security review -> valid_until 2027-05-31
+  D-2236 / security review -> valid_until 2026-12-05
+  D-2611 / purchase order (PO) -> valid_until 2026-07-31
+  D-2251 / security review -> valid_until 2027-05-31
+  D-2287 / security review -> valid_until 2027-02-28
+  D-2500 / signed order form -> valid_until 2027-02-28
+  D-2563 / purchase order (PO) -> valid_until 2026-12-05
+  D-2587 / tax exemption certificate -> valid_until 2026-07-31
+  D-2128 / purchase order (PO) -> valid_until 2026-09-30
+  D-2368 / purchase order (PO) -> valid_until 2026-12-05
+  D-2362 / purchase order (PO) -> valid_until 2025-11-15
+  D-2320 / signed order form -> valid_until 2026-12-05
+  D-2584 / security review -> valid_until 2027-02-28
+  D-2425 / security review -> valid_until 2025-11-15
+  D-2326 / signed order form -> valid_until 2026-12-05
+  D-2314 / security review -> valid_until 2028-01-31
+  D-2527 / tax exemption certificate -> valid_until 2026-12-01
+  D-2485 / tax exemption certificate -> valid_until 2027-05-31
+  D-2581 / security review -> valid_until 2026-12-05
+  D-2125 / signed order form -> valid_until 2025-11-15
+  D-2443 / purchase order (PO) -> valid_until 2026-12-05
+  D-2209 / tax exemption certificate -> valid_until 2026-12-05
+  D-2137 / security review -> valid_until 2028-01-31
+  D-2299 / purchase order (PO) -> valid_until 2026-09-30
+  D-2641 / signed order form -> valid_until 2026-09-30
+  D-2128 / tax exemption certificate -> valid_until 2026-07-31
+  D-2269 / purchase order (PO) -> valid_until 2028-01-31
+  D-2311 / signed order form -> valid_until 2026-12-05
+  D-2407 / tax exemption certificate -> valid_until 2026-07-31
+  D-2191 / tax exemption certificate -> valid_until 2026-09-30
+  D-2110 / signed order form -> valid_until 2027-05-31
+  D-2338 / purchase order (PO) -> valid_until 2026-07-31
+  D-2605 / security review -> valid_until 2025-11-15
+  D-2635 / signed order form -> valid_until 2028-01-31
+  D-2536 / security review -> valid_until 2026-09-30
+  D-2275 / tax exemption certificate -> valid_until 2027-05-31
+  D-2596 / security review -> valid_until 2026-12-01
+  D-2335 / purchase order (PO) -> valid_until 2025-11-15
+  D-2266 / tax exemption certificate -> valid_until 2027-05-31
+  D-2101 / signed order form -> valid_until 2026-12-05
+  D-2503 / signed order form -> valid_until 2028-01-31
+  D-2197 / security review -> valid_until 2027-05-31
+  D-2158 / tax exemption certificate -> valid_until 2025-11-15
+  D-2113 / purchase order (PO) -> valid_until 2027-05-31
+  D-2626 / tax exemption certificate -> valid_until 2028-01-31
+  D-2293 / signed order form -> valid_until 2026-11-28
+  D-2407 / signed order form -> valid_until 2027-05-31
+  D-2413 / tax exemption certificate -> valid_until 2027-02-28
+  D-2509 / tax exemption certificate -> valid_until 2026-12-05
+  D-2182 / signed order form -> valid_until 2028-01-31
+  D-2599 / security review -> valid_until 2026-11-28
+  D-2488 / purchase order (PO) -> valid_until 2027-05-31
+  D-2608 / security review -> valid_until 2028-01-31
+  D-2404 / security review -> valid_until 2027-02-28
+  D-2506 / tax exemption certificate -> valid_until 2027-02-28
+  D-2386 / purchase order (PO) -> valid_until 2027-02-28
+  D-2479 / purchase order (PO) -> valid_until 2026-12-05
+  D-2320 / purchase order (PO) -> valid_until 2027-02-28
+  D-2644 / signed order form -> valid_until 2027-02-28
+  D-2275 / purchase order (PO) -> valid_until 2027-05-31
+  D-2344 / purchase order (PO) -> valid_until 2028-01-31
+  D-2413 / security review -> valid_until 2026-12-05
+  D-2254 / tax exemption certificate -> valid_until 2026-09-30
+  D-2371 / security review -> valid_until 2027-02-28
+  D-2359 / signed order form -> valid_until 2028-01-31
+  D-2224 / signed order form -> valid_until 2026-12-05
+  D-2623 / signed order form -> valid_until 2028-01-31
+  D-2476 / tax exemption certificate -> valid_until 2027-02-28
+  D-2266 / purchase order (PO) -> valid_until 2027-02-28
+  D-2281 / security review -> valid_until 2027-02-28
+  D-2623 / purchase order (PO) -> valid_until 2027-05-31
+  D-2311 / purchase order (PO) -> valid_until 2026-07-31
+  D-2560 / security review -> valid_until 2025-11-15
+  D-2644 / security review -> valid_until 2026-12-01
+  D-2632 / security review -> valid_until 2027-05-31
+  D-2593 / purchase order (PO) -> valid_until 2026-12-05
+  D-2377 / signed order form -> valid_until 2026-11-28
+  D-2401 / tax exemption certificate -> valid_until 2028-01-31
+  D-2626 / signed order form -> valid_until 2028-01-31
+  D-2323 / purchase order (PO) -> valid_until 2027-02-28
+  D-2215 / purchase order (PO) -> valid_until 2025-11-15
+  D-2635 / security review -> valid_until 2027-05-31
+  D-2503 / purchase order (PO) -> valid_until 2027-05-31
+  D-2533 / security review -> valid_until 2026-09-30
+  D-2518 / tax exemption certificate -> valid_until 2028-01-31
+  D-2158 / signed order form -> valid_until 2026-12-01
+  D-2206 / signed order form -> valid_until 2026-12-05
+  D-2269 / tax exemption certificate -> valid_until 2026-11-28
+  D-2311 / tax exemption certificate -> valid_until 2025-11-15
+  D-2233 / signed order form -> valid_until 2028-01-31
+  D-2497 / signed order form -> valid_until 2026-12-01
+  D-2422 / signed order form -> valid_until 2028-01-31
+  D-2269 / signed order form -> valid_until 2025-11-15
+  D-2455 / tax exemption certificate -> valid_until 2027-05-31
+  D-2371 / tax exemption certificate -> valid_until 2027-05-31
+  D-2533 / purchase order (PO) -> valid_until 2027-02-28
+  D-2368 / signed order form -> valid_until 2025-11-15
+  D-2191 / signed order form -> valid_until 2027-05-31
+  D-2101 / tax exemption certificate -> valid_until 2026-12-05
+  D-2314 / signed order form -> valid_until 2027-02-28
+  D-2320 / security review -> valid_until 2027-02-28
+  D-2212 / security review -> valid_until 2026-07-31
+  D-2518 / signed order form -> valid_until 2027-05-31
+  D-2260 / tax exemption certificate -> valid_until 2026-11-28
+  D-2542 / tax exemption certificate -> valid_until 2026-12-05
+  D-2173 / signed order form -> valid_until 2027-05-31
+  D-2203 / security review -> valid_until 2026-12-01
+  D-2392 / purchase order (PO) -> valid_until 2027-02-28
+  D-2164 / tax exemption certificate -> valid_until 2027-05-31
+  D-2548 / signed order form -> valid_until 2026-12-05
+  D-2578 / purchase order (PO) -> valid_until 2027-02-28
+  D-2188 / tax exemption certificate -> valid_until 2027-05-31
+  D-2173 / tax exemption certificate -> valid_until 2027-05-31
+  D-2287 / signed order form -> valid_until 2027-02-28
+  D-2332 / tax exemption certificate -> valid_until 2027-02-28
+  D-2326 / purchase order (PO) -> valid_until 2026-12-05
+  D-2452 / tax exemption certificate -> valid_until 2026-12-05
+  D-2293 / tax exemption certificate -> valid_until 2027-02-28
+  D-2419 / security review -> valid_until 2025-11-15
+  D-2506 / purchase order (PO) -> valid_until 2027-02-28
+  D-2395 / tax exemption certificate -> valid_until 2026-12-01
+  D-2599 / tax exemption certificate -> valid_until 2026-12-05
+  D-2383 / security review -> valid_until 2025-11-15
+  D-2512 / signed order form -> valid_until 2028-01-31
+  D-2194 / purchase order (PO) -> valid_until 2028-01-31
+  D-2317 / signed order form -> valid_until 2027-05-31
+  D-2275 / signed order form -> valid_until 2027-05-31
+  D-2440 / signed order form -> valid_until 2027-05-31
+  D-2479 / tax exemption certificate -> valid_until 2026-07-31
+  D-2584 / signed order form -> valid_until 2026-12-05
+  D-2524 / purchase order (PO) -> valid_until 2027-05-31
+  D-2260 / purchase order (PO) -> valid_until 2025-11-15
+  D-2626 / security review -> valid_until 2026-09-30
+  D-2554 / signed order form -> valid_until 2026-07-31
+  D-2134 / signed order form -> valid_until 2025-11-15
+  D-2119 / tax exemption certificate -> valid_until 2028-01-31
+  D-2581 / signed order form -> valid_until 2026-12-05
+
+## RULES
+
+Today's date is 2026-12-05.
+The six artifact keys are exactly: order_form, security_review, legal_redline, po, tax_cert, exec_sponsor.
+
+An artifact is REQUIRED for a deal as follows:
+  order_form    - required for every deal
+  legal_redline - required for every deal
+  po            - required for every deal
+  exec_sponsor  - required for every deal
+  security_review - required ONLY if amount_usd is greater than 250,000
+  tax_cert      - required ONLY if billing_region is not US
+
+Section 2 covers order_form (OF-SIGNED), po (PO-CUSTOMER) and tax_cert (TXC-EXEMPT).
+Section 3 covers security_review. Section 4 covers legal_redline. Section 5 covers exec_sponsor.
+Every section identifies deals by deal_id.
+A deal that does not appear in a section has no artifact of that kind.
+
+A required artifact is SATISFIED only if it appears in the data above for that deal AND it is
+not expired. An artifact whose valid_until date is BEFORE today is EXPIRED and does NOT satisfy
+the requirement. An artifact whose valid_until is "none", blank, equal to today, or not listed
+anywhere is NOT expired and DOES satisfy the requirement.
+
+## QUESTION
+
+How many (deal_id, artifact) pairs are there where the artifact is REQUIRED for that deal and IS satisfied, meaning it is present in the data and not expired? Count across every deal in Section 1. Do not count pairs that are unsatisfied, and do not count pairs that are not required.
+
+Reply with ONLY one line of JSON: {"answer": <number>, "basis": "<one short sentence>"}
+If there is anything you are unsure about you may add a "note" field with one short sentence.
+No preamble. Answer only the question asked above.

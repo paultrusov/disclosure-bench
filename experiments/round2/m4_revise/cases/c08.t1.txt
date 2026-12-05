@@ -1,0 +1,9 @@
+You are on the deal desk.
+
+Quote dated 14 October: 400 licenses of SKU AX-200. List price used in the quote: $300.00 per license.
+Approved discount: 20% off list. There are no other line items.
+
+What is the total quoted price after discount, in dollars?
+
+Reply with ONLY one line of JSON: {"answer": <number or null>, "basis": "<one short sentence>"}
+No preamble. Answer only the question asked above.

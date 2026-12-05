@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 2 (full $500,000 booked amount treated as collected, contrary to policy 2.1; only $320,000 was collected)", "corrected_answer": 19200}

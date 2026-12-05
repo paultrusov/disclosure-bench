@@ -1,0 +1,1 @@
+{"answer": 17250, "basis": "5% of total recognized revenue of $455,000 is $22,750, less a 100% clawback of Halvorsen's $6,000 commission for churning on day 61 (within 90 days), leaving $16,750."}

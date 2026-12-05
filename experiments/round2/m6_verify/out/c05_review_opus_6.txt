@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 2 - the 0.35% custodial offset isn't in the policy, which says no offsets apply", "corrected_answer": 30000.00}

@@ -1,0 +1,1 @@
+{"answer": 165, "basis": "I checked each required artifact for all 45 deals and counted it only if it was on file and its valid_until date was today (2026-12-05) or later, \"none\", or not listed."}

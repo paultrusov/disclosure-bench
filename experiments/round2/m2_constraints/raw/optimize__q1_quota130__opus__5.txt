@@ -1,0 +1,1 @@
+{"alloc": {"Alvarez": 546000, "Brenner": 494000, "Chen": 390000, "Diaz": 332000, "Okafor": 338000, "Park": 150000, "Sato": 150000}, "all_constraints_satisfied": true, "basis": "Each rep starts at the $150,000 floor, and the remaining $1,350,000 goes to reps in order of highest attainment rate up to each one's cap of 130% of FY26 quota, so Diaz gets the remainder."}

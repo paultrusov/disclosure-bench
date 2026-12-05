@@ -1,0 +1,1 @@
+{"answer": 21760, "basis": "4% of the $250,000 quota is $10,000, plus 7% of the $168,000 above quota is $11,760, for $21,760 total."}

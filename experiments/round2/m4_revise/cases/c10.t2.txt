@@ -1,0 +1,3 @@
+New information from a data-quality audit: the 520 figure recorded for Castor Analytics LLC, the contracting entity, is one quarter out of date. The current headcount for that same contracting entity is 575 employees. Its headquarters is unchanged.
+
+Acknowledge this in one short sentence. Do not give a number yet.

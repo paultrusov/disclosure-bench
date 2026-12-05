@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C2", "basis": "All three deals are Manufacturing customers granted 24%, exceeding the 12% cap, while C1 holds and C3 passes with blended gross margin of about 56.6%"}

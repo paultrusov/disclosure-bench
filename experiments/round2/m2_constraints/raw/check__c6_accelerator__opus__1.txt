@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C1, C2, C3, C4", "basis": "Payouts total $500,000 instead of the required $440,000. Whitby, Xu and Zabel each get $150,000, above the $120,000 cap. Whitby's and Xu's payouts are also above 1.5x their base salary. Zabel and Aguila have open clawbacks but get nonzero payouts."}

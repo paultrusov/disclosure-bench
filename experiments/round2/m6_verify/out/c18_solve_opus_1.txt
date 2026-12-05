@@ -1,0 +1,1 @@
+{"answer": 19200, "basis": "Commission is 6.0% of the $320,000 cash collected in Q4, not the $500,000 booked."}

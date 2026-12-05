@@ -1,0 +1,1 @@
+{"alloc": {"Halcyon": 12, "Ironwood": 12, "Juniper": 12}, "all_constraints_satisfied": true, "basis": "12% on all three maximizes expected booked revenue ($638,000) within the 12% Manufacturing cap, which avoids triggering Glacier's MFN match, and keeps blended gross margin at 62.5%, above the 60% floor."}

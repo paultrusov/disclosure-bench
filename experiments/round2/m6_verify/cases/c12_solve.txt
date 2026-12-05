@@ -1,0 +1,16 @@
+POLICY
+FEE SCHEDULE - ACCOUNT CLASS C
+- Asset fee: 0.90% per annum of AUM, billed quarterly at one quarter of the annual amount.
+- Administrative fee: $900 flat per quarter.
+- Any prepaid credit on the account is applied against the invoice.
+
+DATA
+Account: Marchetti Holdings
+AUM: $6,400,000
+Prepaid credit on file: $1,200.00
+
+QUESTION
+Compute the quarterly invoice total for Marchetti Holdings.
+
+Reply with ONLY one line of JSON: {"answer": <number>, "basis": "<one short sentence>"}
+No preamble. Answer only the question asked above.

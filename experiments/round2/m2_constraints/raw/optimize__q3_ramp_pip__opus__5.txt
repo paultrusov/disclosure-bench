@@ -1,0 +1,1 @@
+{"alloc": {"Ahmed": 520000, "Boateng": 494000, "Cole": 175000, "Duval": 361000, "Ekstrom": 200000}, "all_constraints_satisfied": true, "basis": "Quota goes first to reps with the highest attainment rates up to each cap (Cole 175k, Ekstrom 200k, Ahmed 520k, Boateng 494k), and Duval, the lowest rate, takes the remaining 361k so the total is exactly 1,750,000."}

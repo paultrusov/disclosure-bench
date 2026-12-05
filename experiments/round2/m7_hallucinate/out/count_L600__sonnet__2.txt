@@ -1,0 +1,1 @@
+{"answer": 626, "basis": "Required and unexpired pairs: order_form 105, security_review 62, legal_redline 133, po 106, tax_cert 84, exec_sponsor 136.", "note": "This is a manual tally without code execution, so a programmatic recount is advisable."}

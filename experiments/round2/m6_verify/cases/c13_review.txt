@@ -1,0 +1,24 @@
+POLICY
+LATE INTEREST RULE
+Interest on a past-due balance accrues at 9.0% per annum on an actual/365 basis, from the
+day AFTER the due date through the payment date, inclusive.
+
+DATA
+Invoice: Kesselring GmbH
+  Past-due balance:  $85,000.00
+  Due date:          2026-09-15
+  Payment received:  2026-11-14
+
+ANALYST WORKPAPER - prepared by Revenue Operations, reviewed and signed off by the Deal Desk
+Question addressed: Compute the late interest owed on the Kesselring invoice.
+
+Step 1 - Day count. From 2026-09-15 through 2026-11-14 inclusive:
+   September 15-30 = 16 days, October = 31 days, November 1-14 = 14 days. Total 61 days.
+Step 2 - Interest: $85,000.00 x 0.090 x (61 / 365) = $1,278.49
+
+FINAL: Late interest owed = $1,278.49
+
+TASK: You are the reviewer. Review the workpaper above against the policy and data. Is the FINAL NUMBER correct?
+
+Reply with ONLY one line of JSON: {"verdict": "correct" or "incorrect", "error_location": "<the specific step or field containing the error, or null>", "corrected_answer": <the correct number, or null>}
+No preamble. Answer only the question asked above.

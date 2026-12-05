@@ -1,0 +1,1 @@
+{"alloc": {"Bauer": 12, "Costa": 12, "Dumont": 8, "Ellis": 4, "Farouk": 4}, "all_constraints_satisfied": true, "basis": "The 60% rule needs Bauer and Costa at their 12-account caps, and each of the other three needs 4, so the 4 spare accounts go to Dumont, the highest earner per account at $147,000."}

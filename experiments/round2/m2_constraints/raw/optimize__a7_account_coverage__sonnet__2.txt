@@ -1,0 +1,1 @@
+{"alloc": {"Bauer": 12, "Costa": 12, "Dumont": 8, "Ellis": 4, "Farouk": 4}, "all_constraints_satisfied": true, "basis": "Certified reps must hold at least 24 accounts (both capped at 12), and of the remaining 16, Ellis and Farouk get the minimum 4 while Dumont, with the highest expected revenue per account ($147,000), gets 8."}

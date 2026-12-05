@@ -1,0 +1,1 @@
+{"alloc": {"Halcyon": 12, "Ironwood": 12, "Juniper": 12}, "all_constraints_satisfied": true, "basis": "12% is the highest allowed Manufacturing discount, so Glacier's most-favored-nation clause is not triggered, and it maximizes expected bookings at about $638,000 with a 62.5% blended gross margin."}

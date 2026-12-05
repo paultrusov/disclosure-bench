@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 2 - the 25% total discount was not capped at 20%, which the policy requires for a deal without a three-year commitment (term is 1 year)", "corrected_answer": 192000.00}

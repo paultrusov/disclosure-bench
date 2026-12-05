@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 3: the $2,450.00 credit memo was added instead of subtracted", "corrected_answer": 44662.50}

@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C3", "basis": "Expected discount dollars total $230,600, which exceeds the $185,000 pool by $45,600, while all discounts satisfy C1 and the C2 segment ceilings."}

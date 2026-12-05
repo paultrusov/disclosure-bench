@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C2", "basis": "Blended gross margin is about 53.9% (1 - 305.74k/663.4k), below the 62% minimum; C1 and C3 are met because every discount is an allowed value and the renewal is at 10%."}

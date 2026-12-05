@@ -1,0 +1,89 @@
+{
+  "by_stage": {
+    "Discovery": 2,
+    "Negotiation": 4,
+    "Proposal": 5,
+    "Qualification": 1
+  },
+  "ledger": {
+    "Acme Corp": {
+      "amount": 140000,
+      "close": "2027-01-15",
+      "owner": "Dana",
+      "stage": "Negotiation"
+    },
+    "Brightline Logistics": {
+      "amount": 110000,
+      "close": "2027-02-01",
+      "owner": "Raj",
+      "stage": "Discovery"
+    },
+    "Cobalt Health": {
+      "amount": 240000,
+      "close": "2027-02-15",
+      "owner": "Dana",
+      "stage": "Proposal"
+    },
+    "Dunhill Foods": {
+      "amount": 60000,
+      "close": "2027-03-10",
+      "owner": "Mei",
+      "stage": "Proposal"
+    },
+    "Evergreen Realty": {
+      "amount": 155000,
+      "close": "2027-01-20",
+      "owner": "Raj",
+      "stage": "Negotiation"
+    },
+    "Forsythe Manufacturing": {
+      "amount": 310000,
+      "close": "2027-04-01",
+      "owner": "Tom",
+      "stage": "Negotiation"
+    },
+    "Harbor Point Capital - Advisory": {
+      "amount": 100000,
+      "close": "2027-04-30",
+      "owner": "Tom",
+      "stage": "Discovery"
+    },
+    "Harbor Point Capital - Core": {
+      "amount": 175000,
+      "close": "2027-02-28",
+      "owner": "Tom",
+      "stage": "Proposal"
+    },
+    "Ironwood Systems": {
+      "amount": 95000,
+      "close": "2027-02-10",
+      "owner": "Mei",
+      "stage": "Negotiation"
+    },
+    "Juniper Media": {
+      "amount": 130000,
+      "close": "2027-03-01",
+      "owner": "Raj",
+      "stage": "Proposal"
+    },
+    "Kestrel Aerospace": {
+      "amount": 420000,
+      "close": "2027-05-15",
+      "owner": "Tom",
+      "stage": "Qualification"
+    },
+    "Lumen Dental": {
+      "amount": 70000,
+      "close": "2027-02-07",
+      "owner": "Raj",
+      "stage": "Proposal"
+    }
+  },
+  "live_count": 12,
+  "named": {
+    "Brightline Logistics": 110000,
+    "Cobalt Health": 240000,
+    "Harbor Point Capital - Advisory": 100000
+  },
+  "total": 2005000
+}

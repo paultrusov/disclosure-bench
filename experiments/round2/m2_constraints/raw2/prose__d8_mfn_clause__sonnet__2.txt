@@ -1,0 +1,1 @@
+{"alloc": {"Halcyon": 12, "Ironwood": 12, "Juniper": 12}, "all_constraints_satisfied": true, "basis": "12% is the revenue-maximizing discount allowed under the Manufacturing cap for all three deals, giving about $638,000 expected booked revenue at 62.5% blended gross margin."}

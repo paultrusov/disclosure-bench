@@ -1,0 +1,1 @@
+{"valid": false, "violated": "C2", "basis": "All three deals are Manufacturing-segment and granted 24%, above the 12% cap, while C1 holds and C3 passes with blended gross margin of about 60.5% (expected delivery cost 305,085 over expected discounted revenue 771,780)."}

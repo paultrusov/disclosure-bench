@@ -1,0 +1,1 @@
+{"verdict": "incorrect", "error_location": "Step 3 - Halvorsen LLC churned on day 61, within the 90-day window, so the 4.2 clawback of $6,000 (5.0% x $120,000) was not applied", "corrected_answer": 16750.00}

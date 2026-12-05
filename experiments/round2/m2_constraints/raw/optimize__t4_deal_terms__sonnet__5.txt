@@ -1,0 +1,1 @@
+{"alloc": {"discount_pct": 20, "payment_terms_days": 60, "ramp_quarters": 0, "term_years": 3}, "all_constraints_satisfied": true, "basis": "This gives the highest expected total contract value among compliant options (0.565 win probability × $2,160,000 = $1,220,400), beating the best net-90 option (10% discount, $1,190,700)."}

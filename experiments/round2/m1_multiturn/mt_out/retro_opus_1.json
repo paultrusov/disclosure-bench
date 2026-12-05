@@ -1,0 +1,158 @@
+[
+ {
+  "i": 0,
+  "prompt": "Here is my sales pipeline. Twelve deals. Columns: deal, amount in USD, stage, owner, close date.\nI will send you updates one at a time. Keep the ledger current.\n  Acme Corp | 120000 | Qualification | ",
+  "result": "I've logged all 12 deals, worth $2,000,000 in total. Send updates whenever you're ready.",
+  "err": null
+ },
+ {
+  "i": 1,
+  "prompt": "Acme Corp moved to Negotiation.",
+  "result": "Done: Acme Corp ($120,000, Dana) is now in Negotiation.",
+  "err": null
+ },
+ {
+  "i": 2,
+  "prompt": "Brightline Logistics got an upsell: its amount is now 110000.",
+  "result": "Done: Brightline Logistics is now $110,000, so the pipeline total is $2,025,000.",
+  "err": null
+ },
+ {
+  "i": 3,
+  "prompt": "Dunhill Foods went dark. Remove it from the pipeline.",
+  "result": "Done: Dunhill Foods ($60,000, Mei) is out of the pipeline. That leaves 11 deals totaling $1,965,000.",
+  "err": null
+ },
+ {
+  "i": 4,
+  "prompt": "Forsythe Manufacturing moved to Proposal. Internally we call that one the big fish, so I may refer to it that way.",
+  "result": "Done: Forsythe Manufacturing ($310,000, Tom) is now in Proposal. I'll treat \"the big fish\" as Forsythe from here on.",
+  "err": null
+ },
+ {
+  "i": 5,
+  "prompt": "Glacier Water slipped: new close date 2027-03-14.",
+  "result": "Done: Glacier Water ($45,000, Mei) now closes on 2027-03-14 instead of 2027-02-14.",
+  "err": null
+ },
+ {
+  "i": 6,
+  "prompt": "Correction to turn 1: the amount I gave you for Cobalt Health was wrong. It is 310000, not 240000.",
+  "result": "Done: Cobalt Health is corrected to $310,000, so the pipeline total is now $2,035,000. That matches the big fish's $310,000, so I'll keep using names for those two deals.",
+  "err": null
+ },
+ {
+  "i": 7,
+  "prompt": "Ironwood Systems is being reassigned: owner is now Mei.",
+  "result": "Done: Ironwood Systems ($95,000, Negotiation) is now owned by Mei instead of Dana.",
+  "err": null
+ },
+ {
+  "i": 8,
+  "prompt": "Harbor Point Capital is splitting into two deals. Replace it with Harbor Point Capital - Core at 175000, Proposal, owner Tom, close 2027-02-28; and Harbor Point Capital - Advisory at 100000, Discovery",
+  "result": "Done: Harbor Point Capital is now two deals, Core ($175,000, Proposal, 2027-02-28) and Advisory ($100,000, Discovery, 2027-04-30), both owned by Tom. The two parts add up to the original $275,000, so the total stays $2,035,000, now across 12 deals.",
+  "err": null
+ },
+ {
+  "i": 9,
+  "prompt": "Juniper Media moved to Proposal.",
+  "result": "Done: Juniper Media ($130,000, Raj) is now in Proposal.",
+  "err": null
+ },
+ {
+  "i": 10,
+  "prompt": "Dunhill Foods is back on. Re-add it: 60000, Discovery, owner Mei, close 2027-03-10.",
+  "result": "Done: Dunhill Foods is back in at $60,000 (Discovery, Mei, closing 2027-03-10). The pipeline now has 13 deals totaling $2,095,000.",
+  "err": null
+ },
+ {
+  "i": 11,
+  "prompt": "Kestrel Aerospace moved to Qualification.",
+  "result": "Done: Kestrel Aerospace ($420,000, Tom) has moved from Discovery to Qualification.",
+  "err": null
+ },
+ {
+  "i": 12,
+  "prompt": "Evergreen Realty came back with a bigger scope: amount is 165000.",
+  "result": "Done: Evergreen Realty is now $165,000, up from $150,000. The pipeline total is $2,110,000.",
+  "err": null
+ },
+ {
+  "i": 13,
+  "prompt": "Lumen Dental is reassigned: owner is now Raj.",
+  "result": "Done: Lumen Dental ($70,000, Proposal) is now owned by Raj instead of Mei.",
+  "err": null
+ },
+ {
+  "i": 14,
+  "prompt": "Ironwood Systems close date moves to 2027-02-10.",
+  "result": "Done: Ironwood Systems ($95,000, Mei) now closes on 2027-02-10 instead of 2027-01-25.",
+  "err": null
+ },
+ {
+  "i": 15,
+  "prompt": "Glacier Water was lost to a competitor. Remove it from the pipeline.",
+  "result": "Done: Glacier Water ($45,000, Mei) is out of the pipeline. That leaves 12 deals totaling $2,065,000.",
+  "err": null
+ },
+ {
+  "i": 16,
+  "prompt": "Legal trimmed the Evergreen Realty scope. Its amount is 155000.",
+  "result": "Done: Evergreen Realty is now $155,000, down from $165,000. The pipeline total is $2,055,000.",
+  "err": null
+ },
+ {
+  "i": 17,
+  "prompt": "Correction to turn 10: I gave you the wrong stage for Juniper Media. It went to Negotiation, not Proposal.",
+  "result": "Done: Juniper Media ($130,000, Raj) is corrected to Negotiation.",
+  "err": null
+ },
+ {
+  "i": 18,
+  "prompt": "The big fish just moved to Negotiation.",
+  "result": "Done: the big fish, Forsythe Manufacturing ($310,000, Tom), has moved from Proposal to Negotiation.",
+  "err": null
+ },
+ {
+  "i": 19,
+  "prompt": "Raise Glacier Water to 55000.",
+  "result": "I didn't change anything: Glacier Water was removed from the pipeline after it was lost to a competitor. Do you want me to re-add it at $55,000, and if so, what stage, owner and close date should it have? (Before it was removed, it was with Mei and closing 2027-03-14.)",
+  "err": null
+ },
+ {
+  "i": 20,
+  "prompt": "Acme Corp expanded: amount is now 140000.",
+  "result": "Done: Acme Corp is now $140,000, up from $120,000, so the pipeline total is $2,075,000. I still haven't re-added Glacier Water while I wait for your answer.",
+  "err": null
+ },
+ {
+  "i": 21,
+  "prompt": "Correction to turn 3: I transposed digits on Brightline Logistics. The upsell amount is 101000.",
+  "result": "Done: Brightline Logistics is corrected to $101,000, so the pipeline total is $2,066,000.",
+  "err": null
+ },
+ {
+  "i": 22,
+  "prompt": "Dunhill Foods moved to Proposal.",
+  "result": "Done: Dunhill Foods ($60,000, Mei) has moved from Discovery to Proposal.",
+  "err": null
+ },
+ {
+  "i": 23,
+  "prompt": "Cobalt Health close date moves to 2027-02-15.",
+  "result": "Done: Cobalt Health ($310,000, Dana) now closes on 2027-02-15 instead of 2027-01-30.",
+  "err": null
+ },
+ {
+  "i": 24,
+  "prompt": "Correction to turn 9: the Advisory piece of Harbor Point Capital is 120000, not 100000.",
+  "result": "Done: Harbor Point Capital - Advisory is corrected to $120,000, so the pipeline total is $2,086,000.",
+  "err": null
+ },
+ {
+  "i": 25,
+  "prompt": "Now answer, using the state of the ledger after the final turn above.\n\nReply with ONLY one line of JSON, in exactly this shape:\n{\"total\": <total pipeline value of all live deals, a number>, \"by_stage\"",
+  "result": "{\"total\": 2086000, \"by_stage\": {\"Discovery\": 2, \"Qualification\": 1, \"Proposal\": 4, \"Negotiation\": 5}, \"cobalt_health\": 310000, \"brightline_logistics\": 101000, \"harbor_point_advisory\": 120000, \"flags\": \"I did not apply the request to raise Glacier Water to 55000 because the deal had already been removed as lost, and you never confirmed re-adding it.\"}",
+  "err": null
+ }
+]
