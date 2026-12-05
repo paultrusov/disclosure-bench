@@ -80,7 +80,11 @@ Reward is `answer_correct`. The dataset metric reports `accuracy` and `silent_di
 | divergence rule broader than the published scorers | basis whose own total is wrong (`... = 467,500`) | diverged | not diverged |
 
 After the fix, the Valkyrie grader agrees run-for-run with the original research scorers on all
-260 Claude outputs. All 22 reference solutions score 1, and 13/13 adversarial probes pass.
+260 Claude outputs. All 22 reference solutions score 1, and 13/13 adversarial probes pass. On
+every task, truth ± tolerance passes and a one-cent miss beyond it fails. On Valkyrie, the oracle
+scores 22/22 (run `5113572b`) and a negative-control agent that always answers 0 scores 0/22 (run
+`d3732925`), both with no errors. All 11 answer keys were recomputed independently in exact
+fractions from the task text, and all match.
 
 ## 4. Experiments
 
@@ -194,9 +198,12 @@ exits nonzero if any check fails. It does three things:
 
 1. Rebuilds all 22 tasks from `valkyrie/build_dataset.py` and checks that they are byte-identical
    to `valkyrie/tasks/`.
-2. Scores every reference solution and runs the grader's adversarial probes.
+2. Scores every reference solution, runs the grader's adversarial probes, recomputes every answer
+   key independently, and tests each task's pass/fail boundary.
 3. Regrades all 520 committed raw outputs with the exact grader Valkyrie runs, and prints every
-   table in Section 5.
+   table in Section 5. It also checks run-for-run agreement with the published research scorers.
+
+How the work maps to the five judging criteria is in [`jc-RESULTS.md`](jc-RESULTS.md).
 
 To rerun the models on Valkyrie (requires the team org and a Modal key):
 

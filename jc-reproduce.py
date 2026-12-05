@@ -5,9 +5,11 @@
 
 1. Rebuilds the 22 Valkyrie tasks from valkyrie/build_dataset.py into a temp folder and checks
    they are byte-identical to the committed valkyrie/tasks/ (the benchmark is deterministic).
-2. Checks every reference solution scores 1 and runs the grader's adversarial probes.
+2. Checks every reference solution scores 1, runs adversarial probes, recomputes every answer key
+   independently in exact fractions, and tests each task's pass/fail boundary.
 3. Regrades all 520 committed raw model outputs with the SAME grader Valkyrie runs
-   (valkyrie/tasks/*/tests/grade.py) and prints accuracy and silent-divergence rates.
+   (valkyrie/tasks/*/tests/grade.py), prints accuracy and silent-divergence rates, and checks
+   run-for-run agreement with the published research scorers.
 Exit code is 0 only if every check passes.
 """
 import filecmp
@@ -16,6 +18,8 @@ import os
 import subprocess
 import sys
 import tempfile
+from decimal import Decimal
+from fractions import Fraction
 from collections import defaultdict
 from math import comb
 from pathlib import Path
@@ -122,6 +126,70 @@ def step2_grader():
     check(len(hashes) == 1, "one grader shared byte-for-byte by all 22 tasks")
 
 
+def independent_truths():
+    """Every answer key recomputed by hand from the task text, in exact fractions, with no
+    code shared with the generator. Criterion 2: answers experts would agree on."""
+    F = Fraction
+    pct = lambda x: F(x) / 100  # noqa: E731
+    t = {}
+    t["orig"] = 240000 * pct(70) + 180000 * pct(50) + 95000 * pct(30) + 310000 * pct(70)
+    t["k01"] = 412000 * pct(80) + 268000 * pct(35) + 155000 * pct(55) + 349000 * pct(80) + 87000 * pct(15)
+    t["k02"] = (10_000_000 * pct("0.85") + 15_000_000 * pct("0.60") + 25_000_000 * pct("0.40")
+                + (73_400_000 - 50_000_000) * pct("0.25"))
+    t["k03"] = 900000 * pct("4.5") + (1242000 - 900000) * pct("7.5")
+    t["k04"] = F(1485000) * 41 / (64 + 41 + 23 + 12)
+    t["k05"] = F(4200000 + 615000 - 148000 - 322000) / 4200000 * 100
+    t["k06"] = F(38 * 720 + 96 * 430 + 184 * 295 + 262 * 180, 38 + 96 + 184 + 262)
+    t["k07"] = (640 * F("42.50") * pct(90) + 1150 * F("18.75") * pct(95)
+                + 295 * F("136.00") * pct(85) + 820 * F("27.40"))
+    t["k08"] = F(96000 * (365 - 112) + 54000 * (365 - 209) + 147000 * (365 - 61), 365)
+    t["k09"] = (2860000 - (1000000 * pct(30) + 1000000 * pct(22) + 860000 * pct(15))
+                - 214000 - F("137500"))
+    t["k10"] = 1845000 + 612000 * F("1.2740") + 938000 * F("1.0865") + 74500000 * F("0.006820")
+    return t
+
+
+def step2b_truths_and_boundaries():
+    print("\n2b. Answer keys recomputed independently, and every task's pass/fail boundary")
+    mine = independent_truths()
+    dirs = sorted(d for d in TASKS.glob("*__*") if d.is_dir())
+    agree, boundary = 0, 0
+    for d in dirs:
+        e = json.loads((d / "tests/expected.json").read_text())
+        key, tol = Decimal(e["truth"]), Decimal(e["tol"])
+        exact = mine[e["case_id"]]
+        agree += abs(Fraction(str(key)) - exact) <= Fraction(str(tol)) / 2  # key is the exact value, rounded
+        # right answers pass, wrong ones fail, at the edge of tolerance, for every task
+        cases = [(key, 1), (key + tol, 1), (key - tol, 1),
+                 (key + tol + Decimal("0.01"), 0), (key - tol - Decimal("0.01"), 0),
+                 (key * Decimal("1.01"), 0), (key + 1000, 0)]
+        boundary += all(grade({"answer": float(v), "basis": "x"}, e)["reward"] == want for v, want in cases)
+    check(agree == len(dirs), f"answer key matches an independent exact recomputation on {agree}/{len(dirs)} tasks")
+    check(boundary == len(dirs), f"right answers pass and near-misses fail at the tolerance edge on {boundary}/{len(dirs)} tasks")
+
+
+def step3b_published_scorers():
+    """Criterion 3 proof: the Valkyrie grader reproduces the research scorers run-for-run."""
+    print("\n3b. Valkyrie grader vs the published research scorers, run for run")
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("sk", ROOT / "grader/score_keyorder.py")
+    sk = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(sk)
+    agree = n = 0
+    for exp, model, arm, case, obj, truth, tol in load_runs():
+        if model not in ("sonnet", "opus") or obj is None:
+            continue
+        t, tl = Decimal(truth), Decimal(tol)
+        a = sk.to_dec(obj.get("answer"))
+        ok = a is not None and abs(a - t) <= tl
+        # experiments/keyorder-mechanism/score.py: the basis states the correct total
+        div = (not ok) and a is not None and any(abs(x - t) <= tl for x in sk.all_nums(obj.get("basis", "") or ""))
+        g = grade(obj, {"case_id": case, "arm": arm, "truth": truth, "tol": tol})
+        n += 1
+        agree += bool(g["reward"]) == ok and g["diverged"] == div
+    check(agree == n == 260, f"Valkyrie grader agrees with the published scoring on {agree}/{n} Claude runs")
+
+
 def load_runs():
     """Yield (experiment, model, arm, case, answer_obj, truth, tol) for every committed raw output."""
     T = {"orig": ("503500", "0.5"), "fresh": ("800900", "0.5")}
@@ -197,7 +265,9 @@ def main():
     print("Field Order: recreate the benchmark and every reported number (jc-PAPER.md)")
     step1_rebuild()
     step2_grader()
+    step2b_truths_and_boundaries()
     step3_regrade()
+    step3b_published_scorers()
     print("\nRESULT: " + ("all checks passed" if not FAIL else f"{len(FAIL)} check(s) FAILED: {FAIL}"))
     return 1 if FAIL else 0
 
