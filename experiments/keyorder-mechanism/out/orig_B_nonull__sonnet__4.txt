@@ -1,0 +1,1 @@
+{"basis": "Amount times stage probability: Northwind $168,000 (70%) + Calder $90,000 (50%) + Veritas $28,500 (30%) + Dunmore $217,000 (70%).", "answer": 503500}

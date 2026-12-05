@@ -1,0 +1,1 @@
+{"basis": "Each refund is the annual fee × (365 − days used) / 365, rounded to the cent ($66,542.47 + $23,079.45 + $122,432.88); unrounded total is $212,054.79.", "answer": 212054.80}

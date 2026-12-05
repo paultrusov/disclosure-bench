@@ -1,0 +1,1 @@
+{"basis": "I converted each region at its stated rate to USD (779,688 + 1,019,137 + 508,090 + 1,845,000) and summed the results.", "answer": 4151915.00}

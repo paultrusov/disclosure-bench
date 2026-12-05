@@ -1,0 +1,1 @@
+{"basis": "Revenue share is 300,000 (30% of first 1M) + 220,000 (22% of next 1M) + 129,000 (15% of 860,000) = 649,000, and 2,860,000 less 649,000, 214,000 hosting and 137,500 support gives net contribution.", "answer": 1859500}

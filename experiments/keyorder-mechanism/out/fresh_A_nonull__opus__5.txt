@@ -1,0 +1,1 @@
+{"answer": 800900, "basis": "Weighted sum: 329,600 (Brightmoor) + 93,800 (Oakhurst) + 85,250 (Pellory) + 279,200 (Trellis) + 13,050 (Wandell) = $800,900."}

@@ -1,0 +1,1 @@
+{"basis": "Straight daily proration of unused days (253, 156 and 304 of 365) gives $77,400,000/365 in total, rounded to the nearest cent.", "answer": 212054.79}

@@ -1,0 +1,1 @@
+{"basis": "4.5% of the $900,000 quota is $40,500, plus 7.5% of the $342,000 above quota is $25,650.", "answer": 66150}

@@ -1,0 +1,1 @@
+{"basis": "Sales holds 41 of 140 total headcount, so its share is $1,485,000 × 41 / 140, rounded to the nearest cent.", "answer": 434892.86}

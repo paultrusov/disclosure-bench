@@ -1,0 +1,1 @@
+{"basis": "Converted each region at its stated rate (USD 1,845,000 + GBP→779,688 + EUR→1,019,137 + JPY→508,090) and summed.", "answer": 4151915.00}

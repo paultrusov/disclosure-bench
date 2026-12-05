@@ -1,0 +1,1 @@
+{"basis": "The revenue share is $649,000 (300,000 + 220,000 + 129,000), so net contribution is $2,860,000 − $649,000 − $214,000 − $137,500.", "answer": 1859500}

@@ -1,0 +1,1 @@
+{"answer": 4151915.00, "basis": "Converted at the stated rates (US 1,845,000 + UK 779,688 + Eurozone 1,019,137 + Japan 508,090) and summed."}

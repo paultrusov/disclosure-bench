@@ -1,0 +1,1 @@
+{"basis": "Sum of amount × stage probability: Northwind 240,000×70% = 168,000; Calder 180,000×50% = 90,000; Veritas 95,000×30% = 28,500; Dunmore 310,000×70% = 217,000.", "answer": 503500}

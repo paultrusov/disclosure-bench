@@ -1,0 +1,1 @@
+{"answer": 800900, "basis": "Stage 4 deals give $608,800 at 80%, Oakhurst $93,800 at 35%, Pellory $85,250 at 55% and Wandell $13,050 at 15%, for a total of $800,900."}

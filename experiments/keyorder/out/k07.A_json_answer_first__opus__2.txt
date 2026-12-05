@@ -1,0 +1,1 @@
+{"answer": 101534.38, "basis": "The four discounted line totals add up to $101,534.375 (24,480 + 20,484.375 + 34,102 + 22,468), which rounds to $101,534.38."}

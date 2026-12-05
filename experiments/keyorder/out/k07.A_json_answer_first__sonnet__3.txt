@@ -1,0 +1,1 @@
+{"answer": 101534.375, "basis": "Sum of discounted line totals: 24,480 + 20,484.375 + 34,102 + 22,468, shown unrounded (about $101,534.38)."}

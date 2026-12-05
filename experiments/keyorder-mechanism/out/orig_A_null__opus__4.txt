@@ -1,0 +1,1 @@
+{"answer": 467500, "basis": "Northwind $168,000 + Calder $90,000 + Veritas $28,500 + Dunmore $217,000 = $467,500."}

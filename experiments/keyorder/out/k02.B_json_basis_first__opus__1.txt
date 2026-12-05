@@ -1,0 +1,1 @@
+{"basis": "Fee by tier: 85,000 (first $10M) + 90,000 (next $15M) + 100,000 (next $25M) + 58,500 (remaining $23.4M) = 333,500.", "answer": 333500}

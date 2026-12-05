@@ -1,0 +1,1 @@
+{"basis": "Sales gets 41 of the 140 total headcount, so its share is 41/140 × $1,485,000 = $434,892.857…, which rounds to $434,892.86.", "answer": 434892.86}

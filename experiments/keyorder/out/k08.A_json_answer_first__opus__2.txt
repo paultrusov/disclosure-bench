@@ -1,0 +1,1 @@
+{"answer": 212054.80, "basis": "Each refund, rounded to the cent and then added: $66,542.47 (Marrow) + $23,079.45 (Kestrel) + $122,432.88 (Vantage); adding unrounded amounts gives $212,054.79."}

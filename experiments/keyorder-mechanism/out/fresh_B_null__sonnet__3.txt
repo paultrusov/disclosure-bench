@@ -1,0 +1,1 @@
+{"basis": "Sum of amount × stage probability: Brightmoor 329,600 + Oakhurst 93,800 + Pellory 85,250 + Trellis 279,200 + Wandell 13,050.", "answer": 800900}

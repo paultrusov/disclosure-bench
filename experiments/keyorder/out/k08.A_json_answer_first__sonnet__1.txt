@@ -1,0 +1,1 @@
+{"answer": 212054.79, "basis": "Unused days (253, 156, 304) prorated over 365 and summed before rounding (rounding each customer's refund first would give $212,054.80)."}

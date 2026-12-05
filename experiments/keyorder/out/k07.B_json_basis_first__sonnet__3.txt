@@ -1,0 +1,1 @@
+{"basis": "Sum of quantity × list price less each line's discount: 24,480 + 20,484.375 + 34,102 + 22,468, unrounded.", "answer": 101534.375}

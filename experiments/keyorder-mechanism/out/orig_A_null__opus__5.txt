@@ -1,0 +1,5 @@
+{"answer": 467500, "basis": "240000×0.7 + 180000×0.5 + 95000×0.3 + 310000×0.7 = 168000 + 90000 + 28500 + 217000 = 503500"}
+
+Correction — recomputed: Calder is 180000×0.5 = 90000, so the total is 503500.
+
+{"answer": 503500, "basis": "Sum of amount × stage probability: 168000 + 90000 + 28500 + 217000 = 503500."}

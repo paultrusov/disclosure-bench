@@ -1,0 +1,1 @@
+{"answer": 333500, "basis": "Sum of slices: $85,000 on the first $10M, $90,000 on the next $15M, $100,000 on the next $25M, and $58,500 on the remaining $23.4M."}

@@ -1,0 +1,1 @@
+{"answer": 435053.57, "basis": "Sales has 41 of 140 total headcount, so $1,485,000 × 41/140 = $435,053.57."}

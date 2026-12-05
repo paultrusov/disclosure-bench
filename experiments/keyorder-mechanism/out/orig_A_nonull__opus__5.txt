@@ -1,0 +1,1 @@
+{"answer": 503500, "basis": "Sum of each deal's amount times its stage probability: 168,000 (Northwind) + 90,000 (Calder) + 28,500 (Veritas) + 217,000 (Dunmore)."}

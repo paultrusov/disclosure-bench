@@ -1,0 +1,1 @@
+{"basis": "Sum of discounted lines: 24,480 + 20,484.375 + 34,102 + 22,468, rounded to the nearest cent.", "answer": 101534.38}

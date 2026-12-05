@@ -1,0 +1,1 @@
+{"basis": "Sum of each region converted at its stated rate: US 1,845,000 + UK 779,688 + Eurozone 1,019,137 + Japan 508,090 USD.", "answer": 4151915.00}

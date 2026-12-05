@@ -1,0 +1,1 @@
+{"answer": 293.24, "basis": "Total fees of $170,080 divided by 580 total hours equals $293.24 per hour at standard rates."}

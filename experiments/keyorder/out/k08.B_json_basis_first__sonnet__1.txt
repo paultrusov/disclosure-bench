@@ -1,0 +1,1 @@
+{"basis": "Straight daily proration of unused days (253, 156 and 304 of 365) times each annual fee, summed before rounding to the cent.", "answer": 212054.79}

@@ -1,0 +1,1 @@
+{"basis": "Sum of amount times stage probability: 329,600 + 93,800 + 85,250 + 279,200 + 13,050, using the table as given.", "answer": 800900}

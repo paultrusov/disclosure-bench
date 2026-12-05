@@ -1,0 +1,1 @@
+{"answer": 434892.86, "basis": "Sales has 41 of 140 total employees, so it gets 41/140 × $1,485,000 = $434,892.86."}

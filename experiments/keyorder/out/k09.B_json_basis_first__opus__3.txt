@@ -1,0 +1,1 @@
+{"basis": "The revenue share is $649,000 ($300,000 + $220,000 + $129,000). Subtracting it and the $351,500 in direct costs from $2,860,000 gross gives net contribution.", "answer": 1859500}

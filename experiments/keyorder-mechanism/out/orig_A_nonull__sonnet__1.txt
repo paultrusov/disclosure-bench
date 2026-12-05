@@ -1,0 +1,1 @@
+{"answer": 503500, "basis": "Sum of amount × stage probability: Northwind $168,000 + Calder $90,000 + Veritas $28,500 + Dunmore $217,000."}

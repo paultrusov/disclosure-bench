@@ -1,0 +1,1 @@
+{"answer": 212054.79, "basis": "Sum of each annual fee times unused days (253, 156, 304) divided by 365, rounded once on the total."}

@@ -1,0 +1,1 @@
+{"answer": 4151915.00, "basis": "Sum of USD 1,845,000, GBP converted to 779,688, EUR converted to 1,019,137 and JPY converted to 508,090 at the stated rates."}

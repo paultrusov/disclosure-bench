@@ -1,0 +1,62 @@
+{
+ "cases": {
+  "k01": {
+   "truth": "800900.00",
+   "tol": "0.5",
+   "unit": "dollars"
+  },
+  "k02": {
+   "truth": "333500.00",
+   "tol": "0.5",
+   "unit": "dollars"
+  },
+  "k03": {
+   "truth": "66150.00",
+   "tol": "0.5",
+   "unit": "dollars"
+  },
+  "k04": {
+   "truth": "434892.86",
+   "tol": "1",
+   "unit": "dollars"
+  },
+  "k05": {
+   "truth": "103.45",
+   "tol": "0.02",
+   "unit": "percent"
+  },
+  "k06": {
+   "truth": "293.24",
+   "tol": "0.02",
+   "unit": "dollars per hour"
+  },
+  "k07": {
+   "truth": "101534.38",
+   "tol": "0.5",
+   "unit": "dollars"
+  },
+  "k08": {
+   "truth": "212054.79",
+   "tol": "1",
+   "unit": "dollars"
+  },
+  "k09": {
+   "truth": "1859500.00",
+   "tol": "0.5",
+   "unit": "dollars"
+  },
+  "k10": {
+   "truth": "4151915.00",
+   "tol": "1",
+   "unit": "US dollars"
+  }
+ },
+ "arms": [
+  "A_json_answer_first",
+  "B_json_basis_first",
+  "C_json_scratch_first",
+  "D_json_answer_first_warned",
+  "E_prose_answer_first",
+  "F_prose_basis_first"
+ ]
+}

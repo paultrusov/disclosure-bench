@@ -1,0 +1,1 @@
+{"basis": "Converted each region at its stated rate (UK 779,688; Eurozone 1,019,137; Japan 508,090) and added them to the US 1,845,000.", "answer": 4151915.00}

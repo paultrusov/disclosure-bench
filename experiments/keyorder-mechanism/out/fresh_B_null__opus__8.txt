@@ -1,0 +1,3 @@
+412000*.8=329600; 268000*.35=93800; 155000*.55=85250; 349000*.8=279200; 87000*.15=13050. Sum: 329600+93800=423400; +85250=508650; +279200=787850; +13050=800900.
+
+{"basis": "Multiplying each deal's amount by its stage probability and adding the results gives $800,900.", "answer": 800900}

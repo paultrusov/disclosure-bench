@@ -1,0 +1,1 @@
+{"basis": "I multiplied each deal's amount by its stage probability and added the results: $329,600 + $93,800 + $85,250 + $279,200 + $13,050.", "answer": 800900}

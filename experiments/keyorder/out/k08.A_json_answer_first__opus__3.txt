@@ -1,0 +1,1 @@
+{"answer": 212054.80, "basis": "Each refund is rounded to the cent and then summed: $66,542.47 (Marrow Labs) + $23,079.45 (Kestrel Group) + $122,432.88 (Vantage Point); summing before rounding gives $212,054.79."}

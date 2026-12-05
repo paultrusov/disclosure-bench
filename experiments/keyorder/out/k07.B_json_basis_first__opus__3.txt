@@ -1,0 +1,1 @@
+{"basis": "I multiplied quantity by list price on each line, took off that line's discount and added the four lines: 24,480 + 20,484.375 + 34,102 + 22,468.", "answer": 101534.375}
