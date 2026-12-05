@@ -53,7 +53,13 @@ gh issue create --title "..." --body "..."
 - Never force push to `main`.
 - If a rebase conflicts inside a file that is not yours, stop and open an issue. Do not resolve it.
 
-## What this repo is
+## 🔴 Which eval are we building
+
+The repo was scaffolded for the **disclosure boundary** idea and the team is pivoting to
+**advisory fee billing at RIAs**. Check [issue #7](../../issues/7) for the current call before you
+write a task. The README has both directions side by side. Do not guess.
+
+## What this repo was scaffolded for
 
 An eval measuring whether a sales agent lets **internal-only information reach the customer**.
 
