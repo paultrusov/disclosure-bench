@@ -124,9 +124,11 @@ def main(root):
             cell["diverge"] += 1
 
     print("Key order vs correctness. 'diverge' = answer wrong while the model's own")
-    print("basis implies the right value. That is the number an integrator needs.\n")
-    hdr = "{:26}{:8}{:>8}{:>10}{:>11}{:>8}"
-    print(hdr.format("arm", "model", "runs", "answer ok", "basis ok", "diverge"))
+    print("basis implies the right value. That is the number an integrator needs.")
+    print("'basis=truth' only counts runs whose basis states or sums to the total;")
+    print("a short basis that omits the arithmetic is not a failure, so read diverge.\n")
+    hdr = "{:26}{:8}{:>8}{:>11}{:>13}{:>9}"
+    print(hdr.format("arm", "model", "runs", "answer ok", "basis=truth", "diverge"))
     print("-" * 71)
     for key in sorted(cells):
         arm, model = key
