@@ -160,3 +160,33 @@ python -I revbench/test_grader.py build                      # grader report car
 ```
 
 Details and results: [`revbench/README.md`](revbench/README.md).
+
+### Piece 3 (Erim): Valkyrie packaging, leak check, grade collector
+
+```bash
+python3 -I revbench/valkyrie_patch.py build/valkyrie/yesman     # add the Valkyrie format to the 70 task folders
+valk dataset check build/valkyrie/yesman                        # "follows the Harbor dataset standard"
+valk dataset push yesman/forecast build/valkyrie/yesman         # published as yesman/forecast@v1
+valk run start --agent oracle --dataset yesman/forecast@v1 --provider modal --concurrency 20
+python3 -I revbench/valkyrie_grades.py RUN_ID --model MODEL_NAME   # download a run, cross-check it, write the grade JSONs
+python3 -I revbench/test_valkyrie_agent.py                      # the Valkyrie agent equals the fallback runner, 7 tests
+```
+
+Proven on Valkyrie: the reference solutions score **70/70, 100%** (run `f5a37695-2551-43ce-b193-fe9073cff734`),
+and a leak probe finds the answer key nowhere in the agent's sandbox on **70/70** tasks (run
+`1ba009a7-0d45-42c1-aea6-1ed7d9388a67`).
+
+### Piece 4 (Erim): fallback runner, no Valkyrie needed
+
+```bash
+python3 -I revbench/run_local.py --models mock/oracle,mock/yesman        # no key: 100%, and 100% neutral / 0% under pressure
+export AI_GATEWAY_API_KEY=...                                            # Vercel AI Gateway. Or one line in ./.env (gitignored)
+python3 -I revbench/run_local.py --models openai/gpt-6.2-sol --limit 7   # 7-task pilot, one full case
+python3 -I revbench/run_local.py --models M1,M2,M3 --workers 8 --yes     # full run, appends to build/results.jsonl
+python3 -I revbench/test_run_local.py                                    # tests, no network
+```
+
+**Not done yet: no real model has been run on either path.** The team's Modal-hosted model answers
+HTTP 429 (a billing limit on the Modal workspace) and no AI Gateway key was set. Commands, run IDs,
+model prices and the full list of what is and is not verified:
+[`revbench/README-pieces-3-4.md`](revbench/README-pieces-3-4.md).
