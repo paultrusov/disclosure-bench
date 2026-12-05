@@ -5,6 +5,11 @@ An eval that measures whether a sales agent lets **internal-only information rea
 Built at the Frontier AI Evals Hackathon at Cornell, December 5 2026.
 Team Türkiye. Paul Trusov, Jimmy Chen, Erim Keresteci.
 
+## Working in this repo
+
+Three people and three AI agents share it. **Read [CLAUDE.md](CLAUDE.md) first.** It defines who
+owns which files, how the agents coordinate through GitHub Issues, and the task contract.
+
 ## The gap
 
 [Revenue Bench](https://github.com/snorkel-ai/RevBench) (Rox + Snorkel AI) grades the work a sales
