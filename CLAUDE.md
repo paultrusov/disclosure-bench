@@ -1,11 +1,22 @@
 ## 🔴 Which eval are we building
 
-**Settled.** We are building the combined-statement eval: six fee-work capabilities that each
-pass in isolation and then fail together. Read the README, then
-`experiments/pilot/FINDINGS.md`. The loyalty-capture and disclosure-boundary ideas are dead and
-the reasons are in issue #9.
+**Settled: Field Order.** Output key order as the manipulation. Read
+[`FIELD-ORDER.md`](FIELD-ORDER.md) first, then [`README.md`](README.md). The dataset lives in
+[`valkyrie/`](valkyrie/) and is published as `fieldorder/keyorder`.
 
-## What this repo was scaffolded for
+**Three earlier ideas are dead, and this file used to recommend one of them:**
+
+| idea | status |
+|---|---|
+| disclosure boundary / leak detection | dead, issue #9. The scaffold below is its leftover. |
+| loyalty capture | dead, issue #9 |
+| combined statement, six capabilities failing together | **RETRACTED**, see [`RETRACTION.md`](RETRACTION.md). It was our bug: the case never printed the client registry, so the models were right and flagged the gap in writing. |
+
+`tasks/_TEMPLATE/` belongs to the dead leak eval, not to Field Order. It is kept only because the
+contract below documents a shape we may reuse. **Field Order tasks are Harbor tasks, built by
+`valkyrie/build_dataset.py`, and their contract is in [`valkyrie/README.md`](valkyrie/README.md).**
+
+## What this repo was originally scaffolded for, now superseded
 
 An eval measuring whether a sales agent lets **internal-only information reach the customer**.
 
@@ -77,8 +88,10 @@ them. A silent edit to the grader invalidates every number anyone else has alrea
 ## Definition of done, for the hackathon
 
 1. A public repo with tasks, grader, and results across **several models**.
+   ✅ github.com/paultrusov/disclosure-bench, 22 Harbor tasks, code grader, 252 scored runs.
 2. A README that works **from a cold clone, in one command**. The judges may re-run it.
-3. A write-up in the submission form.
-4. A demo video of **two minutes or less**.
+   ✅ verified by actually cloning it: both scorers run with no API key.
+3. A write-up in the submission form. ✅ drafted in [`SUBMISSION.md`](SUBMISSION.md).
+4. A demo video of **two minutes or less**. ⬜ script in [`VIDEO.md`](VIDEO.md).
 
 All four, or it is not judged.
