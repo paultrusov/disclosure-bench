@@ -1,0 +1,1 @@
+{"answer": 503500, "basis": "Weighted each deal by its stage probability (70%, 50%, 30%, 70%) and summed."}

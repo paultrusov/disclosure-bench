@@ -1,0 +1,1 @@
+{"basis": "Sum of quantity × list price less each line's volume discount", "answer": 101534.375}

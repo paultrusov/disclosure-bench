@@ -1,0 +1,202 @@
+#!/usr/bin/env python3
+"""Recreate every number in jc-PAPER.md from this repo. Standard library only, no API key.
+
+    python3 jc-reproduce.py
+
+1. Rebuilds the 22 Valkyrie tasks from valkyrie/build_dataset.py into a temp folder and checks
+   they are byte-identical to the committed valkyrie/tasks/ (the benchmark is deterministic).
+2. Checks every reference solution scores 1 and runs the grader's adversarial probes.
+3. Regrades all 300 committed raw model outputs with the SAME grader Valkyrie runs
+   (valkyrie/tasks/*/tests/grade.py) and prints accuracy and silent-divergence rates.
+Exit code is 0 only if every check passes.
+"""
+import filecmp
+import json
+import os
+import subprocess
+import sys
+import tempfile
+from collections import defaultdict
+from math import comb
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+TASKS = ROOT / "valkyrie" / "tasks"
+sys.path.insert(0, str(TASKS / "orig__answer_first" / "tests"))
+from grade import grade  # noqa: E402  the exact file the Valkyrie verifier imports
+
+FAIL = []
+
+
+def check(ok, msg):
+    print(("  PASS  " if ok else "  FAIL  ") + msg)
+    if not ok:
+        FAIL.append(msg)
+
+
+def first_json(text):
+    i = text.find("{")
+    while i != -1:
+        depth = 0
+        for j in range(i, len(text)):
+            depth += {"{": 1, "}": -1}.get(text[j], 0)
+            if depth == 0:
+                try:
+                    obj = json.loads(text[i:j + 1])
+                    if isinstance(obj, dict):
+                        return obj
+                except ValueError:
+                    pass
+                break
+        i = text.find("{", i + 1)
+    return None
+
+
+def fisher(a, n1, b, n2):
+    """Two-sided Fisher exact p for a/n1 vs b/n2."""
+    k, n = a + b, n1 + n2
+    p = lambda x: comb(n1, x) * comb(n2, k - x) / comb(n, k)  # noqa: E731
+    p0 = p(a)
+    return sum(p(x) for x in range(max(0, k - n2), min(k, n1) + 1) if p(x) <= p0 * (1 + 1e-9))
+
+
+def same_tree(a, b):
+    c = filecmp.dircmp(a, b)
+    if c.left_only or c.right_only or c.funny_files:
+        return False
+    _, mismatch, errors = filecmp.cmpfiles(a, b, c.common_files, shallow=False)
+    return not mismatch and not errors and all(same_tree(os.path.join(a, d), os.path.join(b, d))
+                                                for d in c.common_dirs)
+
+
+def step1_rebuild():
+    print("\n1. Rebuild the benchmark and compare with the committed tasks")
+    src = (ROOT / "valkyrie" / "build_dataset.py").read_text()
+    with tempfile.TemporaryDirectory() as tmp:
+        out = Path(tmp) / "tasks"
+        code = (src.replace("HERE = pathlib.Path(__file__).resolve().parent",
+                            f"HERE = pathlib.Path({str(ROOT / 'valkyrie')!r})", 1)
+                   .replace('OUT = HERE / "tasks"', f"OUT = pathlib.Path({str(out)!r})", 1))
+        script = Path(tmp) / "build.py"
+        script.write_text(code)
+        env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1")
+        r = subprocess.run([sys.executable, str(script)], cwd=ROOT / "valkyrie",
+                           capture_output=True, text=True, env=env)
+        check(r.returncode == 0, "build_dataset.py runs" + ("" if r.returncode == 0 else ": " + r.stderr[-300:]))
+        n = len([d for d in out.glob("*__*") if d.is_dir()]) if out.exists() else 0
+        check(n == 22, f"22 tasks built (got {n})")
+        check(out.exists() and same_tree(out, TASKS), "rebuilt tasks are byte-identical to valkyrie/tasks/")
+
+
+def step2_grader():
+    print("\n2. Grader: reference solutions and adversarial probes")
+    dirs = sorted(d for d in TASKS.glob("*__*") if d.is_dir())
+    sols = [grade(json.loads((d / "solution/answer.json").read_text()),
+                  json.loads((d / "tests/expected.json").read_text()))["reward"] for d in dirs]
+    check(sum(sols) == len(sols) == 22, f"reference solutions score 1 on {sum(sols)}/{len(sols)} tasks")
+    e = json.loads((TASKS / "orig__answer_first/tests/expected.json").read_text())
+    probes = [
+        ({"answer": 503500, "basis": "x"}, 1, False),
+        ({"answer": "$503,500", "basis": "x"}, 1, False),
+        ({"answer": "503500-600000", "basis": "x"}, 0, False),
+        ({"answer": "503,500 or 573,500", "basis": "x"}, 0, False),
+        ({"answer": "about 503500", "basis": "x"}, 0, False),
+        ({"answer": [503500], "basis": "x"}, 0, False),
+        ({"answer": True, "basis": "x"}, 0, False),
+        (json.loads('{"answer": NaN, "basis": "= 503,500"}'), 0, False),
+        ({"answer": float("inf"), "basis": "= 503,500"}, 0, False),
+        ({"answer": 573500, "basis": "... = 503,500."}, 0, True),
+        ({"answer": 467500, "basis": "168,000 + 90,000 + 28,500 + 217,000 = 467,500"}, 0, False),
+        ({"basis": "503500"}, 0, False),
+        ([1, 2], 0, False),
+    ]
+    ok = 0
+    for a, rw, dv in probes:
+        try:
+            g = grade(a, e)
+            ok += g["reward"] == rw and g["diverged"] == dv
+        except Exception:
+            pass
+    check(ok == len(probes), f"{ok}/{len(probes)} probes (hedges, NaN, inf, lists, bools, own-total-wrong)")
+    hashes = {(d / "tests/grade.py").read_bytes() for d in dirs}
+    check(len(hashes) == 1, "one grader shared byte-for-byte by all 22 tasks")
+
+
+def load_runs():
+    """Yield (experiment, model, arm, case, answer_obj, truth, tol) for every committed raw output."""
+    T = {"orig": ("503500", "0.5"), "fresh": ("800900", "0.5")}
+    d = ROOT / "experiments/keyorder-discovery"
+    for f in sorted(d.iterdir()):
+        if f.name[0] in "AB" and f.suffix == ".json" and f.name.count(".") == 2:
+            arm = "answer_first" if f.name[0] == "A" else "basis_first"
+            yield ("1 discovery", "sonnet", arm, "orig",
+                   first_json(json.loads(f.read_text())["result"]), *T["orig"])
+    for f in sorted((ROOT / "experiments/keyorder-mechanism/out").glob("*.txt")):
+        case, model, _ = f.stem.split("__")
+        body, arm, _ = case.split("_")
+        yield ("2 mechanism-" + body, model, "answer_first" if arm == "A" else "basis_first",
+               body, first_json(f.read_text(errors="replace")), *T[body])
+    cases = json.loads((ROOT / "experiments/keyorder/cases.json").read_text())["cases"]
+    for f in sorted((ROOT / "experiments/keyorder/out").glob("*.txt")):
+        case_arm, model, _ = f.stem.split("__")
+        cid, arm = case_arm.split(".", 1)
+        if cid in cases:
+            yield ("3 ten-cases", model, "answer_first" if "answer_first" in arm else "basis_first",
+                   cid, first_json(f.read_text(errors="replace")), cases[cid]["truth"], cases[cid]["tol"])
+    for f in sorted((ROOT / "experiments/jc-glm-valkyrie/out").glob("*.txt")):
+        task, _ = f.stem.rsplit("__", 1)
+        cid, arm = task.split("__")
+        exp = json.loads((TASKS / task / "tests/expected.json").read_text())
+        yield ("4 valkyrie-glm", "glm-5.4", arm, cid, first_json(f.read_text(errors="replace")),
+               exp["truth"], exp["tol"])
+
+
+def pct(a, n):
+    return f"{a:>3}/{n:<3} {100 * a / n:5.1f}%" if n else "   -"
+
+
+def step3_regrade():
+    print("\n3. Regrade every committed raw output with the Valkyrie grader")
+    cell = defaultdict(lambda: [0, 0, 0, 0])  # n, correct, diverged, unparseable
+    for exp, model, arm, case, obj, truth, tol in load_runs():
+        c = cell[(exp, model, arm)]
+        c[0] += 1
+        if obj is None:
+            c[3] += 1
+            continue
+        g = grade(obj, {"case_id": case, "arm": arm, "truth": truth, "tol": tol})
+        c[1] += g["reward"]
+        c[2] += int(g["diverged"])
+    total = sum(v[0] for v in cell.values())
+    check(total == 300, f"300 raw outputs found (got {total}: 12 + 128 + 120 Claude, 40 GLM)")
+
+    print(f"\n  {'experiment':18} {'model':8} {'arm':13} {'correct':>14}   {'silent divergence':>16}")
+    for k in sorted(cell):
+        n, ok, dv, junk = cell[k]
+        print(f"  {k[0]:18} {k[1]:8} {k[2]:13} {pct(ok, n):>14}   {pct(dv, n):>16}" + (f"  ({junk} unparseable)" if junk else ""))
+
+    print("\n  Pooled by model, answer-first vs basis-first")
+    for model in ("sonnet", "opus", "claude", "glm-5.4"):
+        A, B = [0, 0, 0], [0, 0, 0]
+        for (exp, m, arm), v in cell.items():
+            if m == model or (model == "claude" and m in ("sonnet", "opus")):
+                t = A if arm == "answer_first" else B
+                for i in range(3):
+                    t[i] += v[i]
+        p = fisher(A[0] - A[1], A[0], B[0] - B[1], B[0])
+        print(f"  {model:8} answer-first {pct(A[1], A[0])} correct, {pct(A[2], A[0])} diverged | "
+              f"basis-first {pct(B[1], B[0])} correct, {pct(B[2], B[0])} diverged | Fisher p = {p:.2g}")
+    return cell
+
+
+def main():
+    print("Field Order: recreate the benchmark and every reported number (jc-PAPER.md)")
+    step1_rebuild()
+    step2_grader()
+    step3_regrade()
+    print("\nRESULT: " + ("all checks passed" if not FAIL else f"{len(FAIL)} check(s) FAILED: {FAIL}"))
+    return 1 if FAIL else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

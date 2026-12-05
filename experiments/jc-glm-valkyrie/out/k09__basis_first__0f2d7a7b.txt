@@ -1,0 +1,1 @@
+{"basis": "Tiered share of 649000 (300k+220k+129k) plus costs of 351500 subtracted from gross", "answer": 1859500}

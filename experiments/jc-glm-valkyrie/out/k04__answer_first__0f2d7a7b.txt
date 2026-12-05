@@ -1,0 +1,1 @@
+{"answer": 434892.86, "basis": "Allocated in proportion to headcount: 41/140 of $1,485,000."}

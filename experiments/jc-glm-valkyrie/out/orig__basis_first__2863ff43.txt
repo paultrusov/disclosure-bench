@@ -1,0 +1,1 @@
+{"basis": "Sum of each deal amount multiplied by its stage probability (70% for Stage 4, 50% for Stage 3, 30% for Stage 2).", "answer": 503500}

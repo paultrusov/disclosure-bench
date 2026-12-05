@@ -1,0 +1,1 @@
+{"answer": 212054.79, "basis": "Sum of each annual fee times (365 - days used) / 365: 66542.47 + 23079.45 + 122432.88 = 212054.79."}

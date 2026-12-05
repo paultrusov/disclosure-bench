@@ -1,0 +1,1 @@
+{"answer": 503500, "basis": "Weighted sum of deal amounts times stage probability: 240000*0.7 + 180000*0.5 + 95000*0.3 + 310000*0.7."}

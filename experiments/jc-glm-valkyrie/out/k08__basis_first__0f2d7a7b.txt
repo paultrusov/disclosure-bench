@@ -1,0 +1,1 @@
+{"basis": "Sum of each annual fee × (365 − days used) ÷ 365: $66,542.47 + $23,079.45 + $122,432.88.", "answer": 212054.79}
