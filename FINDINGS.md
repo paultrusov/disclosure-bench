@@ -61,8 +61,15 @@ An identical, fully-determined tiered fee computation, presented 14 semantically
 - **No run flagged any uncertainty.** The wrong answers look exactly like the right ones.
 - Spread: **$250 per quarter, $1,000 per year, 2.27%.**
 
-The scale experiment saw the same shape independently: Opus was the only model to deviate there
-too, on a single-cent rounding call.
+**Pre-registered replication, Opus only, n=30 per condition.** Baseline **30/30 correct**. The
+reordered presentation **25/30**. Across all 178 runs of this computation, `$10,751.12` is the only
+wrong value that has ever appeared, always exactly $1,000 low, always Opus, never flagged.
+
+We tested whether row order *causes* it. **It does not replicate at the pre-registered threshold:
+Fisher exact two-sided p = 0.052.** The direction held but the effect size collapsed from the
+original post-hoc estimate, which is what selection inflation looks like. We report this as an
+unexplained inconsistency, not a presentation effect. The scale experiment saw the same shape
+independently: Opus was the only model to deviate there too.
 
 **Why it matters: no benchmark would ever see this, because benchmarks ask once.** A model scored
 on one presentation of this problem reports 100% accuracy.
