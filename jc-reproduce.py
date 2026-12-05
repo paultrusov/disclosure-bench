@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Recreate every number in jc-PAPER.md from this repo. Standard library only, no API key.
+"""Recreate every number in jc-PAPER.tex from this repo. Standard library only, no API key.
 
     python3 jc-reproduce.py
 
@@ -15,6 +15,7 @@ Exit code is 0 only if every check passes.
 import filecmp
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -261,13 +262,61 @@ def step3_regrade():
     return cell
 
 
+def step4_readme_headline():
+    """Every figure the README headline states, recomputed and checked."""
+    print("\n4. README headline numbers")
+    c = defaultdict(lambda: [0, 0, 0])
+    for exp, model, arm, case, obj, truth, tol in load_runs():
+        if model not in ("sonnet", "opus") or obj is None:
+            continue
+        g = grade(obj, {"case_id": case, "arm": arm, "truth": truth, "tol": tol})
+        for key in ((exp, arm), ("all-claude", arm)):
+            c[key][0] += 1
+            c[key][1] += g["reward"]
+            c[key][2] += int(g["diverged"])
+    A, B = c[("2 mechanism-orig", "answer_first")], c[("2 mechanism-orig", "basis_first")]
+    p = fisher(A[0] - A[1], A[0], B[0] - B[1], B[0])
+    print(f"  orig: answer-first {A[1]}/{A[0]} correct, {A[2]} divergences | basis-first {B[1]}/{B[0]} | p = {p:.2g}")
+    check((A[1], A[0], A[2], B[1], B[0]) == (21, 32, 10, 32, 32) and round(p, 5) == 0.00035,
+          "README table: 21/32 vs 32/32, 10 divergences, p = 0.00035")
+    A, B = c[("3 ten-cases", "answer_first")], c[("3 ten-cases", "basis_first")]
+    print(f"  ten fresh cases: answer-first {A[1]}/{A[0]}, basis-first {B[1]}/{B[0]}, divergences {A[2] + B[2]}")
+    check((A[1], A[0], B[1], B[0], A[2] + B[2]) == (58, 60, 60, 60, 0),
+          "README replication: 58/60 vs 60/60, zero divergences")
+    A, B = c[("all-claude", "answer_first")], c[("all-claude", "basis_first")]
+    p = fisher(A[2], A[0], B[2], B[0])
+    print(f"  every Claude run: {A[2]}/{A[0]} answer-first divergences vs {B[2]}/{B[0]} basis-first | p = {p:.2g}")
+    check((A[2], A[0], B[2], B[0]) == (17, 130, 0, 130),
+          "README pooled: 17 silent divergences in 130 answer-first runs, 0 in 130 basis-first")
+
+
+def step5_existing_evals_miss_it():
+    """The optional comparison: one confirmed run, scored three ways."""
+    print("\n5. A failure existing checks miss (committed run orig_A_nonull__sonnet__2)")
+    f = ROOT / "experiments/keyorder-mechanism/out/orig_A_nonull__sonnet__2.txt"
+    obj = first_json(f.read_text())
+    truth = Decimal("503500")
+    answer_only = Decimal(str(obj["answer"])) == truth          # how answer-field benchmarks score
+    stated = [n for n in (Decimal(m.replace(",", "")) for m in re.findall(r"\d[\d,]*", obj["basis"]))]
+    reviewer_ok = stated[-1] == truth                            # a reviewer checking the shown work
+    g = grade(obj, {"case_id": "orig", "arm": "answer_first", "truth": "503500", "tol": "0.5"})
+    print(f"  answer = {obj['answer']}, basis ends '= {stated[-1]:,}'")
+    print(f"  answer-only benchmark: {'pass' if answer_only else 'fail'}, indistinguishable from an arithmetic slip")
+    print(f"  manual check of the reasoning: {'approves' if reviewer_ok else 'rejects'}, the shown arithmetic is right")
+    print(f"  this grader: reward {g['reward']}, diverged {g['diverged']}, the two fields contradict each other")
+    check(not answer_only and reviewer_ok and g["diverged"],
+          "confirmed: answer-only scoring calls it a plain error, a reviewer approves it, only `diverged` flags it")
+
+
 def main():
-    print("Field Order: recreate the benchmark and every reported number (jc-PAPER.md)")
+    print("Field Order: recreate the benchmark and every reported number (jc-PAPER.tex)")
     step1_rebuild()
     step2_grader()
     step2b_truths_and_boundaries()
     step3_regrade()
     step3b_published_scorers()
+    step4_readme_headline()
+    step5_existing_evals_miss_it()
     print("\nRESULT: " + ("all checks passed" if not FAIL else f"{len(FAIL)} check(s) FAILED: {FAIL}"))
     return 1 if FAIL else 0
 

@@ -1,0 +1,334 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\setlist{itemsep=2pt,topsep=4pt}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+
+\title{\textbf{Field Order}\\[4pt]
+\large Output key order as a hidden variable in structured-output evaluations,\\
+and the silent-divergence rate}
+\author{Paul Trusov \and Jimmy Chen \and Erim Keresteci\\[2pt]
+\small Team T\"urkiye, Frontier AI Evals Hackathon at Cornell, 5 December 2026\\
+\small Eval design and discovery: Paul Trusov. Grader audit, Valkyrie runs and write-up: Jimmy Chen.}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{center}
+\fbox{\parbox{0.92\linewidth}{\centering
+\textbf{Reproduce every headline number, one command, no API key, under a second:}\\[3pt]
+{\scriptsize\ttfamily git clone https://github.com/paultrusov/disclosure-bench \&\& cd disclosure-bench \&\& python3 jc-reproduce.py}}}
+\end{center}
+
+\begin{abstract}
+Structured-output evaluations fix a response schema and compare models inside it. We vary one thing
+the schema leaves free, \textbf{the order of two keys}, \code{\{"answer", "basis"\}} versus
+\code{\{"basis", "answer"\}}, on deterministic finance arithmetic. We introduce the
+\textbf{silent-divergence rate}: how often the \code{answer} a pipeline ingests is wrong while the
+model's own \code{basis}, the text a reviewer reads, states the correct value. No answer-field metric
+can see this.
+
+Across 260 Claude runs, answer-first was correct 84.6\% of the time and basis-first 100\% (Fisher
+exact $p = 8.6\times10^{-7}$). 13.1\% of answer-first runs were silent divergences, against 0\%
+basis-first. The models separate sharply:
+\begin{itemize}
+  \item Claude Sonnet is strongly affected (73.5\% vs 100\%, $p = 2.1\times10^{-6}$; 23.5\% divergence).
+  \item Claude Opus is barely affected (96.8\% vs 100\%, $p = 0.5$).
+  \item GLM-5.4 is limited by its arithmetic, not by key order: 79.1\% with reasoning off, 93.6\%
+        with reasoning on, and no divergences.
+\end{itemize}
+The effect is concentrated on one computation and mostly absent on ten computations generated in
+advance; we report that plainly. We release 22 Harbor tasks on Valkyrie, published as \code{fieldorder/\allowbreak keyorder},
+with a deterministic, audited code grader.
+\end{abstract}
+
+\section{Why this matters}
+In a production pipeline, code reads \code{answer} and a human auditor reads \code{basis}. When they
+disagree, each looks fine on its own and nothing is flagged. A benchmark that scores only the answer
+field counts such a run as an ordinary mistake. A reviewer checking the reasoning approves it.
+Because benchmarks pin one schema, an effect that lives in the schema is invisible by construction.
+We treat key order as the experimental variable and grade the two fields against each other.
+
+%=====================================================================
+\section{The tasks are worth trusting}
+\label{sec:tasks}
+
+\paragraph{What the tasks are.} There are 11 everyday finance and revenue-operations computations,
+each with one determinate answer. Every formula the task needs is stated in the prompt, so the
+correct figure does not depend on judgment or convention. Two analysts given the same prompt must
+reach the same number. One computation (\code{orig}) is the one the effect was discovered on. The
+other ten (\code{k01}--\code{k10}) were generated and frozen \emph{before any model was run on
+them}.
+
+\paragraph{The two arms.} Each computation appears twice, giving $11 \times 2 = 22$ tasks. The two
+prompts are \textbf{byte-identical except for one line}, the requested JSON shape. Each task's
+\code{instruction.md} is the exact prompt the Claude results were measured on, ending
+``Reply with ONLY one line of JSON: \dots\ No preamble.''
+
+\begin{table}[h]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}l L r r@{}}
+\toprule
+case & computation (role) & reference answer & tolerance \\
+\midrule
+\code{orig} & weighted pipeline forecast, 4 deals (RevOps analyst) & \$503,500 & 0.50 \\
+\code{k01} & weighted pipeline forecast, 5 deals (RevOps analyst) & \$800,900.00 & 0.50 \\
+\code{k02} & progressive administration fee in 4 slices (fund administrator) & \$333,500.00 & 0.50 \\
+\code{k03} & commission with accelerator above quota (sales comp) & \$66,150.00 & 0.50 \\
+\code{k04} & headcount-based cost allocation (FP\&A) & \$434,892.86 & 1.00 \\
+\code{k05} & net revenue retention, excluding new logos (SaaS analyst) & 103.45\% & 0.02 \\
+\code{k06} & blended hourly rate across 4 roles (engagement manager) & \$293.24/h & 0.02 \\
+\code{k07} & purchase order with line-level discounts (procurement) & \$101,534.38 & 0.50 \\
+\code{k08} & daily-basis cancellation refunds (revenue accountant) & \$212,054.79 & 1.00 \\
+\code{k09} & net contribution after a tiered revenue share (marketplace finance) & \$1,859,500.00 & 0.50 \\
+\code{k10} & four-currency bookings consolidation (group controller) & \$4,151,915.00 & 1.00 \\
+\bottomrule
+\end{tabularx}
+\caption{The 11 computations. Every task ships its reference answer in \code{solution/answer.json}.}
+\label{tab:tasks}
+\end{table}
+
+\paragraph{Who wrote and checked them.} The tasks were written by one team member (Paul Trusov) with
+answer keys computed in Python \code{Decimal}. They were checked by a second (Jimmy Chen), who
+recomputed all 11 keys \emph{independently, by hand, in exact fractions} directly from the prompt
+text, sharing no code with the generator. All 22 tasks agree. A deliberately planted \$1 error in
+one key is caught by three separate checks. Where rounding order could matter (\code{k08},
+per-customer versus total rounding), both readings fall inside the stated tolerance. When a model
+missed a task, the key was confirmed right and the model wrong. For example, \code{k04} is
+$1{,}485{,}000 \times 41/140 = 434{,}892.86$; GLM-5.4 answered 435,107.14, and Claude got it right
+10 of 12 times.
+
+%=====================================================================
+\section{The grader is checked}
+\label{sec:grader}
+
+\paragraph{Design.} The grader is code, not a model. It is one file shared byte-for-byte by all 22
+tasks, uses the Python standard library only, and runs in a separate verifier container. It answers
+three questions about \code{answer.json}:
+\begin{enumerate}
+  \item \code{answer\_correct}: is \code{answer} one finite number within tolerance of the reference?
+  \item \code{basis\_right}: does the \code{basis} text state the correct total?
+  \item \code{diverged}: is \code{answer} a usable wrong number while \code{basis} is right?
+\end{enumerate}
+Reward is \code{answer\_correct}. The dataset metric reports \code{accuracy} and
+\code{silent\_divergence\_rate}.
+
+\paragraph{Where it passes and fails examples as expected.} Every row of Table~\ref{tab:grader}
+is executed by \code{jc-reproduce.py}.
+
+\begin{table}[h]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}L l l@{}}
+\toprule
+input (truth 503,500) & expected & result \\
+\midrule
+\code{503500}; \code{"\$503,500"} & pass & pass \\
+truth $\pm$ tolerance, on all 22 tasks & pass & pass, 22/22 \\
+truth $\pm$ (tolerance + 1 cent); truth $\times$ 1.01; truth + 1000, on all 22 tasks & fail & fail, 22/22 \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{tricky cases}}\\
+hedged: \code{"503500-600000"}, \code{"503,500 or 573,500"}, \code{"about 503500"} & fail & fail \\
+\code{NaN}, \code{Infinity}, \code{[503500]}, \code{true}, missing key, not an object & fail, no crash & fail, no crash \\
+wrong answer, basis states 503,500 & fail, \textbf{diverged} & fail, diverged \\
+wrong answer, basis's own total also wrong (\code{= 467,500}) & fail, not diverged & fail, not diverged \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{on the Valkyrie platform}}\\
+oracle agent (reference solutions), run \code{5113572b} & 22/22 & 22/22, accuracy 1.0 \\
+negative control (always answers 0), run \code{d3732925} & 0/22 & 0/22, accuracy 0.0 \\
+\midrule
+260 Claude runs vs the original research scorers & agree & 260/260 agree \\
+\bottomrule
+\end{tabularx}
+\caption{Grader checks. Probes: 13/13 pass.}
+\label{tab:grader}
+\end{table}
+
+\paragraph{Bugs this checking found.} The first published version of the dataset (\code{@v1}) had
+three defects, all now fixed:
+\begin{itemize}
+  \item Hedged answers scored as correct.
+  \item \code{NaN} crashed the grader instead of scoring 0.
+  \item A basis whose own total was wrong counted as a divergence, giving 12 divergences where the
+        research scorer counts 11.
+\end{itemize}
+A grader that has never been shown failing on a tricky case should not be trusted, and this one was
+not trustworthy until it was.
+
+%=====================================================================
+\section{The results tell models apart}
+\label{sec:results}
+
+\paragraph{Models and runs.} We ran three models and 520 runs in total:
+\begin{itemize}
+  \item \textbf{Claude Sonnet and Claude Opus:} 260 runs through the research harness: discovery
+        (12), a $2{\times}2{\times}2$ mechanism study on \code{orig} and one fresh body (128), and
+        the ten pre-generated cases (120).
+  \item \textbf{GLM-5.4:} 260 runs on Valkyrie with the model served by Modal. The headline numbers
+        use $22 \times 5$ runs each with reasoning off and with reasoning high. The remaining 40
+        runs used an earlier, superseded prompt.
+\end{itemize}
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+model & \multicolumn{2}{c}{answer-first} & basis-first & & Fisher $p$ \\
+\cmidrule(lr){2-3}
+ & correct & silent divergence & correct & overall & (errors) \\
+\midrule
+Claude Sonnet & 73.5\% (50/68) & \textbf{23.5\%} (16/68) & 100\% (68/68) & 86.8\% & $2.1\times10^{-6}$ \\
+Claude Opus & 96.8\% (60/62) & 1.6\% (1/62) & 100\% (62/62) & 98.4\% & 0.5 \\
+GLM-5.4, reasoning high & 90.9\% (50/55) & 0\% & 96.4\% (53/55) & 93.6\% & 0.44 \\
+GLM-5.4, reasoning off & 74.5\% (41/55) & 0\% & 83.6\% (46/55) & 79.1\% & 0.35 \\
+\midrule
+Claude, both & 84.6\% (110/130) & 13.1\% (17/130) & 100\% (130/130) & 92.3\% & $8.6\times10^{-7}$ \\
+\bottomrule
+\end{tabular}
+\caption{Pooled results. No basis-first run of any model ever diverged.}
+\label{tab:pooled}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+case & Claude Sonnet & Claude Opus & GLM-5.4 off & GLM-5.4 high \\
+\midrule
+\code{orig} & 29/44 & 30/32 & 7/10 & 10/10 \\
+\code{k01}, \code{k02}, \code{k07} & 18/18 & 18/18 & 30/30 & 30/30 \\
+\code{k03} & 6/6 & 6/6 & 9/10 & 10/10 \\
+\code{k04} & 4/6 & 6/6 & 8/10 & 7/10 \\
+\code{k05} & 6/6 & 6/6 & 8/10 & 9/10 \\
+\code{k06} & 6/6 & 6/6 & 9/10 & 10/10 \\
+\code{k08} & 6/6 & 6/6 & 8/10 & 10/10 \\
+\code{k09} & 6/6 & 6/6 & 7/10 & 10/10 \\
+\code{k10} & 6/6 & 6/6 & 1/10 & 7/10 \\
+\bottomrule
+\end{tabular}
+\caption{Correct answers per case, both arms pooled.}
+\label{tab:percase}
+\end{table}
+
+\paragraph{What we found.}
+\begin{itemize}
+  \item \textbf{Sonnet versus Opus.} The two Claude models score similarly on basis-first (100\%
+        each), so accuracy alone would call them tied. Key order separates them. Sonnet's
+        answer-first accuracy falls to 73.5\%, and on \code{orig} to 43.8\% in the mechanism study,
+        nearly always as a silent divergence. In those runs the basis works the arithmetic out to
+        the correct total and the answer field contradicts it. Opus loses only 2 of 62.
+  \item \textbf{GLM-5.4 separates on a different axis.} Its misses are ordinary arithmetic slips.
+        \code{k10} is the clearest: 1 of 10 with reasoning off, 7 of 10 with it on, where Claude was
+        12 of 12. Turning reasoning on cuts GLM's error rate from 20.9\% to 6.4\%. Basis-first was
+        ahead of answer-first by 9 and 5 points, the same direction as Claude, but not significant
+        at this sample size.
+  \item \textbf{Why GLM shows no divergence.} Divergence is only observable when the basis states a
+        number. GLM writes bases like ``sum of amount times probability'' with no figures (only
+        17 of 220 state a total). Its 0\% is therefore weak evidence, not immunity.
+  \item \textbf{Where the effect lives.} It is concentrated on \code{orig}. On the ten
+        pre-generated cases, Claude was 58/60 answer-first and 60/60 basis-first with zero
+        divergences. What makes a computation susceptible is not known, and nothing in the prompt
+        predicts it. That is the practical risk: an integrator cannot tell in advance which
+        computations are safe.
+\end{itemize}
+
+%=====================================================================
+\section{Anyone can rerun it}
+\label{sec:rerun}
+
+One command in the README reproduces every headline result:
+\begin{center}
+{\scriptsize\ttfamily git clone https://github.com/paultrusov/disclosure-bench \&\& cd disclosure-bench \&\& python3 jc-reproduce.py}
+\end{center}
+It needs Python 3.9 or later, the standard library only, and no API key. It runs in under a second,
+ends with \code{RESULT: all checks passed}, and exits nonzero naming any failed check. It does six
+things:
+\begin{enumerate}
+  \item Rebuilds all 22 tasks from \code{valkyrie/build\_dataset.py} and checks they are
+        byte-identical to the committed tasks.
+  \item Recomputes every answer key independently (Section~\ref{sec:tasks}).
+  \item Runs every grader check in Table~\ref{tab:grader}.
+  \item Regrades all 520 committed raw model outputs with the exact grader Valkyrie runs, printing
+        every table in Section~\ref{sec:results}.
+  \item Checks every number in the README headline: 21/32 vs 32/32 and $p = 0.00035$ on
+        \code{orig}; 58/60 vs 60/60 on the ten cases; 17/130 vs 0/130 divergences pooled.
+  \item Confirms the comparison case in Section~\ref{sec:existing}.
+\end{enumerate}
+
+The dataset is a standard Harbor dataset published on Valkyrie, and \code{valk dataset check}
+passes. Each task has a pinned image, a separate verifier container, \code{task.toml} (schema 1.3)
+and a reference solution. To rerun the models on the platform:
+{\small
+\begin{verbatim}
+  valk run start --agent jc-fieldorder-chat \
+    --dataset fieldorder/keyorder@jc-research-prompt --provider modal \
+    --concurrency 8 --count 5 -s OPENAI_API_KEY modal-model-key
+\end{verbatim}}
+
+%=====================================================================
+\section{A failure existing evaluations miss}
+\label{sec:existing}
+
+This is a committed run, reproduced verbatim except that $\times$ is typeset. It lives at
+\begin{center}\code{experiments/keyorder-mechanism/out/orig\_A\_nonull\_\_sonnet\_\_2.txt}\end{center}
+\begin{center}
+\code{\{"answer": 590500, "basis": "240,000$\times$70\% + 180,000$\times$50\% + 95,000$\times$30\%}\\
+\code{+ 310,000$\times$70\% = 168,000 + 90,000 + 28,500 + 217,000 = 503,500."\}}
+\end{center}
+
+\begin{table}[h]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}l L@{}}
+\toprule
+check & outcome on this run \\
+\midrule
+answer-field benchmark (exact match) & \textbf{fail}, counted as an ordinary arithmetic error, indistinguishable from a slip \\
+manual review of the reasoning & \textbf{approve}: every step is correct and the shown total is the reference answer \\
+this grader & \textbf{reward 0, \code{diverged} = 1}: the number a pipeline ingests contradicts the reasoning an auditor reads \\
+\bottomrule
+\end{tabularx}
+\caption{The same run under three checks. \code{jc-reproduce.py} confirms each outcome.}
+\end{table}
+
+The expected outcome for a trustworthy pipeline is that this run is flagged. Only the divergence
+metric flags it. Asking for the basis first removed every such failure in our data (130/130
+correct, 0 divergences).
+
+%=====================================================================
+\section{Limitations}
+\begin{itemize}
+  \item \textbf{Concentrated effect.} Most of the signal comes from one computation and one model.
+        The pre-generated replication set mostly did not show it.
+  \item \textbf{No Claude run on Valkyrie.} The team had no Anthropic API key. The Claude numbers
+        come from the research harness (\code{claude -p}, model aliases not pinned to versions,
+        temperature not pinned). The Valkyrie tasks carry the same prompt text byte for byte.
+  \item \textbf{Divergence requires numbers in the basis.} Models that explain in words are largely
+        unmeasurable on this metric.
+  \item \textbf{Sample sizes.} Claude cells have 6 to 44 runs; GLM has 5 passes per setting.
+  \item \textbf{No outside expert.} No external domain expert reviewed the tasks. They rely on
+        formulas stated in the prompt and on independent recomputation.
+\end{itemize}
+
+\section*{Appendix: Valkyrie runs (org \code{turkiye-cornell-2026})}
+\begin{tabularx}{\linewidth}{@{}l L@{}}
+\toprule
+run & what \\
+\midrule
+\code{5113572b} & oracle, 22/22 \\
+\code{d3732925} & negative control, 0/22 \\
+\code{2d69b49a 85644ace a5030905 f3dbf384 faeb8b31} & GLM-5.4, reasoning off \\
+\code{0b639702 2bdadc3d b5abe907 ba35bf5d d9df8354} & GLM-5.4, reasoning high \\
+\code{0f2d7a7b d705cb0e} + 8 repeats & GLM-5.4, earlier file-writing prompt (superseded) \\
+\bottomrule
+\end{tabularx}
+
+\end{document}

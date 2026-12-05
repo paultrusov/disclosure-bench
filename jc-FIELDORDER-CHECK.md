@@ -1,8 +1,8 @@
 # Field Order: independent check and grader fix (jc)
 
-> Current results are in [`jc-RESULTS.md`](jc-RESULTS.md). Section 3 below covers the first GLM run, which used the superseded file-writing prompt.
+> The current write-up is [`jc-PAPER.pdf`](jc-PAPER.pdf). Section 3 below covers the first GLM run, which used the superseded file-writing prompt.
 
-Branch `jc-fieldorder-fixes`. Paul's files are not edited except `valkyrie/build_dataset.py` and the
+Paul's files are not edited except `valkyrie/build_dataset.py` and the
 22 `tests/grade.py` files it regenerates; that change needs Paul's OK before it goes to `main`.
 
 ## 1. Grader fixes (`valkyrie/build_dataset.py` -> `tests/grade.py`)

@@ -36,8 +36,8 @@ reviewer reads `basis`. They disagree, and both look fine. A pipeline ingests 57
 audit trail attached to it says 503,500, nothing is flagged, and no model in any of the 11
 divergent runs said it was unsure.
 
-Across every run we did today: **11 silent divergences in 124 answer-first runs, 0 in 92
-basis-first runs** (p = 0.0029).
+Across every Claude run in this repo: **17 silent divergences in 130 answer-first runs, 0 in 130
+basis-first runs** (p = 8.7e-06).
 
 ## What we will not claim
 
@@ -68,16 +68,28 @@ that tells an integrator whether their audit trail means anything.
 ## Reproduce it, one command
 
 ```
-git clone https://github.com/paultrusov/disclosure-bench && cd disclosure-bench
-
-python3 jc-reproduce.py   # rebuilds all 22 tasks + regrades all 520 runs, every number in jc-PAPER.md
-python3 experiments/keyorder-mechanism/score.py     # the effect, 128 runs
-python3 grader/score_keyorder.py experiments/keyorder   # the 10 fresh cases, 120 runs
+git clone https://github.com/paultrusov/disclosure-bench && cd disclosure-bench && python3 jc-reproduce.py
 ```
 
-Both read raw model output committed in this repo, so they run with no API key. To regenerate the
-runs from scratch, `experiments/keyorder/gen.py` builds the cases and `one.sh` next to each result
-set is the exact runner, with the harness recipe in
+Python 3.9+, standard library only, no API key, under a second. It ends with
+`RESULT: all checks passed` and exits 0, or names the check that failed. It does six things:
+
+1. Rebuilds all 22 Valkyrie tasks from `valkyrie/build_dataset.py` and checks they are
+   byte-identical to the committed ones.
+2. Recomputes every answer key independently in exact fractions, scores every reference solution,
+   and tests the grader's pass/fail boundary and adversarial inputs on every task.
+3. Regrades all 520 committed raw model outputs (260 Claude, 260 GLM-5.4) with the exact grader
+   Valkyrie runs, and prints every accuracy and divergence table.
+4. Checks run-for-run agreement with the original research scorers (260/260).
+5. Checks every number in this README's headline.
+6. Confirms a committed run that an answer-only benchmark scores as a plain error and a reviewer
+   approves, which only the divergence metric flags.
+
+The full write-up, organized by the four judging criteria, is
+[`jc-PAPER.pdf`](jc-PAPER.pdf) (LaTeX source [`jc-PAPER.tex`](jc-PAPER.tex)). The individual research scorers also still run on their own:
+`experiments/keyorder-mechanism/score.py` and `grader/score_keyorder.py experiments/keyorder`. To
+regenerate the runs from scratch, `experiments/keyorder/gen.py` builds the cases and `one.sh` next to
+each result set is the exact runner, with the harness recipe in
 [`experiments/round2/HARNESS.md`](experiments/round2/HARNESS.md).
 
 **Grading is code, not a judge.** Every case has one correct figure computed in Python with
