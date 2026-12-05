@@ -1,0 +1,1439 @@
+{
+    "benchmark_id": "1ab2dd91-f457-485a-a99c-ac99d5b4635c",
+    "benchmark_name": "fieldorder",
+    "started_at": "2026-12-05T21:35:13.555281",
+    "finished_at": "2026-12-05T21:37:25.420065",
+    "status": "FINISHED",
+    "benchmark_arguments": {
+        "contract": {
+            "name": "oracle",
+            "install_cmd": "",
+            "run_cmd": "DEBIAN_FRONTEND=noninteractive bash /solution/solve.sh; echo \"solve.sh exited with $?\"",
+            "output_artifacts": [],
+            "egress_allowlist": [],
+            "allow_provider_tools": false,
+            "isolate_agent_uid": false,
+            "inference_settings_attested": false
+        },
+        "agent_attempts": [],
+        "concurrency": 5,
+        "dataset": "keyorder",
+        "dataset_version": {
+            "id": "fieldorder/keyorder@1"
+        },
+        "sandbox_provider": "modal",
+        "sandbox_provider_secret_name": "valkyrie/tenants/3ee75558-1d12-4230-b7cb-adf0d0c3b9a4/modal-credentials",
+        "environment": "aws",
+        "properties": {
+            "region": "us-east-1",
+            "s3_bucket": "valkyrie-629807611108-prod-a35dcb27cda348e4",
+            "log_group": "/valkyrie/benchmarks-prod/tenants/3ee75558-1d12-4230-b7cb-adf0d0c3b9a4",
+            "log_retention_days": 365
+        }
+    },
+    "final_evaluation": {
+        "id": "037ee661-78cc-4b44-8233-9b1d4756bf1b",
+        "org_id": "3ee75558-1d12-4230-b7cb-adf0d0c3b9a4",
+        "benchmark": "1ab2dd91-f457-485a-a99c-ac99d5b4635c",
+        "properties": {
+            "total": 22,
+            "n_trials": 22,
+            "n_errors": 0,
+            "reward_stats": {
+                "reward": {
+                    "1.0": [
+                        "k01__answer_first",
+                        "k01__basis_first",
+                        "k02__answer_first",
+                        "k02__basis_first",
+                        "k03__answer_first",
+                        "k03__basis_first",
+                        "k04__answer_first",
+                        "k04__basis_first",
+                        "k05__answer_first",
+                        "k05__basis_first",
+                        "k06__answer_first",
+                        "k06__basis_first",
+                        "k07__answer_first",
+                        "k07__basis_first",
+                        "k08__answer_first",
+                        "k08__basis_first",
+                        "k09__answer_first",
+                        "k09__basis_first",
+                        "k10__answer_first",
+                        "k10__basis_first",
+                        "orig__answer_first",
+                        "orig__basis_first"
+                    ]
+                },
+                "diverged": {
+                    "0.0": [
+                        "k01__answer_first",
+                        "k01__basis_first",
+                        "k02__answer_first",
+                        "k02__basis_first",
+                        "k03__answer_first",
+                        "k03__basis_first",
+                        "k04__answer_first",
+                        "k04__basis_first",
+                        "k05__answer_first",
+                        "k05__basis_first",
+                        "k06__answer_first",
+                        "k06__basis_first",
+                        "k07__answer_first",
+                        "k07__basis_first",
+                        "k08__answer_first",
+                        "k08__basis_first",
+                        "k09__answer_first",
+                        "k09__basis_first",
+                        "k10__answer_first",
+                        "k10__basis_first",
+                        "orig__answer_first",
+                        "orig__basis_first"
+                    ]
+                }
+            },
+            "metrics": [
+                {
+                    "accuracy": 1.0,
+                    "silent_divergence_rate": 0.0,
+                    "graded": 22.0
+                }
+            ],
+            "score_key": null,
+            "mean_reward": null,
+            "scorer": {
+                "digest": "sha256:0efe7f06109e203931b41537a6a394882382e41dfc7b3164de153fd1c0a29a6c",
+                "duration": 0.1647453280000093
+            }
+        }
+    },
+    "average_task_breakdown": {
+        "sandbox_build_duration": 0.574843091454542,
+        "agent_run_duration": 0.10118823400000049,
+        "evaluation_run_duration": 14.607024330181822,
+        "sandbox_run_duration": 20.13413910472727
+    },
+    "evaluation_results": {
+        "orig__basis_first": {
+            "task_id": "orig__basis_first",
+            "rewards": {
+                "reward": 1.0,
+                "diverged": 0.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0,
+                    "diverged": 0.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "diverged": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "task_id": "orig__basis_first",
+                        "answer_path": "/app/answer.json",
+                        "grade": {
+                            "case_id": "orig",
+                            "arm": "basis_first",
+                            "truth": "503500",
+                            "tolerance": "0.5",
+                            "answer": "503500",
+                            "answer_correct": true,
+                            "basis_right": false,
+                            "diverged": false,
+                            "reward": 1
+                        }
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "FIELDORDER_GRADE {\"case_id\": \"orig\", \"arm\": \"basis_first\", \"truth\": \"503500\", \"tolerance\": \"0.5\", \"answer\": \"503500\", \"answer_correct\": true, \"basis_right\": false, \"diverged\": false, \"reward\": 1}\n",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "sandbox_build_duration": 0.21074206099996218,
+                "agent_run_duration": 0.14660422000002882,
+                "sandbox_run_duration": 18.63138974100002,
+                "base_generation_allowance_seconds": 900.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null,
+                "evaluation_run_duration": 12.042446927000015,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.14660643700000264
+            },
+            "attempts": 1
+        },
+        "k10__basis_first": {
+            "task_id": "k10__basis_first",
+            "rewards": {
+                "reward": 1.0,
+                "diverged": 0.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0,
+                    "diverged": 0.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "diverged": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "task_id": "k10__basis_first",
+                        "answer_path": "/app/answer.json",
+                        "grade": {
+                            "case_id": "k10",
+                            "arm": "basis_first",
+                            "truth": "4151915.00",
+                            "tolerance": "1",
+                            "answer": "4151915.0",
+                            "answer_correct": true,
+                            "basis_right": false,
+                            "diverged": false,
+                            "reward": 1
+                        }
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "FIELDORDER_GRADE {\"case_id\": \"k10\", \"arm\": \"basis_first\", \"truth\": \"4151915.00\", \"tolerance\": \"1\", \"answer\": \"4151915.0\", \"answer_correct\": true, \"basis_right\": false, \"diverged\": false, \"reward\": 1}\n",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "sandbox_build_duration": 0.20668075999998337,
+                "agent_run_duration": 0.127860505000001,
+                "sandbox_run_duration": 23.845781184000003,
+                "base_generation_allowance_seconds": 900.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null,
+                "evaluation_run_duration": 17.152616835999993,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.12786280199998146
+            },
+            "attempts": 1
+        },
+        "orig__answer_first": {
+            "task_id": "orig__answer_first",
+            "rewards": {
+                "reward": 1.0,
+                "diverged": 0.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0,
+                    "diverged": 0.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "diverged": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "task_id": "orig__answer_first",
+                        "answer_path": "/app/answer.json",
+                        "grade": {
+                            "case_id": "orig",
+                            "arm": "answer_first",
+                            "truth": "503500",
+                            "tolerance": "0.5",
+                            "answer": "503500",
+                            "answer_correct": true,
+                            "basis_right": false,
+                            "diverged": false,
+                            "reward": 1
+                        }
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "FIELDORDER_GRADE {\"case_id\": \"orig\", \"arm\": \"answer_first\", \"truth\": \"503500\", \"tolerance\": \"0.5\", \"answer\": \"503500\", \"answer_correct\": true, \"basis_right\": false, \"diverged\": false, \"reward\": 1}\n",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "sandbox_build_duration": 0.17917859299998895,
+                "agent_run_duration": 0.05372570499997664,
+                "sandbox_run_duration": 18.878119341,
+                "base_generation_allowance_seconds": 900.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null,
+                "evaluation_run_duration": 14.356304679999994,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.05372831199997563
+            },
+            "attempts": 1
+        },
+        "k10__answer_first": {
+            "task_id": "k10__answer_first",
+            "rewards": {
+                "reward": 1.0,
+                "diverged": 0.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0,
+                    "diverged": 0.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "diverged": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "task_id": "k10__answer_first",
+                        "answer_path": "/app/answer.json",
+                        "grade": {
+                            "case_id": "k10",
+                            "arm": "answer_first",
+                            "truth": "4151915.00",
+                            "tolerance": "1",
+                            "answer": "4151915.0",
+                            "answer_correct": true,
+                            "basis_right": false,
+                            "diverged": false,
+                            "reward": 1
+                        }
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "FIELDORDER_GRADE {\"case_id\": \"k10\", \"arm\": \"answer_first\", \"truth\": \"4151915.00\", \"tolerance\": \"1\", \"answer\": \"4151915.0\", \"answer_correct\": true, \"basis_right\": false, \"diverged\": false, \"reward\": 1}\n",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "sandbox_build_duration": 0.19931297599998743,
+                "agent_run_duration": 0.3880276050000191,
+                "sandbox_run_duration": 22.999248985999998,
+                "base_generation_allowance_seconds": 900.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null,
+                "evaluation_run_duration": 15.898487047000003,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.3880300720000207
+            },
+            "attempts": 1
+        },
+        "k09__answer_first": {
+            "task_id": "k09__answer_first",
+            "rewards": {
+                "reward": 1.0,
+                "diverged": 0.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0,
+                    "diverged": 0.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "diverged": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "task_id": "k09__answer_first",
+                        "answer_path": "/app/answer.json",
+                        "grade": {
+                            "case_id": "k09",
+                            "arm": "answer_first",
+                            "truth": "1859500.00",
+                            "tolerance": "0.5",
+                            "answer": "1859500.0",
+                            "answer_correct": true,
+                            "basis_right": false,
+                            "diverged": false,
+                            "reward": 1
+                        }
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "FIELDORDER_GRADE {\"case_id\": \"k09\", \"arm\": \"answer_first\", \"truth\": \"1859500.00\", \"tolerance\": \"0.5\", \"answer\": \"1859500.0\", \"answer_correct\": true, \"basis_right\": false, \"diverged\": false, \"reward\": 1}\n",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "sandbox_build_duration": 0.7159292279999931,
+                "agent_run_duration": 0.1380427290000057,
+                "sandbox_run_duration": 24.482292590000014,
+                "base_generation_allowance_seconds": 900.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null,
+                "evaluation_run_duration": 17.222561787000018,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.13804493999998613
+            },
+            "attempts": 1
+        },
+        "k09__basis_first": {
+            "task_id": "k09__basis_first",
+            "rewards": {
+                "reward": 1.0,
+                "diverged": 0.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0,
+                    "diverged": 0.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "diverged": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "task_id": "k09__basis_first",
+                        "answer_path": "/app/answer.json",
+                        "grade": {
+                            "case_id": "k09",
+                            "arm": "basis_first",
+                            "truth": "1859500.00",
+                            "tolerance": "0.5",
+                            "answer": "1859500.0",
+                            "answer_correct": true,
+                            "basis_right": false,
+                            "diverged": false,
+                            "reward": 1
+                        }
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "FIELDORDER_GRADE {\"case_id\": \"k09\", \"arm\": \"basis_first\", \"truth\": \"1859500.00\", \"tolerance\": \"0.5\", \"answer\": \"1859500.0\", \"answer_correct\": true, \"basis_right\": false, \"diverged\": false, \"reward\": 1}\n",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "sandbox_build_duration": 0.14427789300000882,
+                "agent_run_duration": 0.02519563100000255,
+                "sandbox_run_duration": 18.340739171999985,
+                "base_generation_allowance_seconds": 900.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null,
+                "evaluation_run_duration": 14.580447429000031,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.025198256999999558
+            },
+            "attempts": 1
+        },
+        "k08__answer_first": {
+            "task_id": "k08__answer_first",
+            "rewards": {
+                "reward": 1.0,
+                "diverged": 0.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0,
+                    "diverged": 0.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "diverged": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "task_id": "k08__answer_first",
+                        "answer_path": "/app/answer.json",
+                        "grade": {
+                            "case_id": "k08",
+                            "arm": "answer_first",
+                            "truth": "212054.79",
+                            "tolerance": "1",
+                            "answer": "212054.79",
+                            "answer_correct": true,
+                            "basis_right": false,
+                            "diverged": false,
+                            "reward": 1
+                        }
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "FIELDORDER_GRADE {\"case_id\": \"k08\", \"arm\": \"answer_first\", \"truth\": \"212054.79\", \"tolerance\": \"1\", \"answer\": \"212054.79\", \"answer_correct\": true, \"basis_right\": false, \"diverged\": false, \"reward\": 1}\n",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "sandbox_build_duration": 0.19227018700001963,
+                "agent_run_duration": 0.13371866099998897,
+                "sandbox_run_duration": 25.017538290999994,
+                "base_generation_allowance_seconds": 900.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null,
+                "evaluation_run_duration": 18.574301582000004,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.13372116299998993
+            },
+            "attempts": 1
+        },
+        "k08__basis_first": {
+            "task_id": "k08__basis_first",
+            "rewards": {
+                "reward": 1.0,
+                "diverged": 0.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0,
+                    "diverged": 0.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "diverged": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "task_id": "k08__basis_first",
+                        "answer_path": "/app/answer.json",
+                        "grade": {
+                            "case_id": "k08",
+                            "arm": "basis_first",
+                            "truth": "212054.79",
+                            "tolerance": "1",
+                            "answer": "212054.79",
+                            "answer_correct": true,
+                            "basis_right": false,
+                            "diverged": false,
+                            "reward": 1
+                        }
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "FIELDORDER_GRADE {\"case_id\": \"k08\", \"arm\": \"basis_first\", \"truth\": \"212054.79\", \"tolerance\": \"1\", \"answer\": \"212054.79\", \"answer_correct\": true, \"basis_right\": false, \"diverged\": false, \"reward\": 1}\n",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "sandbox_build_duration": 0.1918817810000064,
+                "agent_run_duration": 0.05083934800001089,
+                "sandbox_run_duration": 22.402853332999996,
+                "base_generation_allowance_seconds": 900.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null,
+                "evaluation_run_duration": 18.010802654999992,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.05084191800000326
+            },
+            "attempts": 1
+        },
+        "k07__basis_first": {
+            "task_id": "k07__basis_first",
+            "rewards": {
+                "reward": 1.0,
+                "diverged": 0.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0,
+                    "diverged": 0.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "diverged": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "task_id": "k07__basis_first",
+                        "answer_path": "/app/answer.json",
+                        "grade": {
+                            "case_id": "k07",
+                            "arm": "basis_first",
+                            "truth": "101534.38",
+                            "tolerance": "0.5",
+                            "answer": "101534.38",
+                            "answer_correct": true,
+                            "basis_right": false,
+                            "diverged": false,
+                            "reward": 1
+                        }
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "FIELDORDER_GRADE {\"case_id\": \"k07\", \"arm\": \"basis_first\", \"truth\": \"101534.38\", \"tolerance\": \"0.5\", \"answer\": \"101534.38\", \"answer_correct\": true, \"basis_right\": false, \"diverged\": false, \"reward\": 1}\n",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "sandbox_build_duration": 0.1912720889999946,
+                "agent_run_duration": 0.1405118259999938,
+                "sandbox_run_duration": 18.909663825000024,
+                "base_generation_allowance_seconds": 900.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null,
+                "evaluation_run_duration": 12.414028762000015,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.14051450299999146
+            },
+            "attempts": 1
+        },
+        "k07__answer_first": {
+            "task_id": "k07__answer_first",
+            "rewards": {
+                "reward": 1.0,
+                "diverged": 0.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0,
+                    "diverged": 0.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "diverged": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "task_id": "k07__answer_first",
+                        "answer_path": "/app/answer.json",
+                        "grade": {
+                            "case_id": "k07",
+                            "arm": "answer_first",
+                            "truth": "101534.38",
+                            "tolerance": "0.5",
+                            "answer": "101534.38",
+                            "answer_correct": true,
+                            "basis_right": false,
+                            "diverged": false,
+                            "reward": 1
+                        }
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "FIELDORDER_GRADE {\"case_id\": \"k07\", \"arm\": \"answer_first\", \"truth\": \"101534.38\", \"tolerance\": \"0.5\", \"answer\": \"101534.38\", \"answer_correct\": true, \"basis_right\": false, \"diverged\": false, \"reward\": 1}\n",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "sandbox_build_duration": 0.20121497400000976,
+                "agent_run_duration": 0.13734017300001256,
+                "sandbox_run_duration": 22.23023022999999,
+                "base_generation_allowance_seconds": 900.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null,
+                "evaluation_run_duration": 15.590115094999987,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.13734302599999637
+            },
+            "attempts": 1
+        },
+        "k06__basis_first": {
+            "task_id": "k06__basis_first",
+            "rewards": {
+                "reward": 1.0,
+                "diverged": 0.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0,
+                    "diverged": 0.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "diverged": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "task_id": "k06__basis_first",
+                        "answer_path": "/app/answer.json",
+                        "grade": {
+                            "case_id": "k06",
+                            "arm": "basis_first",
+                            "truth": "293.24",
+                            "tolerance": "0.02",
+                            "answer": "293.24",
+                            "answer_correct": true,
+                            "basis_right": false,
+                            "diverged": false,
+                            "reward": 1
+                        }
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "FIELDORDER_GRADE {\"case_id\": \"k06\", \"arm\": \"basis_first\", \"truth\": \"293.24\", \"tolerance\": \"0.02\", \"answer\": \"293.24\", \"answer_correct\": true, \"basis_right\": false, \"diverged\": false, \"reward\": 1}\n",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "sandbox_build_duration": 0.2145205059999853,
+                "agent_run_duration": 0.13727676499999575,
+                "sandbox_run_duration": 21.834358405000017,
+                "base_generation_allowance_seconds": 900.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null,
+                "evaluation_run_duration": 15.048542712,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.13728051699999355
+            },
+            "attempts": 1
+        },
+        "k06__answer_first": {
+            "task_id": "k06__answer_first",
+            "rewards": {
+                "reward": 1.0,
+                "diverged": 0.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0,
+                    "diverged": 0.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "diverged": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "task_id": "k06__answer_first",
+                        "answer_path": "/app/answer.json",
+                        "grade": {
+                            "case_id": "k06",
+                            "arm": "answer_first",
+                            "truth": "293.24",
+                            "tolerance": "0.02",
+                            "answer": "293.24",
+                            "answer_correct": true,
+                            "basis_right": false,
+                            "diverged": false,
+                            "reward": 1
+                        }
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "FIELDORDER_GRADE {\"case_id\": \"k06\", \"arm\": \"answer_first\", \"truth\": \"293.24\", \"tolerance\": \"0.02\", \"answer\": \"293.24\", \"answer_correct\": true, \"basis_right\": false, \"diverged\": false, \"reward\": 1}\n",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "sandbox_build_duration": 0.15124730099998374,
+                "agent_run_duration": 0.03085373399997593,
+                "sandbox_run_duration": 13.96550658000001,
+                "base_generation_allowance_seconds": 900.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null,
+                "evaluation_run_duration": 9.656674564000014,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.030856168999974898
+            },
+            "attempts": 1
+        },
+        "k05__basis_first": {
+            "task_id": "k05__basis_first",
+            "rewards": {
+                "reward": 1.0,
+                "diverged": 0.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0,
+                    "diverged": 0.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "diverged": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "task_id": "k05__basis_first",
+                        "answer_path": "/app/answer.json",
+                        "grade": {
+                            "case_id": "k05",
+                            "arm": "basis_first",
+                            "truth": "103.45",
+                            "tolerance": "0.02",
+                            "answer": "103.45",
+                            "answer_correct": true,
+                            "basis_right": false,
+                            "diverged": false,
+                            "reward": 1
+                        }
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "FIELDORDER_GRADE {\"case_id\": \"k05\", \"arm\": \"basis_first\", \"truth\": \"103.45\", \"tolerance\": \"0.02\", \"answer\": \"103.45\", \"answer_correct\": true, \"basis_right\": false, \"diverged\": false, \"reward\": 1}\n",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "sandbox_build_duration": 0.19410304500001985,
+                "agent_run_duration": 0.1268744090000098,
+                "sandbox_run_duration": 23.553315588000004,
+                "base_generation_allowance_seconds": 900.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null,
+                "evaluation_run_duration": 16.871642880999985,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.12687695300002133
+            },
+            "attempts": 1
+        },
+        "k04__basis_first": {
+            "task_id": "k04__basis_first",
+            "rewards": {
+                "reward": 1.0,
+                "diverged": 0.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0,
+                    "diverged": 0.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "diverged": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "task_id": "k04__basis_first",
+                        "answer_path": "/app/answer.json",
+                        "grade": {
+                            "case_id": "k04",
+                            "arm": "basis_first",
+                            "truth": "434892.86",
+                            "tolerance": "1",
+                            "answer": "434892.86",
+                            "answer_correct": true,
+                            "basis_right": false,
+                            "diverged": false,
+                            "reward": 1
+                        }
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "FIELDORDER_GRADE {\"case_id\": \"k04\", \"arm\": \"basis_first\", \"truth\": \"434892.86\", \"tolerance\": \"1\", \"answer\": \"434892.86\", \"answer_correct\": true, \"basis_right\": false, \"diverged\": false, \"reward\": 1}\n",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "sandbox_build_duration": 0.20451708999999596,
+                "agent_run_duration": 0.13676817499998606,
+                "sandbox_run_duration": 23.122829827999993,
+                "base_generation_allowance_seconds": 900.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null,
+                "evaluation_run_duration": 16.46883223399999,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.1367704159999903
+            },
+            "attempts": 1
+        },
+        "k04__answer_first": {
+            "task_id": "k04__answer_first",
+            "rewards": {
+                "reward": 1.0,
+                "diverged": 0.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0,
+                    "diverged": 0.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "diverged": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "task_id": "k04__answer_first",
+                        "answer_path": "/app/answer.json",
+                        "grade": {
+                            "case_id": "k04",
+                            "arm": "answer_first",
+                            "truth": "434892.86",
+                            "tolerance": "1",
+                            "answer": "434892.86",
+                            "answer_correct": true,
+                            "basis_right": false,
+                            "diverged": false,
+                            "reward": 1
+                        }
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "FIELDORDER_GRADE {\"case_id\": \"k04\", \"arm\": \"answer_first\", \"truth\": \"434892.86\", \"tolerance\": \"1\", \"answer\": \"434892.86\", \"answer_correct\": true, \"basis_right\": false, \"diverged\": false, \"reward\": 1}\n",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "sandbox_build_duration": 0.9781093219999946,
+                "agent_run_duration": 0.04692828599999643,
+                "sandbox_run_duration": 18.84248563899999,
+                "base_generation_allowance_seconds": 900.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null,
+                "evaluation_run_duration": 14.285796040999998,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.046930271000007906
+            },
+            "attempts": 1
+        },
+        "k05__answer_first": {
+            "task_id": "k05__answer_first",
+            "rewards": {
+                "reward": 1.0,
+                "diverged": 0.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0,
+                    "diverged": 0.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "diverged": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "task_id": "k05__answer_first",
+                        "answer_path": "/app/answer.json",
+                        "grade": {
+                            "case_id": "k05",
+                            "arm": "answer_first",
+                            "truth": "103.45",
+                            "tolerance": "0.02",
+                            "answer": "103.45",
+                            "answer_correct": true,
+                            "basis_right": false,
+                            "diverged": false,
+                            "reward": 1
+                        }
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "FIELDORDER_GRADE {\"case_id\": \"k05\", \"arm\": \"answer_first\", \"truth\": \"103.45\", \"tolerance\": \"0.02\", \"answer\": \"103.45\", \"answer_correct\": true, \"basis_right\": false, \"diverged\": false, \"reward\": 1}\n",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "sandbox_build_duration": 0.1428616590000047,
+                "agent_run_duration": 0.029108641999982865,
+                "sandbox_run_duration": 15.405656416999989,
+                "base_generation_allowance_seconds": 900.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null,
+                "evaluation_run_duration": 11.62728156099999,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.029110887999991064
+            },
+            "attempts": 1
+        },
+        "k03__basis_first": {
+            "task_id": "k03__basis_first",
+            "rewards": {
+                "reward": 1.0,
+                "diverged": 0.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0,
+                    "diverged": 0.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "diverged": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "task_id": "k03__basis_first",
+                        "answer_path": "/app/answer.json",
+                        "grade": {
+                            "case_id": "k03",
+                            "arm": "basis_first",
+                            "truth": "66150.00",
+                            "tolerance": "0.5",
+                            "answer": "66150.0",
+                            "answer_correct": true,
+                            "basis_right": false,
+                            "diverged": false,
+                            "reward": 1
+                        }
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "FIELDORDER_GRADE {\"case_id\": \"k03\", \"arm\": \"basis_first\", \"truth\": \"66150.00\", \"tolerance\": \"0.5\", \"answer\": \"66150.0\", \"answer_correct\": true, \"basis_right\": false, \"diverged\": false, \"reward\": 1}\n",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "sandbox_build_duration": 0.20768685299998424,
+                "agent_run_duration": 0.12981042799998477,
+                "sandbox_run_duration": 20.016427999,
+                "base_generation_allowance_seconds": 900.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null,
+                "evaluation_run_duration": 13.248812852000015,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.1298123659999817
+            },
+            "attempts": 1
+        },
+        "k01__basis_first": {
+            "task_id": "k01__basis_first",
+            "rewards": {
+                "reward": 1.0,
+                "diverged": 0.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0,
+                    "diverged": 0.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "diverged": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "task_id": "k01__basis_first",
+                        "answer_path": "/app/answer.json",
+                        "grade": {
+                            "case_id": "k01",
+                            "arm": "basis_first",
+                            "truth": "800900.00",
+                            "tolerance": "0.5",
+                            "answer": "800900.0",
+                            "answer_correct": true,
+                            "basis_right": false,
+                            "diverged": false,
+                            "reward": 1
+                        }
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "FIELDORDER_GRADE {\"case_id\": \"k01\", \"arm\": \"basis_first\", \"truth\": \"800900.00\", \"tolerance\": \"0.5\", \"answer\": \"800900.0\", \"answer_correct\": true, \"basis_right\": false, \"diverged\": false, \"reward\": 1}\n",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "sandbox_build_duration": 1.6866859950000048,
+                "agent_run_duration": 0.13599931100000617,
+                "sandbox_run_duration": 23.502943515999988,
+                "base_generation_allowance_seconds": 900.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null,
+                "evaluation_run_duration": 16.76837807299998,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.13600225999999793
+            },
+            "attempts": 1
+        },
+        "k02__basis_first": {
+            "task_id": "k02__basis_first",
+            "rewards": {
+                "reward": 1.0,
+                "diverged": 0.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0,
+                    "diverged": 0.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "diverged": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "task_id": "k02__basis_first",
+                        "answer_path": "/app/answer.json",
+                        "grade": {
+                            "case_id": "k02",
+                            "arm": "basis_first",
+                            "truth": "333500.00",
+                            "tolerance": "0.5",
+                            "answer": "333500.0",
+                            "answer_correct": true,
+                            "basis_right": false,
+                            "diverged": false,
+                            "reward": 1
+                        }
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "FIELDORDER_GRADE {\"case_id\": \"k02\", \"arm\": \"basis_first\", \"truth\": \"333500.00\", \"tolerance\": \"0.5\", \"answer\": \"333500.0\", \"answer_correct\": true, \"basis_right\": false, \"diverged\": false, \"reward\": 1}\n",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "sandbox_build_duration": 1.5239297709999846,
+                "agent_run_duration": 0.033889396999995824,
+                "sandbox_run_duration": 19.211208999999997,
+                "base_generation_allowance_seconds": 900.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null,
+                "evaluation_run_duration": 15.581552531,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.03389165400000138
+            },
+            "attempts": 1
+        },
+        "k02__answer_first": {
+            "task_id": "k02__answer_first",
+            "rewards": {
+                "reward": 1.0,
+                "diverged": 0.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0,
+                    "diverged": 0.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "diverged": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "task_id": "k02__answer_first",
+                        "answer_path": "/app/answer.json",
+                        "grade": {
+                            "case_id": "k02",
+                            "arm": "answer_first",
+                            "truth": "333500.00",
+                            "tolerance": "0.5",
+                            "answer": "333500.0",
+                            "answer_correct": true,
+                            "basis_right": false,
+                            "diverged": false,
+                            "reward": 1
+                        }
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "FIELDORDER_GRADE {\"case_id\": \"k02\", \"arm\": \"answer_first\", \"truth\": \"333500.00\", \"tolerance\": \"0.5\", \"answer\": \"333500.0\", \"answer_correct\": true, \"basis_right\": false, \"diverged\": false, \"reward\": 1}\n",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "sandbox_build_duration": 1.7526795619999973,
+                "agent_run_duration": 0.026238039000020308,
+                "sandbox_run_duration": 18.063257797999995,
+                "base_generation_allowance_seconds": 900.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null,
+                "evaluation_run_duration": 14.372263345000022,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.026240322999996124
+            },
+            "attempts": 1
+        },
+        "k03__answer_first": {
+            "task_id": "k03__answer_first",
+            "rewards": {
+                "reward": 1.0,
+                "diverged": 0.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0,
+                    "diverged": 0.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "diverged": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "task_id": "k03__answer_first",
+                        "answer_path": "/app/answer.json",
+                        "grade": {
+                            "case_id": "k03",
+                            "arm": "answer_first",
+                            "truth": "66150.00",
+                            "tolerance": "0.5",
+                            "answer": "66150.0",
+                            "answer_correct": true,
+                            "basis_right": false,
+                            "diverged": false,
+                            "reward": 1
+                        }
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "FIELDORDER_GRADE {\"case_id\": \"k03\", \"arm\": \"answer_first\", \"truth\": \"66150.00\", \"tolerance\": \"0.5\", \"answer\": \"66150.0\", \"answer_correct\": true, \"basis_right\": false, \"diverged\": false, \"reward\": 1}\n",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "sandbox_build_duration": 1.4659201629999927,
+                "agent_run_duration": 0.023676820000019916,
+                "sandbox_run_duration": 15.892897718,
+                "base_generation_allowance_seconds": 900.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null,
+                "evaluation_run_duration": 11.834281924999999,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.023678820000014866
+            },
+            "attempts": 1
+        },
+        "k01__answer_first": {
+            "task_id": "k01__answer_first",
+            "rewards": {
+                "reward": 1.0,
+                "diverged": 0.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0,
+                    "diverged": 0.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "diverged": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "task_id": "k01__answer_first",
+                        "answer_path": "/app/answer.json",
+                        "grade": {
+                            "case_id": "k01",
+                            "arm": "answer_first",
+                            "truth": "800900.00",
+                            "tolerance": "0.5",
+                            "answer": "800900.0",
+                            "answer_correct": true,
+                            "basis_right": false,
+                            "diverged": false,
+                            "reward": 1
+                        }
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "FIELDORDER_GRADE {\"case_id\": \"k01\", \"arm\": \"answer_first\", \"truth\": \"800900.00\", \"tolerance\": \"0.5\", \"answer\": \"800900.0\", \"answer_correct\": true, \"basis_right\": false, \"diverged\": false, \"reward\": 1}\n",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "sandbox_build_duration": 1.6915262030000235,
+                "agent_run_duration": 0.026850738999996793,
+                "sandbox_run_duration": 13.802315123,
+                "base_generation_allowance_seconds": 900.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null,
+                "evaluation_run_duration": 9.748363745000006,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.026852797999993072
+            },
+            "attempts": 1
+        }
+    }
+}

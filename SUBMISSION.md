@@ -18,6 +18,10 @@ retracted pilot, documented in `RETRACTION.md`)
 
 **Grader:** Code or unit tests
 
+**Valkyrie org:** `turkiye-cornell-2026`
+**Valkyrie run ID:** `1ab2dd91-f457-485a-a99c-ac99d5b4635c` (benchmark `fieldorder`, dataset
+`fieldorder/keyorder@v1`, 22 tasks, 22/22 finished, 0 errors)
+
 ---
 
 ## What we measure

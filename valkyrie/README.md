@@ -48,7 +48,15 @@ because the wrong value looks usable; `"n/a"` crashes a pipeline rather than bei
 
 ## Run it
 
-Validate the dataset and grader with no model and no API key:
+Validate the dataset and grader with no model and no API key. **This has been run:**
+
+| run | result |
+|---|---|
+| `1ab2dd91-f457-485a-a99c-ac99d5b4635c` | 22/22 finished, 0 errors, every task `reward` 1.0 and `diverged` 0.0 |
+
+`metric.py` computed `accuracy 1.0`, `silent_divergence_rate 0.0`, `graded 22.0` on the platform.
+Full result JSON in [`runs/oracle-1ab2dd91.json`](runs/oracle-1ab2dd91.json).
+
 
 ```
 valk run start --agent oracle --benchmark fieldorder \
