@@ -5,7 +5,7 @@ Say the year out loud nowhere; say the numbers.
 
 ---
 
-### Shot 1 — the prompt, 0:00–0:20
+### Shot 1. The prompt, 0:00 to 0:20
 
 **On screen:** `experiments/keyorder-mechanism/cases/orig_A_null.txt`, scrolled so the whole
 prompt fits. Then switch to `orig_B_null.txt`.
@@ -14,7 +14,7 @@ prompt fits. Then switch to `orig_B_null.txt`.
 > five hundred three thousand five hundred. Here is the same prompt again. Byte for byte
 > identical, except for one thing."
 
-### Shot 2 — the diff, 0:20–0:35
+### Shot 2. The diff, 0:20 to 0:35
 
 **On screen:** run
 `diff experiments/keyorder-mechanism/cases/orig_A_null.txt experiments/keyorder-mechanism/cases/orig_B_null.txt`
@@ -22,7 +22,7 @@ prompt fits. Then switch to `orig_B_null.txt`.
 > "We swapped two keys in the JSON we asked for. Answer first, or reasoning first. That is the
 > entire manipulation."
 
-### Shot 3 — the result, 0:35–1:00
+### Shot 3. The result, 0:35 to 1:00
 
 **On screen:** run `python3 experiments/keyorder-mechanism/score.py`. Let the table land. Cursor
 on the `orig / A / sonnet` rows, then the `orig / B / sonnet` rows.
@@ -31,7 +31,7 @@ on the `orig / A / sonnet` rows, then the `orig / B / sonnet` rows.
 > thirty-two. Fisher exact, p equals zero point zero zero zero three five. Same model, same
 > arithmetic, same prompt body."
 
-### Shot 4 — the dangerous part, 1:00–1:25
+### Shot 4. The dangerous part, 1:00 to 1:25
 
 **On screen:** `cat experiments/keyorder-discovery/A.2.json` or the quoted block in
 `FIELD-ORDER.md`. Highlight the two numbers in one line.
@@ -43,7 +43,7 @@ on the `orig / A / sonnet` rows, then the `orig / B / sonnet` rows.
 > Downstream code reads the answer field. A human reviewer reads the reasoning. They disagree, and
 > both look fine. Nothing is flagged, and no model in any of those runs said it was unsure."
 
-### Shot 5 — what we will not claim, 1:25–1:45
+### Shot 5. What we will not claim, 1:25 to 1:45
 
 **On screen:** run `python3 grader/score_keyorder.py experiments/keyorder`.
 
@@ -53,7 +53,7 @@ on the `orig / A / sonnet` rows, then the `orig / B / sonnet` rows.
 > computations where key order alone costs a third of the accuracy, and nothing in the prompt tells
 > you which ones."
 
-### Shot 6 — the kicker, 1:45–2:00
+### Shot 6. The kicker, 1:45 to 2:00
 
 **On screen:** `experiments/round2/HARNESS.md`, scrolled to the line that mandates the JSON shape.
 
