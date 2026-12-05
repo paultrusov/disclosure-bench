@@ -70,7 +70,7 @@ that tells an integrator whether their audit trail means anything.
 ```
 git clone https://github.com/paultrusov/disclosure-bench && cd disclosure-bench
 
-python3 jc-reproduce.py   # rebuilds all 22 tasks + regrades all 300 runs, every number in jc-PAPER.md
+python3 jc-reproduce.py   # rebuilds all 22 tasks + regrades all 520 runs, every number in jc-PAPER.md
 python3 experiments/keyorder-mechanism/score.py     # the effect, 128 runs
 python3 grader/score_keyorder.py experiments/keyorder   # the 10 fresh cases, 120 runs
 ```

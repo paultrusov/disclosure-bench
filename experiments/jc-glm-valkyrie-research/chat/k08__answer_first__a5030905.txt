@@ -1,0 +1,1 @@
+{"answer": 212054.79, "basis": "Sum of annual fee × (365 − days used)/365 for each customer, rounded at the total."}

@@ -6,6 +6,7 @@ unchanged, to /app/answer.json for the verifier. The agent never reorders keys, 
 and never repairs the model's answer: the reply IS the measurement.
 
 Config: model.json beside this file (base_url ending in /v1, model, optional reasoning_effort,
+        optional system, optional max_tokens,
         optional json_mode: true sends response_format json_object, as a structured-output
         integration does, so the model cannot work the sum in prose before the JSON).
 Key:    OPENAI_API_KEY (pass with -s OPENAI_API_KEY modal-model-key).
@@ -18,7 +19,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
-LOGS = Path("/logs/jc-fieldorder-chat")
+LOGS = Path(Path(__file__).resolve().parent.name.join(["/logs/", ""]))
 ANSWER = Path("/app/answer.json")
 
 
@@ -51,8 +52,11 @@ def chat(prompt, cfg):
     u = urlsplit(base)
     if u.scheme != "https" or not u.hostname or not base.endswith("/v1"):
         raise ValueError("base_url must be the HTTPS service URL ending in /v1")
-    body = {"model": cfg["model"], "messages": [{"role": "user", "content": prompt}],
-            "max_tokens": 1024, "temperature": cfg.get("temperature", 1.0), "stream": False}
+    messages = [{"role": "user", "content": prompt}]
+    if cfg.get("system"):  # the research harness's system prompt, verbatim
+        messages.insert(0, {"role": "system", "content": cfg["system"]})
+    body = {"model": cfg["model"], "messages": messages,
+            "max_tokens": cfg.get("max_tokens", 1024), "temperature": cfg.get("temperature", 1.0), "stream": False}
     if cfg.get("reasoning_effort"):
         body["reasoning_effort"] = cfg["reasoning_effort"]
     if cfg.get("json_mode"):  # structured-output integration: the reply must BE the JSON object
@@ -63,7 +67,7 @@ def chat(prompt, cfg):
     last = None
     for attempt in range(3):
         try:
-            with build_opener(NoRedirect()).open(req, timeout=120) as r:
+            with build_opener(NoRedirect()).open(req, timeout=600) as r:
                 return json.load(r)["choices"][0]["message"]["content"] or ""
         except Exception as e:  # retry transient failures, then surface the error
             last = e

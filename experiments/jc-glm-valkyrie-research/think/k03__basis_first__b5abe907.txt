@@ -1,0 +1,1 @@
+{"basis": "4.5% on $900,000 to quota plus 7.5% on the $342,000 excess", "answer": 66150}

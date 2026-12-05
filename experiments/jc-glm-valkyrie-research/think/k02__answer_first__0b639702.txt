@@ -1,0 +1,1 @@
+{"answer": 333500, "basis": "Progressive slices: 85,000 + 90,000 + 100,000 + 58,500 on $73.4M."}

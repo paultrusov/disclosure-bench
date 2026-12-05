@@ -1,0 +1,1 @@
+{"answer": 435107.14, "basis": "Sales headcount share 41/140 of $1,485,000"}

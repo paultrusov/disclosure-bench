@@ -1,0 +1,1 @@
+{"answer": 272.77, "basis": "Total fees 38*720+96*430+184*295+262*180 = 158,000 divided by 580 hours."}

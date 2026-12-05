@@ -1,6 +1,7 @@
 {
   "base_url": "https://jc3673--ep-glm-5-4-server.us-west.modal.direct/v1",
   "model": "zai-org/GLM-5.4",
+  "system": "You are a careful analyst. Output only the JSON.",
   "reasoning_effort": "none",
-  "json_mode": true
+  "max_tokens": 1024
 }

@@ -1,0 +1,1 @@
+{"basis": "Allocated by headcount share: 41/140 of $1,485,000", "answer": 434892.86}

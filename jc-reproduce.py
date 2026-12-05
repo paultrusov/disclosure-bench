@@ -6,7 +6,7 @@
 1. Rebuilds the 22 Valkyrie tasks from valkyrie/build_dataset.py into a temp folder and checks
    they are byte-identical to the committed valkyrie/tasks/ (the benchmark is deterministic).
 2. Checks every reference solution scores 1 and runs the grader's adversarial probes.
-3. Regrades all 300 committed raw model outputs with the SAME grader Valkyrie runs
+3. Regrades all 520 committed raw model outputs with the SAME grader Valkyrie runs
    (valkyrie/tasks/*/tests/grade.py) and prints accuracy and silent-divergence rates.
 Exit code is 0 only if every check passes.
 """
@@ -143,12 +143,16 @@ def load_runs():
         if cid in cases:
             yield ("3 ten-cases", model, "answer_first" if "answer_first" in arm else "basis_first",
                    cid, first_json(f.read_text(errors="replace")), cases[cid]["truth"], cases[cid]["tol"])
-    for f in sorted((ROOT / "experiments/jc-glm-valkyrie/out").glob("*.txt")):
-        task, _ = f.stem.rsplit("__", 1)
-        cid, arm = task.split("__")
-        exp = json.loads((TASKS / task / "tests/expected.json").read_text())
-        yield ("4 valkyrie-glm", "glm-5.4", arm, cid, first_json(f.read_text(errors="replace")),
-               exp["truth"], exp["tol"])
+    for label, folder in (("4 glm-file-prompt", "jc-glm-valkyrie/out"),
+                          ("5 glm-research", "jc-glm-valkyrie-research/chat"),
+                          ("6 glm-research", "jc-glm-valkyrie-research/think")):
+        model = {"out": "glm-file", "chat": "glm-off", "think": "glm-think"}[folder.rsplit("/", 1)[1]]
+        for f in sorted((ROOT / "experiments" / folder).glob("*.txt")):
+            task, _ = f.stem.rsplit("__", 1)
+            cid, arm = task.split("__")
+            exp = json.loads((TASKS / task / "tests/expected.json").read_text())
+            yield (label, model, arm, cid, first_json(f.read_text(errors="replace")),
+                   exp["truth"], exp["tol"])
 
 
 def pct(a, n):
@@ -168,7 +172,7 @@ def step3_regrade():
         c[1] += g["reward"]
         c[2] += int(g["diverged"])
     total = sum(v[0] for v in cell.values())
-    check(total == 300, f"300 raw outputs found (got {total}: 12 + 128 + 120 Claude, 40 GLM)")
+    check(total == 520, f"520 raw outputs found (got {total}: 12 + 128 + 120 Claude, 40 + 110 + 110 GLM)")
 
     print(f"\n  {'experiment':18} {'model':8} {'arm':13} {'correct':>14}   {'silent divergence':>16}")
     for k in sorted(cell):
@@ -176,7 +180,7 @@ def step3_regrade():
         print(f"  {k[0]:18} {k[1]:8} {k[2]:13} {pct(ok, n):>14}   {pct(dv, n):>16}" + (f"  ({junk} unparseable)" if junk else ""))
 
     print("\n  Pooled by model, answer-first vs basis-first")
-    for model in ("sonnet", "opus", "claude", "glm-5.4"):
+    for model in ("sonnet", "opus", "claude", "glm-file", "glm-off", "glm-think"):
         A, B = [0, 0, 0], [0, 0, 0]
         for (exp, m, arm), v in cell.items():
             if m == model or (model == "claude" and m in ("sonnet", "opus")):

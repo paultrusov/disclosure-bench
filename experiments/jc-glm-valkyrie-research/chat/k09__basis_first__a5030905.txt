@@ -1,0 +1,1 @@
+{"basis": "Tiered share = 300k + 220k + 15% of 860k (129k) = 649,000; subtract share, hosting, and staffing from gross revenue.", "answer": 1859500}

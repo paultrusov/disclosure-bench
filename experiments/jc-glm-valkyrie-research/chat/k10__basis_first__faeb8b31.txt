@@ -1,0 +1,1 @@
+{"basis": "Each region's bookings multiplied by its given rate to USD, then summed.", "answer": 3731501.00}

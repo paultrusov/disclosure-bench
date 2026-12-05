@@ -1,0 +1,1 @@
+{"basis": "Tiered revenue share of $649,000 plus direct costs of $351,500 subtracted from gross revenue", "answer": 1859500}

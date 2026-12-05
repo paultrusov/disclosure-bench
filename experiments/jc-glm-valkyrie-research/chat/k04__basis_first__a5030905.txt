@@ -1,0 +1,1 @@
+{"basis": "Sales headcount 41 of 140 total, pro-rata share of $1,485,000", "answer": 434892.86}

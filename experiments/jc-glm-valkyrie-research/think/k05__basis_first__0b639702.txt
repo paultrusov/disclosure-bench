@@ -1,0 +1,1 @@
+{"basis": "Cohort of $4.2M starting ARR plus expansion minus contraction and churn, excluding new customers.", "answer": 103.45}

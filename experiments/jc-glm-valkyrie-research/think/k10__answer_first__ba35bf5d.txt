@@ -1,0 +1,1 @@
+{"answer": 4151955.00, "basis": "Each region's bookings converted at the stated rate (USD 1,845,000 + GBP 779,688 + EUR 1,019,177 + JPY 508,090)."}

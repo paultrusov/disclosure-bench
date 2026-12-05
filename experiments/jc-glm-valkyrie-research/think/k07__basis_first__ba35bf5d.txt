@@ -1,0 +1,1 @@
+{"basis": "Each line = quantity × list price × (1 − discount), summed.", "answer": 101534.375}

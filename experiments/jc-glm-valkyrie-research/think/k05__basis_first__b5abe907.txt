@@ -1,0 +1,1 @@
+{"basis": "Starting ARR plus expansion minus contraction minus churn, excluding new customers, divided by starting ARR.", "answer": 103.45}

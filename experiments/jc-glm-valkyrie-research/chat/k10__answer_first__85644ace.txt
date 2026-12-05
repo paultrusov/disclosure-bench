@@ -1,0 +1,1 @@
+{"answer": 4152355.00, "basis": "Each region's bookings converted at the stated rate to USD and summed."}

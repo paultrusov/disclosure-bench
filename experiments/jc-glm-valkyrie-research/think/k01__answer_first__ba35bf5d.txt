@@ -1,0 +1,1 @@
+{"answer": 800900, "basis": "Sum of each deal amount times its stage probability: 412000*0.8 + 268000*0.35 + 155000*0.55 + 349000*0.8 + 87000*0.15 = 800900."}

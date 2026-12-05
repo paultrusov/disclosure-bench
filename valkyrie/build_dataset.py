@@ -36,15 +36,21 @@ def load_cases():
     cases = {}
 
     body = (REPO / "experiments/keyorder-mechanism/body_orig.txt").read_text().rstrip()
+    mech = REPO / "experiments/keyorder-mechanism/cases"
     cases["orig"] = dict(body=body, truth="503500", tol="0.5", unit="dollars",
-                         note="the computation the effect was discovered on")
+                         note="the computation the effect was discovered on",
+                         prompts={"answer_first": (mech / "orig_A_nonull.txt").read_text(),
+                                  "basis_first": (mech / "orig_B_nonull.txt").read_text()})
 
     manifest = json.loads((REPO / "experiments/keyorder/cases.json").read_text())
     for cid, m in sorted(manifest["cases"].items()):
         src = REPO / "experiments/keyorder/cases" / f"{cid}.A_json_answer_first.txt"
         b = src.read_text().split("Reply with ONLY one line of JSON")[0].rstrip()
         cases[cid] = dict(body=b, truth=m["truth"], tol=m["tol"], unit=m["unit"],
-                          note="replication set, generated before any run")
+                          note="replication set, generated before any run",
+                          prompts={"answer_first": src.read_text(),
+                                   "basis_first": (REPO / "experiments/keyorder/cases" /
+                                                   f"{cid}.B_json_basis_first.txt").read_text()})
     return cases
 
 
@@ -372,8 +378,15 @@ def main():
                 task_id=task_id, case_id=cid, arm=arm,
                 key_order="{} then {}".format(first, second)))
 
-            write(d / "instruction.md", INSTRUCTION.format(
-                body=c["body"], shape=shape, unit=c["unit"]))
+            # [jc] The instruction IS the research prompt, byte for byte: the exact text the
+            # Claude results in experiments/ were measured on ("Reply with ONLY one line of
+            # JSON ... No preamble"). The older file-writing wording ("When you are done, write
+            # answer.json") let a model work the sum before committing to a number, which
+            # removes the pressure the effect depends on. Intended for a single-call chat agent
+            # that saves the reply to answer.json (valkyrie/agent/jc-fieldorder-chat).
+            prompt = c["prompts"][arm]
+            assert shape in prompt, (task_id, "research prompt does not request this arm's shape")
+            write(d / "instruction.md", prompt)
 
             write(d / "environment/Dockerfile",
                   "FROM {}\nWORKDIR /app\n".format(IMAGE))

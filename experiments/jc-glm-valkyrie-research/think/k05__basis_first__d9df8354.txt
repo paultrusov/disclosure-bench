@@ -1,0 +1,1 @@
+{"basis": "Cohort-only ARR change: (4,200,000 + 615,000 - 148,000 - 322,000) / 4,200,000, excluding new customers", "answer": 103.45}

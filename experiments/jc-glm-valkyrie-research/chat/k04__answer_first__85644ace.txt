@@ -1,0 +1,1 @@
+{"answer": 433093.11, "basis": "1,485,000 × 41/140 headcount proportion"}

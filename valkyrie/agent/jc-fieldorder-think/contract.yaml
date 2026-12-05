@@ -1,0 +1,11 @@
+name: jc-fieldorder-think
+install_cmd: ""
+run_cmd: python3 /bundle/jc-fieldorder-think/agent.py "{problem_statement_path}"
+final_output: /logs/jc-fieldorder-think
+output_artifacts:
+  - path: answer.json
+    source: /app/answer.json
+    required: false
+  - path: response.txt
+    source: /logs/jc-fieldorder-think/response.txt
+    required: true

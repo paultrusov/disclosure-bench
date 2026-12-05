@@ -1,0 +1,1 @@
+{"basis": "Refund = annual fee × (365 − days used) / 365, summed across customers and rounded.", "answer": 212054.79}

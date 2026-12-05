@@ -1,0 +1,1 @@
+{"answer": 432500, "basis": "Sum of amount x stage probability: 168000+90000+28500+217000 = 432500."}

@@ -1,0 +1,1 @@
+{"answer": 4151915.00, "basis": "Each region's bookings multiplied by its stated rate to USD and summed: 1,845,000 + 779,688 + 1,019,137 + 508,090."}

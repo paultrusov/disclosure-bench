@@ -1,0 +1,1 @@
+{"basis": "Each deal amount multiplied by its stage probability, then summed across all five open deals.", "answer": 800900}

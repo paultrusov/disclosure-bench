@@ -1,0 +1,1 @@
+{"basis": "Sum of each refund = fee × (365 − days used) / 365, rounded to the nearest cent", "answer": 212054.79}

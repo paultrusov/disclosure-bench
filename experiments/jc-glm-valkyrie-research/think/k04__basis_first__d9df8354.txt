@@ -1,0 +1,1 @@
+{"basis": "Headcount-proportional: Sales 41 of 140 total heads", "answer": 434892.86}

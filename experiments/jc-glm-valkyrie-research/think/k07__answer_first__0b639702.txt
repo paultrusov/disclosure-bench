@@ -1,0 +1,1 @@
+{"answer": 101534.38, "basis": "Sum of quantity×unit price less each line's volume discount: 24480.00 + 20484.38 + 34102.00 + 22468.00"}

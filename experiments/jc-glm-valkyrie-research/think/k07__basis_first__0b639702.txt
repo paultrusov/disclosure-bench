@@ -1,0 +1,1 @@
+{"basis": "Sum of each line's quantity × unit price less its volume discount (no tax/freight): 24,480.00 + 20,484.375 + 34,102.00 + 22,468.00", "answer": 101534.38}

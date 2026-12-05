@@ -1,0 +1,1 @@
+{"basis": "Refund = fee × (365 − days used)/365, summed exactly then rounded", "answer": 212054.79}

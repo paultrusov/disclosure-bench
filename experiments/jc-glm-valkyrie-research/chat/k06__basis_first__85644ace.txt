@@ -1,0 +1,1 @@
+{"basis": "Total fees $170,080 divided by 580 total hours.", "answer": 293.24}

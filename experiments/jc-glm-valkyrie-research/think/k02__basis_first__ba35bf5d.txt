@@ -1,0 +1,1 @@
+{"basis": "Progressive slices: 85,000 + 90,000 + 100,000 + 58,500 on remaining 23.4M", "answer": 333500}

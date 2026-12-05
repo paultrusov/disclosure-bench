@@ -1,0 +1,1 @@
+{"answer": 67965, "basis": "4.5% of $900,000 plus 7.5% of $342,000 over quota"}

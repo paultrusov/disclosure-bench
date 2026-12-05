@@ -1,0 +1,1 @@
+{"basis": "Each region converted at its stated rate to USD, then summed.", "answer": 4152315.00}

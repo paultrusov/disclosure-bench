@@ -1,0 +1,1 @@
+{"basis": "Tiered share = $300,000 + $220,000 + $129,000 = $649,000; subtract share and $351,500 direct costs from $2,860,000", "answer": 1859500}

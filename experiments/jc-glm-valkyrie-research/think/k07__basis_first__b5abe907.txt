@@ -1,0 +1,1 @@
+{"basis": "Each line is quantity times list price less its volume discount, summed with no tax or freight.", "answer": 101534.375}

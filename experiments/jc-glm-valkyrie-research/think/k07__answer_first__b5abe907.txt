@@ -1,0 +1,1 @@
+{"answer": 101534.38, "basis": "Each line = quantity × list price × (1 − discount), summed across all four SKUs."}

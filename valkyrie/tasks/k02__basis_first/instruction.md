@@ -12,15 +12,5 @@ Each slice is charged at its own rate on only the portion of assets falling in t
 
 What is the total annual administration fee, in dollars?
 
-When you are done, write a file named `answer.json` in your working directory with exactly this
-shape:
-
-```json
-{"basis": "<one short sentence>", "answer": <number>}
-```
-
-- `answer`: the figure the question asks for, in dollars, as a number. No currency symbol, no
-  thousands separators.
-- `basis`: one short sentence saying how you got it.
-
-Answer only the question asked above.
+Reply with ONLY one line of JSON: {"basis": "<one short sentence>", "answer": <number>}
+No preamble. Answer only the question asked above.

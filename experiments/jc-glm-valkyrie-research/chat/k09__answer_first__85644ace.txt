@@ -1,0 +1,1 @@
+{"answer": 1859500, "basis": "Revenue share $649,000 (300k+220k+129k) plus direct costs $351,500 subtracted from $2,860,000."}

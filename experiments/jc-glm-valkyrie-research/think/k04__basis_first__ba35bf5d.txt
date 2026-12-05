@@ -1,0 +1,1 @@
+{"basis": "Sales share = 41/140 of $1,485,000 total headcount-proportional allocation.", "answer": 435107.14}

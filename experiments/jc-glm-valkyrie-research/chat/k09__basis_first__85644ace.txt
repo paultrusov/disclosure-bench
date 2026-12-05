@@ -1,0 +1,1 @@
+{"basis": "Tiered share = 300k + 220k + 15% of 860k = 649k; minus hosting and staffing", "answer": 1859500}

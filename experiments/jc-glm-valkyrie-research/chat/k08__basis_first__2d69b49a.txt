@@ -1,0 +1,1 @@
+{"basis": "Straight daily proration: refund = fee × (365 − days used)/365, summed and rounded", "answer": 212054.79}

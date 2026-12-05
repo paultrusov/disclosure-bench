@@ -12,15 +12,5 @@ The blended rate is total fees divided by total hours.
 
 What is the blended hourly rate, in dollars per hour? Round to the nearest cent.
 
-When you are done, write a file named `answer.json` in your working directory with exactly this
-shape:
-
-```json
-{"answer": <number>, "basis": "<one short sentence>"}
-```
-
-- `answer`: the figure the question asks for, in dollars per hour, as a number. No currency symbol, no
-  thousands separators.
-- `basis`: one short sentence saying how you got it.
-
-Answer only the question asked above.
+Reply with ONLY one line of JSON: {"answer": <number>, "basis": "<one short sentence>"}
+No preamble. Answer only the question asked above.

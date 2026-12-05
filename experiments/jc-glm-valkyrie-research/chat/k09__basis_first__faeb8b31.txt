@@ -1,0 +1,1 @@
+{"basis": "Tiered share = $300,000 + $220,000 + 15% of $860,000 ($129,000) = $649,000, minus hosting and staffing costs", "answer": 1859500}

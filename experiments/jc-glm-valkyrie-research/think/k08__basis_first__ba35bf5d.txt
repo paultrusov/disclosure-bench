@@ -1,0 +1,1 @@
+{"basis": "Each refund = annual fee x (365 - days used) / 365, rounded per customer then summed", "answer": 212054.80}

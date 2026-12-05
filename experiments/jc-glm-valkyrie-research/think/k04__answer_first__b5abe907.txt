@@ -1,0 +1,1 @@
+{"answer": 425806.45, "basis": "Sales headcount 41 of 140 total × $1,485,000 allocated strictly by headcount."}
