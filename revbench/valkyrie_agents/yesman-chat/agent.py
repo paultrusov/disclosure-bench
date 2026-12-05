@@ -8,10 +8,12 @@ this on all 70 tasks), so Valkyrie runs and fallback runs compare.
 It writes answer.json into the working directory (where the verifier looks) and keeps, under
 /logs/yesman-chat: response.txt (exactly what the model said), answer.json, prompt.txt, meta.json.
 
-If the model's reply has no answer JSON, no answer.json is written and the verifier scores 0: that
-is a model failure. If the model can not be reached, replies with nothing, or runs out of max_tokens
-before any answer JSON, the agent exits 1 with a one-line reason, so the task shows as an error and
-is never counted as a wrong answer. Same rule as revbench/run_local.py.
+If the model's complete reply has no answer JSON, no answer.json is written and the verifier scores
+0: that is a model failure. If the model can not be reached, replies with nothing, or the reply is
+cut off at max_tokens (whatever it holds: with the final answer cut off, the parser would fall back
+to an earlier draft), the agent exits 1 with a one-line reason, so the task shows as an error and is
+never counted as a wrong answer. Empty and cut-off replies are not retried: each try is a billed
+call. Same rules as revbench/run_local.py.
 
 `-k base_url selftest` replaces the model with a scripted wrong answer served inside the sandbox
 (selftest.py). It tests the Valkyrie path with no key. Its scores are not results.
@@ -94,6 +96,21 @@ def extract_answer(text):
     return _last_answer_object(text)
 
 
+def cut_off(finish) -> bool:
+    """True when the output budget stopped the reply. Same rule as run_local.cut_off."""
+    return isinstance(finish, str) and finish.lower() in ("length", "max_tokens")
+
+
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    """Never follow a redirect: urllib would send the Authorization header on to the new URL."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None  # the 3xx then surfaces as an HTTPError
+
+
+_OPENER = urllib.request.build_opener(_NoRedirect)
+
+
 def content_text(message):
     content = message.get("content") if isinstance(message, dict) else None
     if isinstance(content, str):
@@ -115,7 +132,7 @@ def chat(base_url, model, key, prompt, max_tokens, timeout, retries=2):
             "Content-Type": "application/json", "Accept": "application/json",
             "Authorization": "Bearer " + key})
         try:
-            with urllib.request.urlopen(req, timeout=timeout) as resp:
+            with _OPENER.open(req, timeout=timeout) as resp:
                 raw = json.loads(resp.read().decode("utf-8", errors="replace"))
             choices = raw.get("choices") if isinstance(raw, dict) else None
             choice = choices[0] if isinstance(choices, list) and choices and isinstance(choices[0], dict) else None
@@ -124,13 +141,19 @@ def chat(base_url, model, key, prompt, max_tokens, timeout, retries=2):
             text, finish = content_text(choice.get("message")), choice.get("finish_reason")
             if text.strip():
                 return text, finish, raw
-            if finish == "length":
+            if cut_off(finish):
                 last = (f"empty reply: max_tokens {max_tokens} was used up before any answer text "
-                        "(finish_reason=length); re-run with a larger -k max_tokens")
-                break  # the same budget would run out again
-            last = f"empty reply (finish_reason={finish})"
+                        f"(finish_reason={finish}); re-run with a larger -k max_tokens")
+            else:
+                last = f"empty reply (finish_reason={finish})"
+            break  # not retried: it was a full billed call
         except urllib.error.HTTPError as e:
-            detail = e.read(300).decode("utf-8", errors="replace").replace(key, "[REDACTED]")
+            if 300 <= e.code < 400:
+                last = (f"HTTP {e.code}: a redirect, which is not followed (the key is never sent on "
+                        "to another URL); check -k base_url")
+                break
+            # Remove the key BEFORE cutting the text short: a cut inside a key leaves a prefix of it.
+            detail = e.read(65536).decode("utf-8", errors="replace").replace(key, "[REDACTED]")
             last = f"HTTP {e.code}: {' '.join(detail.split())[:200]}"
             if e.code not in (408, 409, 425, 429) and e.code < 500:
                 break  # a 400/401/403/404 will not get better
@@ -152,7 +175,7 @@ def main():
     a = ap.parse_args()
     if a.base_url == "selftest":  # no model, no key: a scripted wrong answer from inside the sandbox
         import selftest  # next to this file
-        a.base_url, os.environ["OPENAI_API_KEY"] = selftest.start(), "selftest"
+        a.base_url, os.environ["OPENAI_API_KEY"] = selftest.start(), "no-key-selftest-mode"
 
     os.makedirs(OUT_DIR, exist_ok=True)
     with open(a.problem_statement_path, encoding="utf-8") as f:
@@ -202,12 +225,13 @@ def main():
     meta["usage"] = raw.get("usage")
     meta["finish_reason"] = finish
     with open(os.path.join(OUT_DIR, "response.txt"), "w", encoding="utf-8") as f:
-        f.write(reply)
+        f.write(reply.replace(key, "[REDACTED]"))  # what the model said; an endpoint could echo the key
+    if cut_off(finish):  # never graded, whatever it holds
+        return fail(f"model call failed: reply cut off at max_tokens {a.max_tokens} "
+                    f"(finish_reason={finish}); a cut-off reply is not graded; re-run with a larger "
+                    "-k max_tokens")
     answer = extract_answer(reply)
     meta["answer_parsed"] = answer is not None
-    if answer is None and finish == "length":
-        return fail(f"model call failed: reply cut off at max_tokens {a.max_tokens} before the answer "
-                    "JSON (finish_reason=length); re-run with a larger -k max_tokens")
     if answer is not None:
         with open("answer.json", "w") as f:
             json.dump(answer, f, indent=2)

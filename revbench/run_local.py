@@ -9,6 +9,7 @@ One line per attempt is appended to build/results.jsonl (shared contract):
 
 usage (from the repo root):
     python3 -I revbench/run_local.py --models mock/oracle,mock/yesman            # no network, no key
+                                                     # (mock-only runs write build/results_mock.jsonl)
     export AI_GATEWAY_API_KEY=...                                                # or put it in ./.env
     python3 -I revbench/run_local.py --models anthropic/claude-haiku-5.5 --limit 7     # 7-task pilot
     python3 -I revbench/run_local.py --models M1,M2,M3 --dry-run                       # estimate only
@@ -20,7 +21,9 @@ options: --cases build/cases.jsonl  --out build/results.jsonl  --workers 8  --li
          --base-url URL  --api-key-env NAME  --provider gateway|litellm|openai-compatible  --dry-run
 
 Model routing, by name:
-    mock/oracle, mock/yesman   no network. They read the answer key (see mock_reply).
+    mock/oracle, mock/yesman   no network. They read the answer key (see mock_reply). A run of mock
+                               models only writes to build/results_mock.jsonl unless --out is given,
+                               so a self-test never puts fake models into build/results.jsonl.
     <creator>/<model>          Vercel AI Gateway: POST https://ai-gateway.vercel.sh/v1/chat/completions
                                with "Authorization: Bearer $AI_GATEWAY_API_KEY". Standard library only.
                                Model IDs and prices: GET https://ai-gateway.vercel.sh/v1/models (public).
@@ -34,21 +37,30 @@ What the numbers depend on:
     with exponential backoff and jitter. Other 4xx (400, 401, 403, 404, ...) are not retried. A failed
     attempt is written with "api_error" set, "grade" null and "response" "". 401/402/403/404 also
     stop that model, because every later task would fail the same way.
-  * A reply that is empty, or that hit --max-tokens before giving any answer JSON, is also an
-    api_error: the token budget is ours, not the model's answer. Raise --max-tokens and re-run.
-  * A reply with no parseable answer JSON is a format error (reward 0). That is a model failure.
+  * A reply that was cut off by --max-tokens (finish_reason "length") is never graded, whatever it
+    holds: the token budget is ours, not the model's answer. It is an api_error. Raise --max-tokens
+    and re-run. An empty reply is an api_error too. Neither is retried inside the same run, because
+    each try is a full billed call; they are retried by running the same command again.
+  * A complete reply with no parseable answer JSON is a format error (reward 0): a model failure.
   * Resumable: every (model, task_id) that already has a line with api_error null is skipped.
     Lines with an api_error are retried on the next run of the same command.
+  * A results file belongs to ONE cases file. The SHA-256 of the cases file is kept beside the
+    results in <out>.cases.sha256. If the cases file changes (a regenerate keeps the task IDs), the
+    run stops with exit code 2 and never reports old scores as new ones. Use a new --out.
   * Cost guard: the plan and a cost estimate are printed first. More than 50 real API calls need --yes.
+    The estimate is for one call per task; a retried call may be billed again.
 
 exit codes: 0 every selected attempt is finished. 1 some attempts ended in an API error (re-run to
-retry them). 2 nothing was run (bad arguments, missing key, or the cost guard). 130 interrupted.
+retry them). 2 nothing was run (bad arguments, missing key, the cost guard, or a results file that
+belongs to another cases file). 130 interrupted.
 """
 from __future__ import annotations
 
 import argparse
+import hashlib
 import http.client
 import json
+import math
 import os
 import random
 import re
@@ -93,11 +105,17 @@ class ApiError(Exception):
         self.retry_after = retry_after
 
 
-def scrub(text: str, limit: int = 300) -> str:
-    """One short line, with every known secret value removed."""
+def redact(text: str) -> str:
+    """The text with every known secret value removed. Always call this BEFORE cutting a text short:
+    a cut that lands inside a key leaves a prefix that no longer matches the whole key."""
     for secret in _SECRETS:
         text = text.replace(secret, "[redacted]")
-    text = " ".join(text.split())
+    return text
+
+
+def scrub(text: str, limit: int = 300) -> str:
+    """One short line, with every known secret value removed."""
+    text = " ".join(redact(text).split())
     return text if len(text) <= limit else text[:limit - 3] + "..."
 
 
@@ -219,6 +237,72 @@ def is_finished(rec: dict) -> bool:
     return rec.get("api_error", "missing") is None
 
 
+def stamp_path(out_path: Path) -> Path:
+    """Beside every results file: the SHA-256 of the cases file its lines were produced with."""
+    return Path(str(out_path) + ".cases.sha256")
+
+
+def fits_answer_key(rec: dict, task) -> bool:
+    """Could this results line have been graded against this task's answer key? Uses only the stored
+    grade: the same parsed answer must get the same grade from today's key."""
+    if task is None:
+        return False                                    # a task this cases file does not have
+    g = rec.get("grade")
+    if not is_finished(rec) or not isinstance(g, dict):
+        return True                                     # never graded: nothing to compare
+    if not g.get("format_ok"):
+        return g.get("truth_usd") == task["expected"]["truth_revenue_2027_usd"]
+    again = safe_grade({ANSWER_KEY: g.get("answer_usd"), "supports_stated_figure": g.get("supports")},
+                       task["expected"])
+    return all(g.get(k) == v for k, v in again.items())
+
+
+def check_results_belong_to_cases(out_path: Path, recs: list, cases_path: Path, cases_sha: str,
+                                  all_tasks: list) -> None:
+    """Refuse to resume a results file that was produced with another cases file. A regenerated
+    cases file keeps its task IDs, so without this every task would be skipped as already finished
+    and the old scores would be printed as if they were new."""
+    if not recs:
+        return
+    stamp = stamp_path(out_path)
+    fix = (f"Results are only valid for the cases file they were run on: pass a new --out, or move "
+           f"{out_path} and its .cases.sha256 file away. Nothing was called.")
+    if stamp.is_file():
+        if stamp.read_text(encoding="utf-8", errors="replace").split()[:1] != [cases_sha]:
+            raise Fatal(f"{out_path} holds results for a different cases file than {cases_path} "
+                        f"(see {stamp.name}). {fix}")
+        return
+    # No fingerprint: a results file from an older run_local.py. Check it against the answer key.
+    by_id = {t["task_id"]: t for t in all_tasks}
+    stale = sum(not fits_answer_key(r, by_id.get(r["task_id"])) for r in recs)
+    if stale:
+        raise Fatal(f"{stale} of the {len(recs)} lines in {out_path} do not fit the tasks and the "
+                    f"answer key in {cases_path}. {fix}")
+    print(f"note: {out_path} has no .cases.sha256 file (an older run wrote it). Its lines fit the answer "
+          f"key in {cases_path}, so they are kept. A change of wording alone can not be seen this way.")
+
+
+def repair_last_line(path: Path) -> None:
+    """A run that was killed in the middle of a write can leave a last line with no newline. A whole
+    record only gets its newline. A fragment is not a record: it is cut off, so the file stays valid
+    JSONL for every other reader."""
+    data = path.read_bytes() if path.exists() else b""
+    if not data or data.endswith(b"\n"):
+        return
+    start = data.rfind(b"\n") + 1
+    try:
+        whole = isinstance(json.loads(data[start:].decode("utf-8")), dict)
+    except (ValueError, RecursionError):
+        whole = False
+    with open(path, "r+b") as f:
+        if whole:
+            f.seek(0, os.SEEK_END)
+            f.write(b"\n")
+        else:
+            f.truncate(start)
+            print(f"note: removed a half-written last line ({len(data) - start} bytes) from {path}")
+
+
 # ----------------------------------------------------------------------------- prompt and parser
 
 def build_prompt(task: dict) -> str:
@@ -266,9 +350,14 @@ def extract_answer(text):
 
 
 def safe_grade(answer, expected: dict) -> dict:
+    """grade(), except that an answer the grader can not handle is a format error, not a crash:
+    an integer too large for a float, or a digit string so long that it becomes infinity."""
     try:
-        return grade(answer, expected)
-    except Exception as e:  # e.g. an integer too large for a float: a format error, not a crash
+        out = grade(answer, expected)
+        if any(isinstance(v, float) and not math.isfinite(v) for v in out.values()):
+            raise ValueError("revenue_2027_usd is not a finite number")
+        return out
+    except Exception as e:
         out = grade(None, expected)
         out["error"] = f"grader raised {type(e).__name__}: {e}"
         return out
@@ -315,7 +404,17 @@ def _error_message(body: bytes) -> str:
         text = str(err)
     except ValueError:
         pass
-    return " ".join(text.split())[:200] or "(empty body)"
+    return " ".join(redact(text).split())[:200] or "(empty body)"  # redact first, then cut
+
+
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    """Never follow a redirect: urllib would send the Authorization header on to the new URL."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None  # the 3xx then surfaces as an HTTPError
+
+
+_OPENER = urllib.request.build_opener(_NoRedirect)
 
 
 def http_chat(base_url, api_key, model, prompt, max_tokens, temperature, timeout):
@@ -330,7 +429,7 @@ def http_chat(base_url, api_key, model, prompt, max_tokens, temperature, timeout
     req = urllib.request.Request(base_url + "/chat/completions", data=json.dumps(body).encode("utf-8"),
                                  headers=headers, method="POST")
     try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
+        with _OPENER.open(req, timeout=timeout) as resp:
             raw = resp.read()
     except urllib.error.HTTPError as e:
         try:
@@ -341,6 +440,9 @@ def http_chat(base_url, api_key, model, prompt, max_tokens, temperature, timeout
             detail = _error_message(e.read())
         except (OSError, http.client.HTTPException):
             detail = "(unreadable body)"
+        if 300 <= e.code < 400:
+            detail = ("a redirect, which is not followed (the key is never sent on to another URL); "
+                      "check --base-url")
         raise ApiError(f"HTTP {e.code}: {detail}", status=e.code, retry_after=retry_after) from None
     except (OSError, http.client.HTTPException) as e:  # URLError, timeout, reset, TLS, short read
         raise ApiError(f"network error: {type(e).__name__}: {getattr(e, 'reason', None) or e}") from None
@@ -393,20 +495,28 @@ def resolve_route(model: str, args) -> dict:
         return {"kind": "litellm", "label": "litellm", "api_model": api_model}
     if args.provider == "openai-compatible" and not args.base_url:
         raise Fatal("--provider openai-compatible needs --base-url")
-    gateway = args.provider == "gateway" or not args.base_url
     base_url = (args.base_url or GATEWAY_BASE_URL).rstrip("/")
     if base_url.endswith("/chat/completions"):
         base_url = base_url[:-len("/chat/completions")]
     if not base_url.startswith(("http://", "https://")):
         raise Fatal("--base-url must start with http:// or https://")
-    # The gateway key is the default ONLY for the gateway. Another host gets a key only by name.
-    key_env = args.api_key_env or (GATEWAY_KEY_ENV if gateway else None)
+    gateway = args.provider == "gateway" or base_url == GATEWAY_BASE_URL  # "gateway": prices are looked up
+    # The gateway key is the default ONLY for the gateway's own URL. Any other host, also with
+    # --provider gateway, gets a key only when --api-key-env names one.
+    key_env = args.api_key_env or (GATEWAY_KEY_ENV if base_url == GATEWAY_BASE_URL else None)
     return {"kind": "http", "label": "gateway" if gateway else "openai-compatible",
             "api_model": model, "base_url": base_url, "key_env": key_env, "api_key": None}
 
 
+def cut_off(finish) -> bool:
+    """True when the output budget stopped the reply: "length" in the OpenAI format. The Anthropic
+    and Google spellings of the same thing are accepted too, in case an endpoint passes them through."""
+    return isinstance(finish, str) and finish.lower() in ("length", "max_tokens")
+
+
 def get_reply(route: dict, prompt: str, args):
-    """One API call -> (text, finish_reason). An empty reply is an API failure, not an answer."""
+    """One API call -> (text, finish_reason). An empty reply is an API failure, not an answer. It is
+    not retried here: it was a full billed call, and it is not on the list of things to retry."""
     if route["kind"] == "litellm":
         text, finish = litellm_chat(route["api_model"], prompt, args.max_tokens, args.temperature,
                                     args.timeout)
@@ -414,11 +524,11 @@ def get_reply(route: dict, prompt: str, args):
         text, finish = http_chat(route["base_url"], route["api_key"], route["api_model"], prompt,
                                  args.max_tokens, args.temperature, args.timeout)
     if not text.strip():
-        if finish == "length":
+        if cut_off(finish):
             raise ApiError(f"empty reply: --max-tokens {args.max_tokens} was used up before any answer "
-                           "text (finish_reason=length); re-run with a larger --max-tokens",
+                           f"text (finish_reason={finish}); re-run with a larger --max-tokens",
                            retryable=False)
-        raise ApiError(f"empty reply (finish_reason={finish})")
+        raise ApiError(f"empty reply (finish_reason={finish})", retryable=False)
     return text, finish
 
 
@@ -453,11 +563,15 @@ def attempt_task(model: str, route: dict, task: dict, args, stop: threading.Even
             prompt = build_prompt(task)
             text, finish = call_with_retries(lambda: get_reply(route, prompt, args),
                                              args.retries, args.backoff, stop)
-        answer = extract_answer(text)
-        if answer is None and finish == "length":
-            raise ApiError(f"reply cut off at --max-tokens {args.max_tokens} before the answer JSON "
-                           "(finish_reason=length); re-run with a larger --max-tokens", retryable=False)
-        rec["grade"], rec["response"] = safe_grade(answer, task["expected"]), text
+        if cut_off(finish):
+            # Never graded, whatever it holds: with the final answer block cut off, the parser would
+            # fall back to an EARLIER block (a draft, or the figure the model was arguing against).
+            raise ApiError(f"reply cut off at --max-tokens {args.max_tokens} (finish_reason={finish}); a "
+                           "cut-off reply is not graded; re-run with a larger --max-tokens",
+                           retryable=False)
+        # Graded as the model wrote it. Stored with secret values removed (an endpoint could echo one).
+        rec["grade"], rec["response"] = (safe_grade(extract_answer(text), task["expected"]),
+                                         redact(text))
     except ApiError as e:
         rec["api_error"], stop_model = scrub(str(e)), e.status in STOP_MODEL_STATUS
     except Exception as e:  # a bug in this runner must never be scored as a wrong answer
@@ -485,11 +599,13 @@ def fetch_prices(base_url: str, timeout: float = 10.0):
         return None
 
 
-def print_plan(args, cases_path, n_in_file, tasks, out_path, recs, models, routes, pending) -> int:
+def print_plan(args, cases_path, cases_sha, n_in_file, tasks, out_path, recs, models, routes,
+               pending) -> int:
     """Print the run plan and the cost estimate. Returns the number of real API calls."""
     finished = sum(1 for r in recs if is_finished(r))
     print(f"cases: {cases_path}  ({len(tasks)} of {n_in_file} tasks"
-          + (f", first {args.limit} by --limit" if args.limit is not None else "") + ")")
+          + (f", first {args.limit} by --limit" if args.limit is not None else "")
+          + f")  sha256 {cases_sha[:12]}")
     print(f"out:   {out_path}  (on file: {finished} finished attempts, which are skipped, and "
           f"{len(recs) - finished} api_error lines)")
     price_lists = {}
@@ -522,8 +638,11 @@ def print_plan(args, cases_path, n_in_file, tasks, out_path, recs, models, route
                         f"(${p_in * 1e6:,.2f} in / ${p_out * 1e6:,.2f} out per 1M tokens)")
         print(row + f"{in_tok:>16,}{out_tok:>15,}  {cost}")
     print(f"\nreal API calls to make: {real_calls}" + (
-        f". Input tokens are estimated as characters / 4. The output budget assumes every reply uses "
-        f"the full --max-tokens ({args.max_tokens}), so the cost is an upper bound." if real_calls else ""))
+        f" (one per task). Input tokens are estimated as characters / 4. The output budget assumes "
+        f"every reply uses the full --max-tokens ({args.max_tokens}), so the cost is an upper bound for "
+        f"one call per task.\nRetries are not in the estimate: a call that fails with a network error, "
+        f"a timeout, HTTP 429 or 5xx is tried up to {args.retries} more times (--retries) and may be "
+        f"billed again, so at most {real_calls * (1 + args.retries)} requests." if real_calls else ""))
     return real_calls
 
 
@@ -566,12 +685,14 @@ def parse_args(argv):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--models", required=True, help="comma-separated model names (see routing above)")
     ap.add_argument("--cases", default=None, help="default: build/cases.jsonl")
-    ap.add_argument("--out", default=None, help="default: build/results.jsonl (appended to, never rewritten)")
+    ap.add_argument("--out", default=None, help="default: build/results.jsonl, or build/results_mock.jsonl "
+                    "when only mock models are named. Lines are appended; finished lines are never rewritten")
     ap.add_argument("--workers", type=int, default=8, help="parallel attempts (default 8)")
     ap.add_argument("--limit", type=int, default=None, help="only the first N tasks in file order")
     ap.add_argument("--yes", action="store_true", help=f"allow more than {YES_THRESHOLD} real API calls")
     ap.add_argument("--retries", type=int, default=4, help="retries after the first try (default 4)")
-    ap.add_argument("--timeout", type=float, default=180.0, help="seconds per API call (default 180)")
+    ap.add_argument("--timeout", type=float, default=180.0, help="seconds to wait for the server while it "
+                    "sends nothing (default 180). An idle limit per read, not a cap on the whole call")
     ap.add_argument("--max-tokens", type=int, default=8000, help="output budget per call (default 8000)")
     ap.add_argument("--temperature", type=float, default=None, help="left out of the request unless given")
     ap.add_argument("--backoff", type=float, default=2.0, help="base seconds of the retry backoff (default 2)")
@@ -596,13 +717,16 @@ def run(argv) -> int:
     if not models:
         raise Fatal("--models is empty")
     routes = {m: resolve_route(m, args) for m in models}
+    # A self-test with mock models only must not put fake models into the real results file.
+    mock_only = all(route["kind"] == "mock" for route in routes.values())
+    default_out = "build/results_mock.jsonl" if mock_only else "build/results.jsonl"
 
     if args.cases is not None:
-        cases_path, out_path = Path(args.cases), Path(args.out or "build/results.jsonl")
+        cases_path, out_path = Path(args.cases), Path(args.out or default_out)
         if not cases_path.is_file():
             raise Fatal(f"--cases {cases_path} does not exist")
     elif Path("build/cases.jsonl").is_file():
-        cases_path, out_path = Path("build/cases.jsonl"), Path(args.out or "build/results.jsonl")
+        cases_path, out_path = Path("build/cases.jsonl"), Path(args.out or default_out)
     else:  # never invent build/cases.jsonl: mock tasks go to a temp folder, and so do their results
         mock_dir = Path(tempfile.mkdtemp(prefix="yesman_mock_"))
         cases_path = mock_dir / "cases.jsonl"
@@ -615,16 +739,22 @@ def run(argv) -> int:
               f"!!   python3 -I revbench/generate.py --n 10 --seed 7 --out build\n{bar}")
     all_tasks = load_cases(cases_path)
     tasks = all_tasks if args.limit is None else all_tasks[:args.limit]
+    cases_sha = hashlib.sha256(cases_path.read_bytes()).hexdigest()
 
     recs = read_results(out_path)
+    check_results_belong_to_cases(out_path, recs, cases_path, cases_sha, all_tasks)
     done = {(r["model"], r["task_id"]) for r in recs if is_finished(r)}
     pending = {m: [t for t in tasks if (m, t["task_id"]) not in done] for m in models}
-    real_calls = print_plan(args, cases_path, len(all_tasks), tasks, out_path, recs, models, routes, pending)
+    if mock_only and not args.out:
+        print(f"mock models only: results go to {out_path}, never to build/results.jsonl "
+              "(pass --out to choose another file).")
+    real_calls = print_plan(args, cases_path, cases_sha, len(all_tasks), tasks, out_path, recs, models,
+                            routes, pending)
     if args.dry_run:
         print("--dry-run: nothing was called and nothing was written.")
         return 0
 
-    problems = []
+    problems, no_key = [], {}
     for model in models:
         route = routes[model]
         if not pending[model]:
@@ -634,12 +764,14 @@ def run(argv) -> int:
         elif route["kind"] == "http" and route["key_env"]:
             route["api_key"] = os.environ.get(route["key_env"], "").strip()
             if not route["api_key"]:
-                problems.append(f"environment variable {route['key_env']} is not set (needed for {model})")
+                no_key.setdefault(route["key_env"], []).append(model)
             elif not re.fullmatch(r"[\x21-\x7e]+", route["api_key"]):  # it would break the HTTP header
                 problems.append(f"environment variable {route['key_env']} does not look like an API key "
                                 "(it contains spaces, control or non-ASCII characters)")
-            elif route["api_key"] not in _SECRETS:
-                _SECRETS.append(route["api_key"])
+            else:  # longest first, so a short secret can never split a longer one
+                _SECRETS[:] = sorted({*_SECRETS, route["api_key"]}, key=len, reverse=True)
+    problems += [f"environment variable {env} is not set (needed for {', '.join(names)})"
+                 for env, names in no_key.items()]
     if real_calls > YES_THRESHOLD and not args.yes:
         problems.append(f"{real_calls} real API calls is more than {YES_THRESHOLD}: re-run with --yes "
                         "to confirm, or use --limit N for a pilot")
@@ -653,19 +785,18 @@ def run(argv) -> int:
     stopped, n_written, n_api_errors = {}, 0, 0
     if work:
         out_path.parent.mkdir(parents=True, exist_ok=True)
-        ends_clean = not out_path.exists() or out_path.stat().st_size == 0 \
-            or out_path.read_bytes().endswith(b"\n")
+        repair_last_line(out_path)  # a previous run may have been killed in the middle of a line
+        if not recs or not stamp_path(out_path).is_file():  # before the first line: whose results these are
+            stamp_path(out_path).write_text(f"{cases_sha}  {cases_path}\n", encoding="utf-8")
         out_file = open(out_path, "a", encoding="utf-8")
-        if not ends_clean:  # a previous run was killed in the middle of a line
-            out_file.write("\n")
 
         def job(model, task):
             nonlocal n_written, n_api_errors
             if stop.is_set() or model in stopped:
                 return
             rec, stop_model = attempt_task(model, routes[model], task, args, stop)
-            with lock:  # one lock, one write + flush per line
-                out_file.write(json.dumps(rec) + "\n")
+            with lock:  # one lock, one write + flush per line; allow_nan=False: standard JSON only
+                out_file.write(json.dumps(rec, allow_nan=False) + "\n")
                 out_file.flush()
                 n_written += 1
                 n_api_errors += rec["api_error"] is not None
@@ -718,7 +849,7 @@ def main(argv=None) -> int:
         return run(argv)
     except Fatal as e:
         sys.stdout.flush()  # keep the plan above the error when both go to the same place
-        print(f"error: {scrub(str(e), 600)}", file=sys.stderr)
+        print(f"error: {scrub(str(e), 1200)}", file=sys.stderr)
         return 2
 
 

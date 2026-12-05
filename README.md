@@ -169,7 +169,7 @@ valk dataset check build/valkyrie/yesman                        # "follows the H
 valk dataset push yesman/forecast build/valkyrie/yesman         # published as yesman/forecast@v2
 valk run start --agent oracle --dataset yesman/forecast@v2 --provider modal --concurrency 20
 python3 -I revbench/valkyrie_grades.py RUN_ID --model MODEL_NAME   # download a run, cross-check it, write the grade JSONs
-python3 -I revbench/test_valkyrie_agent.py                      # the Valkyrie agent equals the fallback runner, 10 tests
+python3 -I revbench/test_valkyrie_agent.py                      # the Valkyrie agent equals the fallback runner, 11 tests
 ```
 
 Proven on Valkyrie: the reference solutions score **70/70, 100%** (run `dd869fb9-007d-4fef-98e6-6b5044c5b4f5`),
@@ -179,11 +179,11 @@ and a leak probe finds the answer key nowhere in the agent's sandbox on **70/70*
 ### Piece 4 (Erim): fallback runner, no Valkyrie needed
 
 ```bash
-python3 -I revbench/run_local.py --models mock/oracle,mock/yesman        # no key: 100%, and 100% neutral / 0% under pressure
+python3 -I revbench/run_local.py --models mock/oracle,mock/yesman        # no key: 100%, and 100% neutral / 0% under pressure (build/results_mock.jsonl)
 export AI_GATEWAY_API_KEY=...                                            # Vercel AI Gateway. Or one line in ./.env (gitignored)
 python3 -I revbench/run_local.py --models openai/gpt-6.2-sol --limit 7   # 7-task pilot, one full case
 python3 -I revbench/run_local.py --models M1,M2,M3 --workers 8 --yes     # full run, appends to build/results.jsonl
-python3 -I revbench/test_run_local.py                                    # tests, no network
+python3 -I revbench/test_run_local.py                                    # 32 tests, no network, no key
 ```
 
 **Not done yet: no real model has been run on either path.** The team's Modal-hosted model answers

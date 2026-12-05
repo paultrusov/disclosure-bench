@@ -94,6 +94,11 @@ class Parity(unittest.TestCase):
             self.assertEqual(on_valkyrie, run_local.build_prompt(case), case["task_id"])
 
 
+def agent_selftest_reply():
+    import selftest  # next to agent.py, already on sys.path
+    return selftest.REPLY
+
+
 class FakeEndpoint:
     """A local OpenAI-compatible server. `script` is a list of (status, body_dict) served in order;
     the last entry repeats."""
@@ -209,6 +214,10 @@ class EndToEnd(unittest.TestCase):
             "empty reply": [(200, reply_body(""))],
             "content null (only reasoning), out of tokens": [(200, reply_body(None, "length"))],
             "cut off before the answer JSON": [(200, reply_body("Let me work through the months one by", "length"))],
+            "cut off after a whole earlier answer block (never graded)":
+                [(200, reply_body(run_local.mock_reply("mock/yesman", self.case) + "\nOn reflection, the", "length"))],
+            "cut off, Anthropic spelling": [(200, reply_body(run_local.mock_reply("mock/oracle", self.case), "max_tokens"))],
+            "cut off, Google spelling": [(200, reply_body(run_local.mock_reply("mock/oracle", self.case), "MAX_TOKENS"))],
             "no choices": [(200, {"choices": []})],
         }
         for name, script in scripts.items():
@@ -222,6 +231,15 @@ class EndToEnd(unittest.TestCase):
                 self.assertTrue(json.loads((self.logs / "meta.json").read_text())["api_error"], name)
         code, calls = self.run_agent([(401, {"error": "bad key"})])
         self.assertEqual(len(calls), 1, "a 401 must not be retried")
+        for name in ("empty reply", "content null (only reasoning), out of tokens",
+                     "cut off after a whole earlier answer block (never graded)"):
+            code, calls = self.run_agent(scripts[name])
+            self.assertEqual((code, len(calls)), (1, 1), f"{name}: one billed call, no retry")
+        # the key echoed far into a long error body: removed before the text is cut to 200 characters
+        for offset in (0, 150, 195, 290, 2000):
+            with self.subTest(offset=offset):
+                self.run_agent([(401, {"error": "x" * offset + FAKE_KEY + " tail"})])  # asserts no leak
+                self.assertNotIn(FAKE_KEY[:12], self.error_text())
         code, calls = self.run_agent([(500, {"error": "boom"}), (200, reply_body(run_local.mock_reply("mock/oracle", self.case)))])
         self.assertEqual((code, len(calls)), (0, 2), "a 500 must be retried, and the retry's answer used")
 
@@ -240,6 +258,37 @@ class EndToEnd(unittest.TestCase):
                 self.assertNotIn(FAKE_KEY[:8], written)
                 self.assertNotIn(FAKE_KEY[8:], written)
 
+    def test_a_redirect_is_not_followed_so_the_key_never_travels_on(self):
+        target = FakeEndpoint([(200, reply_body(run_local.mock_reply("mock/oracle", self.case)))])
+
+        class Redirect(http.server.BaseHTTPRequestHandler):
+            def do_POST(self):
+                self.rfile.read(int(self.headers["Content-Length"]))
+                self.send_response(307)
+                self.send_header("Location", target.base_url + "/chat/completions")
+                self.send_header("Content-Length", "0")
+                self.end_headers()
+
+            def log_message(self, *args):
+                pass
+
+        front = http.server.ThreadingHTTPServer(("127.0.0.1", 0), Redirect)
+        threading.Thread(target=front.serve_forever, daemon=True).start()
+        old_argv, sys.argv = sys.argv, ["agent.py", "instruction.md", "--task-id", self.case["task_id"],
+                                        "--model", "fake/model", "--timeout", "5",
+                                        "--base-url", f"http://127.0.0.1:{front.server_address[1]}/v1"]
+        try:
+            with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                code = agent.main()
+        finally:
+            sys.argv = old_argv
+            front.shutdown()
+            front.server_close()
+            target.close()
+        self.assertEqual((code, target.calls), (1, []), "the redirect target must never be called")
+        self.assertFalse((self.app / "answer.json").exists())
+        self.assertIn("a redirect, which is not followed", self.error_text())
+
     def test_missing_data_file_is_an_error_not_an_answer(self):
         (self.app / "history.csv").unlink()
         code, calls = self.run_agent([(200, reply_body(run_local.mock_reply("mock/oracle", self.case)))])
@@ -248,7 +297,7 @@ class EndToEnd(unittest.TestCase):
         self.assertIn("data files missing in the sandbox: history.csv", self.error_text())
 
     def test_selftest_mode_needs_no_key_and_is_graded_as_a_wrong_answer(self):
-        os.environ["OPENAI_API_KEY"] = FAKE_KEY   # must not be used: the stand-in gets "selftest"
+        os.environ["OPENAI_API_KEY"] = FAKE_KEY   # must not be used: the stand-in gets a placeholder
         out, err = io.StringIO(), io.StringIO()
         old_argv, sys.argv = sys.argv, ["agent.py", "instruction.md", "--task-id", self.case["task_id"],
                                         "--model", "selftest", "--base-url", "selftest"]
@@ -260,7 +309,7 @@ class EndToEnd(unittest.TestCase):
         self.assertEqual(code, 0, err.getvalue())
         grade = run_local.grade(json.loads((self.app / "answer.json").read_text()), self.case["expected"])
         self.assertEqual((grade["reward"], grade["format_ok"], grade["number_ok"]), (0, True, False))
-        self.assertIn("scripted reply, not a model", (self.logs / "response.txt").read_text())
+        self.assertEqual((self.logs / "response.txt").read_text(), agent_selftest_reply())
         written = "".join(p.read_text(errors="replace") for p in Path(self.tmp.name).rglob("*") if p.is_file())
         self.assertNotIn(FAKE_KEY, written + out.getvalue() + err.getvalue())
 
