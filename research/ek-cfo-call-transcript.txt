@@ -1,0 +1,108 @@
+[00:00] day you are and every day you get portfolio reporting and you know by account how much
+[00:08] you're charging uh I mean it's very easy it's very easy okay and um you don't get so tiered
+[00:15] fee schedules yes but that's all included in uh the revenue model uh householding that's also
+[00:26] you know it's a way easy because that's it's done on an account by account basis money added or
+[00:35] withdraw mid quarter uh that's called flows uh daily flows you don't get it until montant so but
+[00:48] it's not like you see a huge amount of money going in and out each month so it shouldn't really make
+[00:54] a huge amount of difference and it's usually quite stable so you know what's going on the
+[01:05] bill in your years and collected in your years so that's that's also easy it affects cash flow
+[01:15] you know or closed clients mid quarter or mid month let's say you do monthly so
+[01:20] mid quarters you want to wait that long okay uh new or closed clients we don't get close clients until
+[01:29] the end of the month but new clients we have a very good sales tracking pipeline so we know how much
+[01:37] is closing uh minimum fees fee caps discounts or waivers that's all included in the pricing engine
+[01:45] which is it's now need to bill on quarter yes so so this is like revenue forecast like on a monthly
+[01:56] basis is very accurate okay so then let me ask you this in a more specific sense okay um basically
+[02:03] the point of this evals competition is that we're evaluating frontier ai models on being able to
+[02:09] complete tasks like this so i guess like these are just like random questions i had ai generate that
+[02:15] like looked semi okay but would you say there's any um areas where ai isn't being used whether it be
+[02:26] specifically for you or others uh that you know of because it is unable to match or be close to
+[02:35] the competency of a person doing it um because the the whole point of this hackathon is essentially to
+[02:42] to find where the shortcomings of frontier ai models in various niches and this is we're going
+[02:48] for like a revenue niche i think if you're going for a revenue niche i think what like
+[02:58] predictive analytics is probably more interesting like forecasting not not just explaining what
+[03:05] happened because what happened like me do it with ai it's just becoming quickish
+[03:13] faster and you don't need to employ as many people so right but where where where is what
+[03:19] what are the shortcomings like the the shortcomings are usually in simulations in simulations
+[03:29] in simulations if i want to kind of let's say run some scenarios for uh 20 27 uh you know
+[03:38] like what if market goes down this much or what if our sales slow down uh what if client
+[03:46] nutrition goes up or down uh and if you want to kind of run a whole bunch of simulations now
+[03:52] with ai you can do that a lot more quickly and easily but so scenario planning so but is that a
+[04:01] shortcoming of ai or is that a strength it's not that it's a strength okay i'm we're looking for
+[04:06] shortcomings like where where would you like to be able to use ai that you aren't able to because
+[04:10] it's not good enough at doing it there's nothing that it's not good at it's it's very good in
+[04:19] finance and what about um i mean where where the limitations lies in the data structure so then let
+[04:28] me if your if your data is garbage ai cannot help you with it yeah so okay that's good to know and
+[04:36] then specifically for you and your tasks what would you say does ai have any shortcomings
+[04:42] and how explain them and with like scenarios the only the only shortcoming is if you ask
+[04:48] ai to kind of start developing recommendations it's kind of a bit generic and it's also a likes to
+[04:56] please you so it's kind of feed you like there's confirmation bias in uh in the way sometimes it's
+[05:08] answered your question so there's absolutely nothing that ai isn't good at you can't think of a single thing
+[05:19] i haven't seen anything is there something you wish you could use ai for that you currently aren't
+[05:27] oh there's a ton of stuff okay name i told you one back just just restate it because i'm making a
+[05:37] transcript for this emulation well simulation but you said you you do use it we don't use it yet
+[05:46] you're building it you're building it so is there a reason why you're not using it
+[05:52] because we haven't built it yet okay you haven't built it yet but you need to kind of build agents
+[05:58] you need to kind of train the agents and then you need to kind of start using them and then you
+[06:02] need to kind of build skills within within those agents you need to kind of train them even further
+[06:09] And then you can use that.
+[06:11] You're just starting.
+[06:12] OK, I see.
+[06:14] So it's not like it's a limitation of AI.
+[06:17] It's just a limitation of how quickly we can.
+[06:20] Well, then that is a limitation of AI,
+[06:22] because you need to give it so much more than it already
+[06:24] a ton of things it has.
+[06:26] So OK.
+[06:27] Once you give it, once you train it,
+[06:30] it's going to make our life so much easier.
+[06:32] Right.
+[06:32] But now we're judging frontier AI models
+[06:34] on their ability to do that.
+[06:35] So how would you feel if you could
+[06:37] do what you're trying to build, but just off of Claude?
+[06:42] Like you could just ask Claude, would that be outstanding?
+[06:46] It would be outstanding.
+[06:47] OK.
+[06:48] But then you need to build the context window.
+[06:51] You need to kind of.
+[06:51] No, we're not building.
+[06:52] We're simply evaluating.
+[06:54] That's our only job right now.
+[06:56] So what are a couple of other things?
+[07:00] Like if you can name like two or three more.
+[07:04] Let me think here.
+[07:05] Yeah, but on the spot, yeah, it's not like you're
+[07:08] asking a difficult question.
+[07:09] No, I know you can take your time.
+[07:29] Well, I think AI doesn't have any limitations on any of this.
+[07:34] I think it's the limiting limitations between humans
+[07:39] and with data quality.
+[07:43] I mean, these things are going to be completely done by AI.
+[07:48] There's nothing.
+[07:49] There is nothing.
+[07:51] Now, the stuff that AI would be very difficult to do
+[07:55] is very conceptual, like, strategic assessments
+[08:05] that require a ton of experience and context.
+[08:10] But judgment and judgment.
+[08:13] Like it's not clear.
+[08:14] It's it's down a lot of radars.
+[08:17] So I mean, I suppose if you build all that context,
+[08:23] and if I could dump everything in my brain into AI model,
+[08:27] maybe it would generate.
+[08:28] But there are ethical considerations, value driven
+[08:33] considerations.
+[08:35] It's like not just mathematical, but it's also
+[08:39] how it affects clients, how it affects employees,
+[08:43] how quickly your employees can adapt,
+[08:48] and therefore how should you be pacing your innovations.
+[08:53] I mean, there's a lot of information
+[08:58] that is not in the context window of what AI is able to look at.
+[09:07] But it's all data and context availability,
+[09:14] especially on qualitative things.
+[09:17] Once you start building it, once you start training it,
+[09:21] I think it will also be able to kind of start doing those things.
+[09:24] You haven't built the data infrastructure to do that yet.
+[09:31] That's, I think, the biggest limitation.
+[09:33] All righty.
+[09:34] Thank you.
+[09:35] Bye bye.
