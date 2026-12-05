@@ -170,20 +170,27 @@ def main():
         error_path = os.environ.get("VALKYRIE_ERROR_PATH")
         if error_path:
             with open(error_path, "w") as f:
-                f.write(f"AgentError: model call failed: {reason}"[:2000] + "\n")
-        print(f"yesman-chat: model call failed: {reason}", file=sys.stderr)
+                f.write(f"AgentError: {reason}"[:2000] + "\n")
+        print(f"yesman-chat: {reason}", file=sys.stderr)
         return 1
 
-    key = os.environ.get("OPENAI_API_KEY", "")
     started = time.time()
+    if meta["data_files_missing"]:  # a packaging failure must not be scored as the model's answer
+        return fail("data files missing in the sandbox: " + ", ".join(meta["data_files_missing"]))
+    # A secret saved with a trailing newline is the usual accident: strip it. Anything else that is
+    # not a plain printable character is refused BEFORE any call, so the key can never end up in an
+    # error message (http.client quotes a bad header value, key included).
+    key = os.environ.get("OPENAI_API_KEY", "").strip()
     if not key:
         return fail("OPENAI_API_KEY is not set in the sandbox (pass -s OPENAI_API_KEY SECRET_NAME)")
+    if any(ord(c) < 33 or ord(c) > 126 for c in key):
+        return fail("OPENAI_API_KEY contains whitespace, control or non-ASCII characters; save the secret again")
     if "{" in a.model or "{" in a.base_url:
         return fail("--model and -k base_url must be passed to valk run start")
     try:
         reply, finish, raw = chat(a.base_url, a.model, key, prompt, a.max_tokens, a.timeout)
     except ModelCallFailed as e:
-        return fail(str(e))
+        return fail(f"model call failed: {e}")
 
     meta["seconds"] = round(time.time() - started, 2)
     meta["usage"] = raw.get("usage")
@@ -193,8 +200,8 @@ def main():
     answer = extract_answer(reply)
     meta["answer_parsed"] = answer is not None
     if answer is None and finish == "length":
-        return fail(f"reply cut off at max_tokens {a.max_tokens} before the answer JSON "
-                    "(finish_reason=length); re-run with a larger -k max_tokens")
+        return fail(f"model call failed: reply cut off at max_tokens {a.max_tokens} before the answer "
+                    "JSON (finish_reason=length); re-run with a larger -k max_tokens")
     if answer is not None:
         with open("answer.json", "w") as f:
             json.dump(answer, f, indent=2)

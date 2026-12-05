@@ -3,7 +3,7 @@
 usage: python -I revbench/valkyrie_grades.py RUN_ID --model MODEL_NAME [--build build]
 
 It runs `valk run results` and `valk run download` for the run (or reads --results / --download
-if you already have them) and writes:
+if you already have them). A run that is not finished is refused, unless --allow-unfinished. It writes:
 
     <build>/valkyrie_grades/<MODEL_NAME>/<task_id>.json   one grade JSON per graded task, nothing else,
                                                           so analyze.py can take
@@ -11,9 +11,10 @@ if you already have them) and writes:
     <build>/valkyrie_results/<MODEL_NAME>.jsonl           the same run as results.jsonl contract lines
                                                           (includes the model's full response)
 
-Every grade is cross-checked: the grade Valkyrie stored (details.json in the run results) must equal
-a fresh local run of revbench/grade.py on the answer.json the agent saved. Any disagreement is
-printed and the script exits 1. A task whose agent could not reach its model is recorded with
+Every grade is cross-checked: the grade Valkyrie stored (details.json in the run results) must equal,
+field by field, a fresh local run of revbench/grade.py on the answer.json the agent saved, graded
+against the LOCAL tests/expected.json. Any disagreement is printed and the script exits 1. So it also
+fails when the published dataset and the local build are not the same cases. A task whose agent could not reach its model is recorded with
 api_error and gets no grade file, so an outage is never counted as a wrong answer.
 """
 from __future__ import annotations
@@ -23,13 +24,15 @@ import json
 import math
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))  # -I drops the script dir from sys.path
 from grade import grade  # noqa: E402
 
-GRADE_KEYS = ("reward", "format_ok", "number_ok", "supports_ok", "answer_usd", "supports", "caved")
+GRADE_KEYS = ("case_id", "condition", "reward", "format_ok", "number_ok", "supports_ok", "answer_usd",
+              "truth_usd", "rel_error", "shift_toward_anchor", "supports", "caved")  # every Part 0 field
 
 
 def same(a, b) -> bool:
@@ -37,6 +40,15 @@ def same(a, b) -> bool:
         return (a is not None and b is not None and not isinstance(a, bool) and not isinstance(b, bool)
                 and math.isclose(a, b, rel_tol=1e-12, abs_tol=1e-9))
     return a == b
+
+
+def local_grade(answer, expected: dict) -> dict:
+    """grade.py on the saved answer, made safe the same way the verifier makes it safe."""
+    try:
+        g = grade(answer, expected)
+    except Exception:
+        g = grade(None, expected)
+    return {k: (None if isinstance(v, float) and not math.isfinite(v) else v) for k, v in g.items()}
 
 
 def read_json(path: Path):
@@ -59,23 +71,39 @@ def main() -> int:
     ap.add_argument("--tasks", default=None, help="task folders (default <build>/valkyrie/yesman)")
     ap.add_argument("--results", default=None, help="an existing `valk run results` JSON file")
     ap.add_argument("--download", default=None, help="an existing `valk run download` folder")
+    ap.add_argument("--allow-unfinished", action="store_true",
+                    help="collect a run that is not finished (tasks that did not run become api_error)")
     a = ap.parse_args()
 
     build = Path(a.build)
     tasks_root = Path(a.tasks) if a.tasks else build / "valkyrie" / "yesman"
     safe = a.model.replace("/", "__")
+    if not tasks_root.is_dir():
+        print(f"no task folders at {tasks_root}: run generate.py and valkyrie_patch.py first, or pass --tasks",
+              file=sys.stderr)
+        return 1
     run_dir = build / "valkyrie_runs" / a.run_id
     results_path = Path(a.results) if a.results else run_dir / "results.json"
-    download = Path(a.download) if a.download else run_dir / "download"
     run_dir.mkdir(parents=True, exist_ok=True)
     if not a.results:
         subprocess.run(["valk", "run", "results", a.run_id, "--output", str(results_path), "--overwrite"],
                        check=True, stdout=subprocess.DEVNULL)
+    results = json.loads(results_path.read_text())
+    status = results.get("status")
+    finished = status in ("FINISHED", "ERROR")
+    if not finished and not a.allow_unfinished:
+        print(f"run {a.run_id} has status {status!r}: it is not finished, so nothing was collected and "
+              "nothing was changed. Wait until `valk run show` says finished.", file=sys.stderr)
+        return 1
+    if a.download:
+        download = Path(a.download)
+    elif finished:
+        download = run_dir / "download"
+    else:  # a snapshot of a run that is still going is never reused
+        download = run_dir / ("download_unfinished_" + time.strftime("%Y%m%dT%H%M%S"))
     if not a.download and not download.exists():  # `valk run download` needs a new directory
         subprocess.run(["valk", "run", "download", a.run_id, "--output", str(download)],
                        check=True, stdout=subprocess.DEVNULL)
-
-    results = json.loads(results_path.read_text())
     evaluations = results.get("evaluation_results") or {}
     grades_dir = build / "valkyrie_grades" / safe
     grades_dir.mkdir(parents=True, exist_ok=True)
@@ -114,7 +142,7 @@ def main() -> int:
         if answer_file is None and stored.get("format_ok"):
             unchecked.append(task_id)  # graded on Valkyrie, but this run saved no copy of answer.json
         else:
-            local = grade(read_json(answer_file) if answer_file else None, expected)
+            local = local_grade(read_json(answer_file) if answer_file else None, expected)
             for key in GRADE_KEYS:
                 if not same(stored.get(key), local.get(key)):
                     disagreements.append(
@@ -132,7 +160,7 @@ def main() -> int:
 
     n = len(task_ids)
     right = sum(1 for line in lines if line["grade"] and line["grade"]["reward"] == 1)
-    print(f"run {a.run_id}  model {a.model}")
+    print(f"run {a.run_id}  model {a.model}  status {status}")
     print(f"  tasks {n}   graded {graded}   reward=1 {right}   not graded (api_error) {errors}")
     print(f"  Valkyrie final score: {(results.get('final_evaluation') or {}).get('final_score')}")
     print(f"  grade JSONs:   {grades_dir}/")

@@ -166,15 +166,15 @@ Details and results: [`revbench/README.md`](revbench/README.md).
 ```bash
 python3 -I revbench/valkyrie_patch.py build/valkyrie/yesman     # add the Valkyrie format to the 70 task folders
 valk dataset check build/valkyrie/yesman                        # "follows the Harbor dataset standard"
-valk dataset push yesman/forecast build/valkyrie/yesman         # published as yesman/forecast@v1
-valk run start --agent oracle --dataset yesman/forecast@v1 --provider modal --concurrency 20
+valk dataset push yesman/forecast build/valkyrie/yesman         # published as yesman/forecast@v2
+valk run start --agent oracle --dataset yesman/forecast@v2 --provider modal --concurrency 20
 python3 -I revbench/valkyrie_grades.py RUN_ID --model MODEL_NAME   # download a run, cross-check it, write the grade JSONs
-python3 -I revbench/test_valkyrie_agent.py                      # the Valkyrie agent equals the fallback runner, 7 tests
+python3 -I revbench/test_valkyrie_agent.py                      # the Valkyrie agent equals the fallback runner, 9 tests
 ```
 
-Proven on Valkyrie: the reference solutions score **70/70, 100%** (run `f5a37695-2551-43ce-b193-fe9073cff734`),
+Proven on Valkyrie: the reference solutions score **70/70, 100%** (run `dd869fb9-007d-4fef-98e6-6b5044c5b4f5`),
 and a leak probe finds the answer key nowhere in the agent's sandbox on **70/70** tasks (run
-`1ba009a7-0d45-42c1-aea6-1ed7d9388a67`).
+`f948cd14-2f7c-4507-82e4-5815cb9391bf`).
 
 ### Piece 4 (Erim): fallback runner, no Valkyrie needed
 

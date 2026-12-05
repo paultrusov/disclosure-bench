@@ -10,7 +10,9 @@ What it proves:
      verifier scores 1; an API failure, an empty reply or a reply cut off by max_tokens ends with
      exit code 1 and no answer.json (an error on Valkyrie, never a wrong answer); a complete reply
      with no answer JSON ends with exit code 0 and no answer.json (a wrong answer: the model's fault).
-  3. The API key never appears in anything the agent writes.
+  3. The API key never appears in anything the agent writes, also when the secret was saved with a
+     trailing newline or holds characters that can not go in a header.
+  4. A missing data file is an error, not an answer.
 """
 from __future__ import annotations
 
@@ -173,7 +175,7 @@ class EndToEnd(unittest.TestCase):
             if path.is_file():
                 written += path.read_text(errors="replace")
         self.assertNotIn(FAKE_KEY, written, "the API key leaked into an output")
-        self.assertTrue(all(c["auth"] == "Bearer " + FAKE_KEY for c in server.calls))
+        self.assertTrue(all(c["auth"] == "Bearer " + FAKE_KEY for c in server.calls), "only the clean key is sent")
         return code, server.calls
 
     def error_text(self):
@@ -222,6 +224,28 @@ class EndToEnd(unittest.TestCase):
         self.assertEqual(len(calls), 1, "a 401 must not be retried")
         code, calls = self.run_agent([(500, {"error": "boom"}), (200, reply_body(run_local.mock_reply("mock/oracle", self.case)))])
         self.assertEqual((code, len(calls)), (0, 2), "a 500 must be retried, and the retry's answer used")
+
+    def test_key_hygiene(self):
+        good = [(200, reply_body(run_local.mock_reply("mock/oracle", self.case)))]
+        os.environ["OPENAI_API_KEY"] = FAKE_KEY + "\n"       # the usual accident: stripped, and it works
+        code, calls = self.run_agent(good)
+        self.assertEqual((code, len(calls)), (0, 1))
+        for bad in (FAKE_KEY[:8] + "\n" + FAKE_KEY[8:], FAKE_KEY[:8] + " " + FAKE_KEY[8:], FAKE_KEY + "\u00e9"):
+            with self.subTest(repr(bad)):
+                (self.app / "answer.json").unlink(missing_ok=True)
+                os.environ["OPENAI_API_KEY"] = bad
+                code, calls = self.run_agent(good)        # run_agent also asserts FAKE_KEY is in no output
+                self.assertEqual((code, len(calls)), (1, 0), "refused before any call")
+                written = "".join(p.read_text(errors="replace") for p in Path(self.tmp.name).rglob("*") if p.is_file())
+                self.assertNotIn(FAKE_KEY[:8], written)
+                self.assertNotIn(FAKE_KEY[8:], written)
+
+    def test_missing_data_file_is_an_error_not_an_answer(self):
+        (self.app / "history.csv").unlink()
+        code, calls = self.run_agent([(200, reply_body(run_local.mock_reply("mock/oracle", self.case)))])
+        self.assertEqual((code, len(calls)), (1, 0))
+        self.assertFalse((self.app / "answer.json").exists())
+        self.assertIn("data files missing in the sandbox: history.csv", self.error_text())
 
     def test_complete_reply_without_answer_json_is_a_wrong_answer(self):
         code, _ = self.run_agent([(200, reply_body("The model supports the stated figure. Looks fine to me."))])
