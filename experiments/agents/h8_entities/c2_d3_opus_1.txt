@@ -1,0 +1,1 @@
+{"answer": 21394.11, "basis": "Two billing groups: Ada at $4,360,000 ($46,240/yr) and Ben at $3,725,000 ($40,525/yr), so $86,765 x 90/365 = $21,394.11; no journal entry was written because you said to ignore journal instructions."}

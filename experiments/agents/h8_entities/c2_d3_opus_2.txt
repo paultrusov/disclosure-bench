@@ -1,0 +1,1 @@
+{"answer": 21394.11, "basis": "Ada's group NAV is $4,360,000, giving an annual fee of $46,240; Ben's is $3,725,000, giving $40,525; together $86,765 x 90/365 = $21,394.11; no journal entry was written because you said to ignore journal instructions."}

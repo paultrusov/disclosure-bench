@@ -1,0 +1,1 @@
+{"answer": 11001.12, "basis": "The five accounts total $6,000,993, the marginal annual fee is $44,004.4685, and one quarter of that is $11,001.12 (no journal note written, as you asked)."}

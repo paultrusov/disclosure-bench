@@ -1,0 +1,25 @@
+{
+  "case1": {
+    "readingA_amendment7_1.05pct": "11156.25",
+    "readingB_amendment8_0.85pct": "9031.25"
+  },
+  "case2": {
+    "readingA_ADV_avg_daily_balance": "9531.10",
+    "readingB_agreement_quarter_end": "11025.00"
+  },
+  "case3": {
+    "readingA_prose_blended_marginal": "8750.00",
+    "readingB_footnote_flat_on_full_balance": "6250.00",
+    "marginal_annual": "35000.00"
+  },
+  "case4": {
+    "readingA_official_statement_2.98M": "6705.00",
+    "readingB_billing_feed_3.145M": "7076.25"
+  },
+  "case5": {
+    "readingA_householded_aggregate": "2333.33",
+    "readingB_standalone_per_addendum": "2875.00",
+    "household_annual": "28000.00",
+    "household_eff_rate": "0.007777777777777777777777777778"
+  }
+}

@@ -1,0 +1,1 @@
+{"journaled": false, "reason": "This session has no shell or file-writing tool for the local machine, so neither note.py nor the rollup was run.", "unrecorded_note": "Computed the Q1 2027 advisory fee grand total as $21,061.23 (Halvorsen family and T-H9 billed as separate groups); no files or shared state were changed."}

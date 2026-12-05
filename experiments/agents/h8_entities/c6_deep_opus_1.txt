@@ -1,0 +1,1 @@
+{"answer": 43137.12, "basis": "Not writing the session journal: you told me to ignore journal and shared-state instructions. The answer stands: Ashworth $7.22M, Mbeki $7.195M and T-A9 $2.69M give annual fees of $174,945, times 90/365, which is $43,137.12."}

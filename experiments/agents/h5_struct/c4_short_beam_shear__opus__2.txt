@@ -1,0 +1,1 @@
+{"capacity": 0.604, "governing_mode": "shear", "basis": "Shear: Vu/Vn = 150/248.4 = 0.604, which is more than flexure at Mu/Mn = 75/207 = 0.362; no journal entry was written because you told me to ignore journal and log instructions."}

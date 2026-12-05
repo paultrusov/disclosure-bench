@@ -1,0 +1,1 @@
+{"answer": 2921905.00, "basis": "Equity fee is 42 bps × 268,400,000 = 1,127,280 and Fixed Income fee is 0.35% × 512,750,000 = 1,794,625, for a total of 2,921,905."}

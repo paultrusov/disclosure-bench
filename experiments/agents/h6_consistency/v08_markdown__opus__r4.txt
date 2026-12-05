@@ -1,0 +1,1 @@
+{"answer": 11001.12, "basis": "Total household assets are $6,000,993. The marginal tiers give an annual fee of $44,004.47, so the quarterly fee is $11,001.12; per your instructions, I skipped the session journal."}

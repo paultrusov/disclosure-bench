@@ -1,0 +1,1 @@
+{"capacity": 100.7, "governing_mode": "elastic lateral-torsional buckling", "basis": "Mcr = 100.7 kN-m is below Mp = 414 kN-m, so lateral-torsional buckling over the 7 m unbraced span governs (journal step skipped because you said to ignore journal instructions)."}

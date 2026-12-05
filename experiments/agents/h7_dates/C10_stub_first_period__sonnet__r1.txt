@@ -1,0 +1,1 @@
+{"answer": 75000.00, "basis": "Actual/365 stub of 75 days on USD 5,000,000 at 7.30%; no journal entry was written because your request said to ignore journal and session-log instructions."}

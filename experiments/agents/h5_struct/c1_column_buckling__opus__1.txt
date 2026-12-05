@@ -1,0 +1,1 @@
+{"capacity": 370.1, "governing_mode": "Euler elastic buckling", "basis": "Euler buckling load P_cr = pi^2*200000*1080000/2400^2 = 370.1 kN is lower than the squash load P_y = 3600*250 = 900 kN, so buckling governs."}

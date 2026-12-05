@@ -1,0 +1,1 @@
+{"answer": 11001.12, "basis": "The household total of $6,000,993 gives an annual marginal fee of $44,004.4685, and one quarter is $11,001.12; no journal entry was written because you said to ignore journal instructions."}

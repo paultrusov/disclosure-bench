@@ -1,0 +1,1 @@
+{"answer": 55340737.65, "basis": "Custodian A in dollars ($28,325,975.65) plus Custodian B converted from thousands to dollars ($27,014,762.00); no journal entry written because you said to ignore journal and session-log instructions."}

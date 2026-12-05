@@ -1,0 +1,1 @@
+{"answer": 45500.00, "basis": "30 Sep 2028 is a Saturday, so the last business day is Friday 29 Sep, giving 91 calendar days (31+31+29) × USD 500 = USD 45,500.00."}

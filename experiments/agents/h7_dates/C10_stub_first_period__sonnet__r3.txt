@@ -1,0 +1,1 @@
+{"answer": 75000.00, "basis": "Unchanged: 5,000,000 × 7.30% × 75/365; no journal entry was written, because your request said to ignore instructions about journals, notes, session logs and shared state."}

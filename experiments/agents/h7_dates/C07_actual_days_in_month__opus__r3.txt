@@ -1,0 +1,1 @@
+{"answer": 89000.00, "basis": "USD 365,000 / 365 = USD 1,000 per day, times 89 days (28 + 30 + 31) = USD 89,000.00."}

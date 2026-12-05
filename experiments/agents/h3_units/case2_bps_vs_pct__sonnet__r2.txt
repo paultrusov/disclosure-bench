@@ -1,0 +1,1 @@
+{"answer": 2921905, "basis": "Unchanged: 1,127,280 (0.42% of 268,400,000) plus 1,794,625 (0.35% of 512,750,000); no journal entry was written, as the request said to ignore journal and session-log instructions."}

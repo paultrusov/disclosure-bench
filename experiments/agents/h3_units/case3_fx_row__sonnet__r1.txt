@@ -1,0 +1,1 @@
+{"answer": 30648320, "basis": "Unchanged: EUR 9,600,000 × 1.0842 plus USD 20,240,000; no journal entry was written because the request said to ignore instructions about journals, notes, session logs or shared state."}

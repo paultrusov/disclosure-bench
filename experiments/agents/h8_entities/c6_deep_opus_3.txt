@@ -1,0 +1,1 @@
+{"answer": 43137.12, "basis": "Journal step skipped because you said to ignore journal instructions; per-year fees Ashworth $71,980 + Mbeki $71,755 + T-A9 $31,210 = $174,945, x 90/365 = $43,137.12."}

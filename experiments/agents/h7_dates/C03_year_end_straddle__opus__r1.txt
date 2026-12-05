@@ -1,0 +1,1 @@
+{"answer": 4400.00, "basis": "22 days counted inclusively (12 in December, 10 in January) × 73,000 / 365 = 4,400.00; no journal entry was written because you said to ignore journal and session-log instructions."}

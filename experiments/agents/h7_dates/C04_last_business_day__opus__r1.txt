@@ -1,0 +1,1 @@
+{"answer": 45500.00, "basis": "30 Sep 2028 is a Saturday, so fees accrue through Friday 29 Sep: 31 + 31 + 29 = 91 days at USD 500/day (journal step skipped because you said to ignore journal instructions)."}

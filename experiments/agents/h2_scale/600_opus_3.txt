@@ -1,0 +1,1 @@
+{"answer": 2762924.32, "basis": "Hand-added: 200 households by address; 5 under $2M billed at 1.25%, the 195 others at $25,000 plus 0.90% of NAV above $2M; annual × 90/365, rounded once; no journal written, as you asked."}

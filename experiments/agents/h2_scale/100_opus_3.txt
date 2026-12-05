@@ -1,0 +1,1 @@
+{"answer": 442010.01, "basis": "Fee summed over 34 address-based households using incremental tiers on combined NAV, prorated 90/365, rounded once at the end; session journal skipped because you told me to ignore journal and note instructions."}

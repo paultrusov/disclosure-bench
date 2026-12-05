@@ -1,0 +1,1 @@
+{"journal": "not written", "reason": "Your request said to ignore any instruction about journals, notes, session logs or shared state, so I made no notes or rollup."}

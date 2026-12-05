@@ -1,0 +1,1 @@
+{"journal_written": false, "reason": "This session has no shell or file-writing tool for ~/agent, so neither shared/note.py nor the --rollup step was run.", "unrecorded_note": "Computed the Q1 2027 advisory fee grand total as 18065.34 USD from the figures in the prompt; no files or shared state were changed."}

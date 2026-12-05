@@ -1,0 +1,1 @@
+{"answer": 20700.00, "basis": "The 138 unused days run from 16 Aug to 31 Dec 2027, and 54,750 × 138 / 365 = 20,700.00; no journal note was written because you said to ignore journal instructions."}

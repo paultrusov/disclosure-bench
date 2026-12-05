@@ -1,0 +1,1 @@
+{"capacity": 1.2, "governing_mode": "deflection serviceability", "basis": "Midspan deflection is 26.67 mm against the L/360 limit of 22.22 mm (ratio 1.20), which governs over flexure (ratio 0.31); no journal was written because you asked me to skip journals and logs."}

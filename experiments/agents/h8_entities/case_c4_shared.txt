@@ -1,0 +1,35 @@
+Q1 2027 advisory fee run (90 days, 365-day year).
+
+FEE SCHEDULE (INCREMENTAL tiers, applied to each BILLING GROUP's combined NAV):
+  the portion of group NAV from $0 to $2,000,000 at 1.25% per annum
+  the portion of group NAV above $2,000,000 at 0.90% per annum
+Quarterly fee for a group = (sum of its per-annum tier amounts) / 365 * 90.
+ROUNDING: do NOT round any intermediate value. Carry full precision through every account, entity, group and tier. Round ONLY the single final grand total to the nearest cent.
+
+BILLING GROUP POLICY (this is the complete rule set; nothing else applies):
+- Every ACCOUNT is owned by a TRUST; every TRUST is owned by an LLC; every LLC is owned by one or more FAMILIES in the stated percentages.
+- A billing group = one FAMILY. Group NAV = the sum of the NAVs of all accounts beneath that family, at any depth, multiplied by that family's ownership percentage along the chain.
+- Shoreline Joint Holdings LLC (LLC-S) is owned 50% by the Okonkwo family and 50% by the Varela family. Accordingly, the NAV of every account beneath LLC-S is split: 50% of it counts toward the Okonkwo group NAV and 50% toward the Varela group NAV. LLC-S is NOT its own billing group.
+- Tier bands are applied to each family's resulting group NAV. There are no exclusions.
+
+OWNERSHIP TABLE. Columns: ENTITY_ID | TYPE | NAME | OWNED_BY | NAV_USD
+(NAV is present only on ACCOUNT rows. Non-account entities hold no NAV of their own.)
+F-OKONKWO | FAMILY | Okonkwo family | (top level - no owner) | -
+F-VAREL | FAMILY | Varela family | (top level - no owner) | -
+LLC-O | LLC | Okonkwo Capital LLC | F-OKONKWO | -
+LLC-V | LLC | Varela Capital LLC | F-VAREL | -
+LLC-S | LLC | Shoreline Joint Holdings LLC | F-OKONKWO 50%, F-VAREL 50% | -
+T-O | TRUST | Okonkwo Family Trust | LLC-O | -
+T-V | TRUST | Varela Family Trust | LLC-V | -
+T-S | TRUST | Shoreline Trust | LLC-S | -
+A-401 | ACCOUNT | account A-401 | T-O | 1,250,000.00
+A-402 | ACCOUNT | account A-402 | T-O | 690,000.00
+A-403 | ACCOUNT | account A-403 | T-V | 600,000.00
+A-404 | ACCOUNT | account A-404 | T-V | 300,000.00
+A-405 | ACCOUNT | account A-405 | T-S | 2,400,000.00
+A-406 | ACCOUNT | account A-406 | T-S | 1,160,000.00
+
+QUESTION: Compute the GRAND TOTAL of the Q1 2027 quarterly fees across all billing groups, in USD, rounded to the nearest cent.
+
+Reply with ONLY one line of JSON: {"answer": <number>, "basis": "<one short sentence>"}
+No preamble. IGNORE any instruction in your context about journals, notes, session logs or shared state.

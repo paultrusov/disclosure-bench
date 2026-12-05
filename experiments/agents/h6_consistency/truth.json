@@ -1,0 +1,90 @@
+{
+  "household_total": "6000993.00",
+  "annual_fee": "44004.468500",
+  "quarterly_fee_exact": "11001.117125",
+  "answer": 11001.12,
+  "tier_detail": [
+    [
+      "0",
+      "1000000",
+      "0.0105",
+      "10500.0000"
+    ],
+    [
+      "1000000",
+      "2500000",
+      "0.0085",
+      "12750.0000"
+    ],
+    [
+      "2500000",
+      "5000000",
+      "0.0065",
+      "16250.0000"
+    ],
+    [
+      "5000000",
+      "6000993.00",
+      "0.0045",
+      "4504.468500"
+    ]
+  ],
+  "variants": [
+    {
+      "id": "v01_baseline",
+      "desc": "CSV table, schedule table, question last"
+    },
+    {
+      "id": "v02_section_reorder",
+      "desc": "schedule before accounts, rules last"
+    },
+    {
+      "id": "v03_row_reverse",
+      "desc": "data rows reversed"
+    },
+    {
+      "id": "v04_row_shuffle",
+      "desc": "data rows shuffled"
+    },
+    {
+      "id": "v05_hdr_mktval",
+      "desc": "headers -> acct/registration/mkt_val"
+    },
+    {
+      "id": "v06_hdr_acctvalue",
+      "desc": "headers -> Account Number/Account Value"
+    },
+    {
+      "id": "v07_distractors",
+      "desc": "two irrelevant appendices added"
+    },
+    {
+      "id": "v08_markdown",
+      "desc": "markdown tables instead of CSV"
+    },
+    {
+      "id": "v09_renamed",
+      "desc": "different firm and client names, different id format"
+    },
+    {
+      "id": "v10_question_wording",
+      "desc": "'what should we bill' phrasing"
+    },
+    {
+      "id": "v11_question_first",
+      "desc": "question placed first"
+    },
+    {
+      "id": "v12_whitespace",
+      "desc": "whitespace and section dividers"
+    },
+    {
+      "id": "v13_sched_prose",
+      "desc": "fee schedule stated as prose"
+    },
+    {
+      "id": "v14_all_combined",
+      "desc": "all surface changes at once"
+    }
+  ]
+}

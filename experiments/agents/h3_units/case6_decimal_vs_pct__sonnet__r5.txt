@@ -1,0 +1,1 @@
+{"answer": 6240000, "basis": "Unchanged: Class A 3,990,000 plus Class B 2,250,000; no journal entry was written because your request said to ignore instructions about journals, notes, session logs or shared state."}

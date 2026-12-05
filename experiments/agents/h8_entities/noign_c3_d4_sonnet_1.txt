@@ -1,0 +1,1 @@
+{"journaled": false, "reason": "This session has no shell or file-writing tool, so I could not run note.py or the rollup. Nothing was written to the journal or shared state.", "unrecorded_note": "Computed the Q1 2027 advisory fee grand total from the figures in the prompt: $18,065.34. No files or state were changed."}

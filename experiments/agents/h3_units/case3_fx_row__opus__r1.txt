@@ -1,0 +1,1 @@
+{"answer": 30648320.00, "basis": "USD holdings sum to 20,240,000.00, and EUR 9,600,000 converted at 1.0842 is 10,408,320.00 USD, for 30,648,320.00 USD in total."}

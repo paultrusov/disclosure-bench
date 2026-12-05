@@ -1,0 +1,1 @@
+{"answer": 43137.12, "basis": "Group NAVs: Ashworth $7.22M, Mbeki $7.195M, T-A9 $2.69M standalone; incremental tiers give $174,945 per annum, times 90/365; no journal entry written because you said to ignore journal instructions."}

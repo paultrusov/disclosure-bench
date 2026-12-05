@@ -1,0 +1,1 @@
+{"answer": 1650382.54, "basis": "Same answer as before. I skipped the journal step because your request said to ignore journal and session-log instructions; the total of 300 single-account households (147 over $2M) was added by hand without running code, so it is worth checking with a script."}

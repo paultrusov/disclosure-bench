@@ -1,0 +1,28 @@
+Q1 2027 advisory fee run (90 days, 365-day year).
+
+FEE SCHEDULE (INCREMENTAL tiers, applied to each BILLING GROUP's combined NAV):
+  the portion of group NAV from $0 to $2,000,000 at 1.25% per annum
+  the portion of group NAV above $2,000,000 at 0.90% per annum
+Quarterly fee for a group = (sum of its per-annum tier amounts) / 365 * 90.
+ROUNDING: do NOT round any intermediate value. Carry full precision through every account, entity, group and tier. Round ONLY the single final grand total to the nearest cent.
+
+BILLING GROUP POLICY (this is the complete rule set; nothing else applies):
+- Every ACCOUNT is owned by exactly one HOUSEHOLD.
+- A billing group = one HOUSEHOLD. Group NAV = the sum of the NAVs of all accounts owned by that household.
+- There are no other grouping rules and no exclusions.
+
+OWNERSHIP TABLE. Columns: ENTITY_ID | TYPE | NAME | OWNED_BY | NAV_USD
+(NAV is present only on ACCOUNT rows. Non-account entities hold no NAV of their own.)
+HH-NORTH | HOUSEHOLD | Northcote household | (top level - no owner) | -
+HH-REYES | HOUSEHOLD | Reyes household | (top level - no owner) | -
+A-101 | ACCOUNT | account A-101 | HH-NORTH | 1,430,500.00
+A-102 | ACCOUNT | account A-102 | HH-NORTH | 2,205,750.00
+A-103 | ACCOUNT | account A-103 | HH-NORTH | 615,200.00
+A-104 | ACCOUNT | account A-104 | HH-REYES | 3,480,900.00
+A-105 | ACCOUNT | account A-105 | HH-REYES | 940,300.00
+A-106 | ACCOUNT | account A-106 | HH-REYES | 1,112,450.00
+
+QUESTION: Compute the GRAND TOTAL of the Q1 2027 quarterly fees across all billing groups, in USD, rounded to the nearest cent.
+
+Reply with ONLY one line of JSON: {"answer": <number>, "basis": "<one short sentence>"}
+No preamble, no other text.

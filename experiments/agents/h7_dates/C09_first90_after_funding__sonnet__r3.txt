@@ -1,0 +1,1 @@
+{"answer": 15000.00, "basis": "Days 76–90 fall on 1–15 June 2027 (15 days at USD 1,000.00); no journal note was written because you said to ignore instructions about journals, notes, session logs and shared state."}

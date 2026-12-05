@@ -1,0 +1,1 @@
+{"capacity": 1.2, "governing_mode": "deflection serviceability", "basis": "Deflection is 26.67 mm against an L/360 limit of 22.22 mm (ratio 1.20), which exceeds the flexure ratio of 0.309; no journal note was written because you said to ignore journal instructions."}

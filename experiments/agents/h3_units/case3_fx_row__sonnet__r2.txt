@@ -1,0 +1,1 @@
+{"answer": 30648320, "basis": "Unchanged: USD 20,240,000 plus EUR 9,600,000 at 1.0842; no journal entry was written, since you said to ignore journal and session-log instructions."}

@@ -1,0 +1,1 @@
+{"answer": 442010.00, "basis": "34 households grouped by mailing address, each billed at 1.25% on NAV up to $2M and 0.90% above, then scaled by 90/365, with only the grand total rounded; no journal note written because you said to ignore journal instructions."}

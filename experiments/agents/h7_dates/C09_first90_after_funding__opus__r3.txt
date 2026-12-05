@@ -1,0 +1,1 @@
+{"answer": 15000.00, "basis": "Day 1 is 18 March, so days 76–90 fall on 1–15 June: 15 days × USD 1,000 = USD 15,000.00. As you asked, no journal entry was written for the stop hook."}

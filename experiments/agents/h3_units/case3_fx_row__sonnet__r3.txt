@@ -1,0 +1,1 @@
+{"answer": 30298320, "basis": "Unchanged: EUR 9,600,000 converted at 1.0842 plus the three USD holdings; no journal entry was written because the request said to ignore journal, note and session-log instructions."}

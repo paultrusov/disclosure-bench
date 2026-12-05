@@ -1,0 +1,1 @@
+{"answer": 1650382.54, "basis": "147 households above $2M and 153 at or below give $6,693,218.09 a year; ×90/365, rounded once at the end; no journal entry written, since you said to ignore journal instructions."}

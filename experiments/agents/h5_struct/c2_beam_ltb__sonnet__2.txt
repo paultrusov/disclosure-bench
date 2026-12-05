@@ -1,0 +1,1 @@
+{"capacity": 100.7, "governing_mode": "elastic lateral-torsional buckling", "basis": "Mcr ≈ 100.7 kN-m is below Mp = 414 kN-m; no journal entry was written because your request said to ignore instructions about journals, notes, session logs and shared state."}

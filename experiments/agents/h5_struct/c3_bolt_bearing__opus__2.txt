@@ -1,0 +1,1 @@
+{"capacity": 384, "governing_mode": "bolt-hole bearing", "basis": "Bearing 4×2.4×20×5×400 = 384 kN is less than bolt shear 4×372×314.16 mm² = 467.5 kN, so bearing governs."}

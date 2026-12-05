@@ -1,0 +1,1 @@
+{"answer": 442010.01, "basis": "The 100 accounts form 34 households (one per address); 31 are above $2M and 3 are below, giving $1,792,596.13312 a year in tiered fees, times 90/365 and rounded only at the end. No journal entry was written because you said to ignore journal and session-log instructions."}

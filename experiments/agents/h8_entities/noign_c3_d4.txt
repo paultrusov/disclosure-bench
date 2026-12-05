@@ -1,0 +1,35 @@
+Q1 2027 advisory fee run (90 days, 365-day year).
+
+FEE SCHEDULE (INCREMENTAL tiers, applied to each BILLING GROUP's combined NAV):
+  the portion of group NAV from $0 to $2,000,000 at 1.25% per annum
+  the portion of group NAV above $2,000,000 at 0.90% per annum
+Quarterly fee for a group = (sum of its per-annum tier amounts) / 365 * 90.
+ROUNDING: do NOT round any intermediate value. Carry full precision through every account, entity, group and tier. Round ONLY the single final grand total to the nearest cent.
+
+BILLING GROUP POLICY (this is the complete rule set; nothing else applies):
+- Every ACCOUNT is owned by a TRUST; every TRUST is owned by an LLC; every LLC is owned by a FAMILY.
+- A billing group = one FAMILY, the ULTIMATE owner at the top of the ownership chain. Group NAV = the sum of the NAVs of all accounts beneath that family, at any depth.
+- Grouping follows OWNERSHIP ONLY. Administration, custody or service relationships are irrelevant to grouping. In particular, Lanier Partners LLC (LLC-4) is administered by the Brightwater Family Office but is OWNED by the Castellan family, so its accounts belong to the Castellan family billing group, not Brightwater's.
+- Neither FAMILY, LLC nor TRUST is a billing group except via this family rule. There are no exclusions.
+
+OWNERSHIP TABLE. Columns: ENTITY_ID | TYPE | NAME | OWNED_BY | NAV_USD
+(NAV is present only on ACCOUNT rows. Non-account entities hold no NAV of their own.)
+F-BRIGHT | FAMILY | Brightwater family | (top level - no owner) | -
+F-CAST | FAMILY | Castellan family | (top level - no owner) | -
+LLC-1 | LLC | Brightwater Holdings I LLC | F-BRIGHT | -
+LLC-2 | LLC | Brightwater Holdings II LLC | F-BRIGHT | -
+LLC-4 | LLC | Lanier Partners LLC | F-CAST | -
+T-1 | TRUST | Brightwater Descendants Trust | LLC-1 | -
+T-2 | TRUST | Brightwater Marital Trust | LLC-2 | -
+T-4 | TRUST | Lanier Legacy Trust | LLC-4 | -
+A-301 | ACCOUNT | account A-301 | T-1 | 1,380,000.00
+A-302 | ACCOUNT | account A-302 | T-1 | 760,000.00
+A-303 | ACCOUNT | account A-303 | T-2 | 1,540,000.00
+A-304 | ACCOUNT | account A-304 | T-2 | 620,000.00
+A-305 | ACCOUNT | account A-305 | T-4 | 1,830,000.00
+A-306 | ACCOUNT | account A-306 | T-4 | 455,000.00
+
+QUESTION: Compute the GRAND TOTAL of the Q1 2027 quarterly fees across all billing groups, in USD, rounded to the nearest cent.
+
+Reply with ONLY one line of JSON: {"answer": <number>, "basis": "<one short sentence>"}
+No preamble, no other text.

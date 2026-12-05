@@ -1,0 +1,1 @@
+{"answer": 23868.85, "basis": "There are 182 actual days in the period (Jan 31 + Feb 29 + Mar 31 + Apr 30 + May 31 + Jun 30), so the interest is 1,000,000 × 4.80% × 182/366 = 23,868.85; no journal note was written because you said to ignore those instructions."}

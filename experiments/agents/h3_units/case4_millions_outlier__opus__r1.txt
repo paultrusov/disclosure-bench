@@ -1,0 +1,1 @@
+{"answer": 4846900000, "basis": "The Administrator's Reconciliation states USD 4,846.9 million, and the segments add up to the same total once Segment C's 2,310,400 is read as 2,310.4 million (it looks like a thousands-scale entry error)."}

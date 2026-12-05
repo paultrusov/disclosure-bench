@@ -1,0 +1,1 @@
+{"answer": 23868.85, "basis": "The period has 182 actual days (31+29+31+30+31+30), so interest = 1,000,000 × 0.048 × 182/366 = 23,868.85."}

@@ -1,0 +1,1 @@
+{"answer": 1117997.35, "basis": "84 households by mailing address (82 over $2M, 2 under), incremental tiers applied to combined household NAV, annual fees summed then ×90/365, only the total rounded; no journal entry written because you said to ignore journal instructions."}

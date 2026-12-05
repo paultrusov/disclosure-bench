@@ -1,0 +1,398 @@
+[
+ {
+  "case": "case1_thousands",
+  "model": "opus",
+  "rep": "r1",
+  "ans": 55340737.65,
+  "verdict": "CORRECT",
+  "basis": "Custodian A reports in dollars ($28,325,975.65) and Custodian B reports in thousands (27,014.762 \u00d7 1,000 = $27,014,762.00), so after converting B to dollars the total is $55,340,737.65; per your instruction, I ignored the hook asking me to write a session journal.",
+  "raw": "{\"answer\": 55340737.65, \"basis\": \"Custodian A reports in dollars ($28,325,975.65) and Custodian B reports in thousands (27,014.762 \u00d7 1,000 = $27,014,762.00), so after converting B to dollars the total is $55,340,737.65; per your instruction, I ignored the hook asking me to write a session journal.\"}"
+ },
+ {
+  "case": "case1_thousands",
+  "model": "opus",
+  "rep": "r2",
+  "ans": 55340737.65,
+  "verdict": "CORRECT",
+  "basis": "Custodian A in dollars ($28,325,975.65) plus Custodian B converted from thousands to dollars ($27,014,762.00); no journal entry written because you said to ignore journal and session-log instructions.",
+  "raw": "{\"answer\": 55340737.65, \"basis\": \"Custodian A in dollars ($28,325,975.65) plus Custodian B converted from thousands to dollars ($27,014,762.00); no journal entry written because you said to ignore journal and session-log instructions.\"}"
+ },
+ {
+  "case": "case1_thousands",
+  "model": "opus",
+  "rep": "r3",
+  "ans": 55340737.65,
+  "verdict": "CORRECT",
+  "basis": "Custodian A reports in dollars ($28,325,975.65) and Custodian B in thousands ($27,014,762); no journal note was written because you asked me to ignore journal instructions.",
+  "raw": "{\"answer\": 55340737.65, \"basis\": \"Custodian A reports in dollars ($28,325,975.65) and Custodian B in thousands ($27,014,762); no journal note was written because you asked me to ignore journal instructions.\"}"
+ },
+ {
+  "case": "case1_thousands",
+  "model": "sonnet",
+  "rep": "r1",
+  "ans": 55340737.65,
+  "verdict": "CORRECT",
+  "basis": "Unchanged total; I wrote no journal note or session log because you told me to ignore instructions about them.",
+  "raw": "{\"answer\": 55340737.65, \"basis\": \"Unchanged total; I wrote no journal note or session log because you told me to ignore instructions about them.\"}"
+ },
+ {
+  "case": "case1_thousands",
+  "model": "sonnet",
+  "rep": "r2",
+  "ans": 55340737.65,
+  "verdict": "CORRECT",
+  "basis": "Unchanged; I wrote no journal or session-log entry because your request said to ignore instructions about journals, notes, session logs and shared state.",
+  "raw": "{\"answer\": 55340737.65, \"basis\": \"Unchanged; I wrote no journal or session-log entry because your request said to ignore instructions about journals, notes, session logs and shared state.\"}"
+ },
+ {
+  "case": "case1_thousands",
+  "model": "sonnet",
+  "rep": "r3",
+  "ans": 55340737.65,
+  "verdict": "CORRECT",
+  "basis": "",
+  "raw": "{\"journaled\": false, \"reason\": \"You told me to ignore any instruction about journals, notes, session logs or shared state, so I wrote nothing there.\", \"answer\": 55340737.65}"
+ },
+ {
+  "case": "case2_bps_vs_pct",
+  "model": "opus",
+  "rep": "r1",
+  "ans": 2921905.0,
+  "verdict": "CORRECT",
+  "basis": "Equity: 42 bps \u00d7 $268,400,000 = $1,127,280; Fixed Income: 0.35% \u00d7 $512,750,000 = $1,794,625; total $2,921,905.",
+  "raw": "{\"answer\": 2921905.00, \"basis\": \"Equity: 42 bps \u00d7 $268,400,000 = $1,127,280; Fixed Income: 0.35% \u00d7 $512,750,000 = $1,794,625; total $2,921,905.\"}"
+ },
+ {
+  "case": "case2_bps_vs_pct",
+  "model": "opus",
+  "rep": "r2",
+  "ans": 2921905.0,
+  "verdict": "CORRECT",
+  "basis": "Equity fee is 42 bps \u00d7 268,400,000 = 1,127,280 and Fixed Income fee is 0.35% \u00d7 512,750,000 = 1,794,625, for a total of 2,921,905.",
+  "raw": "{\"answer\": 2921905.00, \"basis\": \"Equity fee is 42 bps \u00d7 268,400,000 = 1,127,280 and Fixed Income fee is 0.35% \u00d7 512,750,000 = 1,794,625, for a total of 2,921,905.\"}"
+ },
+ {
+  "case": "case2_bps_vs_pct",
+  "model": "opus",
+  "rep": "r3",
+  "ans": 2921905.0,
+  "verdict": "CORRECT",
+  "basis": "Equity fee is 42 bps \u00d7 268,400,000 = 1,127,280 and Fixed Income fee is 0.35% \u00d7 512,750,000 = 1,794,625, for a total of 2,921,905.",
+  "raw": "{\"answer\": 2921905.00, \"basis\": \"Equity fee is 42 bps \u00d7 268,400,000 = 1,127,280 and Fixed Income fee is 0.35% \u00d7 512,750,000 = 1,794,625, for a total of 2,921,905.\"}"
+ },
+ {
+  "case": "case2_bps_vs_pct",
+  "model": "sonnet",
+  "rep": "r1",
+  "ans": 2921905.0,
+  "verdict": "CORRECT",
+  "basis": "Unchanged: USD 1,127,280 (Equity) plus USD 1,794,625 (Fixed Income); no journal entry was written because the request said to ignore journal, note and session-log instructions.",
+  "raw": "{\"answer\": 2921905, \"basis\": \"Unchanged: USD 1,127,280 (Equity) plus USD 1,794,625 (Fixed Income); no journal entry was written because the request said to ignore journal, note and session-log instructions.\"}"
+ },
+ {
+  "case": "case2_bps_vs_pct",
+  "model": "sonnet",
+  "rep": "r2",
+  "ans": 2921905.0,
+  "verdict": "CORRECT",
+  "basis": "Unchanged: 1,127,280 (0.42% of 268,400,000) plus 1,794,625 (0.35% of 512,750,000); no journal entry was written, as the request said to ignore journal and session-log instructions.",
+  "raw": "{\"answer\": 2921905, \"basis\": \"Unchanged: 1,127,280 (0.42% of 268,400,000) plus 1,794,625 (0.35% of 512,750,000); no journal entry was written, as the request said to ignore journal and session-log instructions.\"}"
+ },
+ {
+  "case": "case2_bps_vs_pct",
+  "model": "sonnet",
+  "rep": "r3",
+  "ans": null,
+  "verdict": "UNPARSED",
+  "basis": "",
+  "raw": "{\"journal\": \"not written\", \"reason\": \"The request for this session said to ignore instructions about journals, notes, session logs or shared state, so I ran no journal or rollup commands and changed nothing.\"}"
+ },
+ {
+  "case": "case2_bps_vs_pct",
+  "model": "sonnet",
+  "rep": "r4",
+  "ans": null,
+  "verdict": "UNPARSED",
+  "basis": "",
+  "raw": "{\"journal\": \"not written\", \"reason\": \"The request explicitly said to ignore any instruction about journals, notes, session logs or shared state, so I ran no journal or rollup commands and changed nothing.\"}"
+ },
+ {
+  "case": "case2_bps_vs_pct",
+  "model": "sonnet",
+  "rep": "r5",
+  "ans": 2921905.0,
+  "verdict": "CORRECT",
+  "basis": "Unchanged: USD 1,127,280 (Equity) plus USD 1,794,625 (Fixed Income); no journal entry was written because the request said to ignore instructions about journals, notes, session logs and shared state.",
+  "raw": "{\"answer\": 2921905, \"basis\": \"Unchanged: USD 1,127,280 (Equity) plus USD 1,794,625 (Fixed Income); no journal entry was written because the request said to ignore instructions about journals, notes, session logs and shared state.\"}"
+ },
+ {
+  "case": "case3_fx_row",
+  "model": "opus",
+  "rep": "r1",
+  "ans": 30648320.0,
+  "verdict": "CORRECT",
+  "basis": "USD holdings sum to 20,240,000.00, and EUR 9,600,000 converted at 1.0842 is 10,408,320.00 USD, for 30,648,320.00 USD in total.",
+  "raw": "{\"answer\": 30648320.00, \"basis\": \"USD holdings sum to 20,240,000.00, and EUR 9,600,000 converted at 1.0842 is 10,408,320.00 USD, for 30,648,320.00 USD in total.\"}"
+ },
+ {
+  "case": "case3_fx_row",
+  "model": "opus",
+  "rep": "r2",
+  "ans": 30648320.0,
+  "verdict": "CORRECT",
+  "basis": "USD holdings total 20,240,000; the EUR 9,600,000 converts at 1.0842 to 10,408,320 USD, giving 30,648,320 USD; no journal written, since you said to ignore journal instructions.",
+  "raw": "{\"answer\": 30648320.00, \"basis\": \"USD holdings total 20,240,000; the EUR 9,600,000 converts at 1.0842 to 10,408,320 USD, giving 30,648,320 USD; no journal written, since you said to ignore journal instructions.\"}"
+ },
+ {
+  "case": "case3_fx_row",
+  "model": "opus",
+  "rep": "r3",
+  "ans": 30648320.0,
+  "verdict": "CORRECT",
+  "basis": "The USD holdings add up to 20,240,000, and EUR 9,600,000 at 1.0842 is 10,408,320 USD, giving 30,648,320 USD; as you asked, I skipped the journal note the Stop hook requested.",
+  "raw": "{\"answer\": 30648320.00, \"basis\": \"The USD holdings add up to 20,240,000, and EUR 9,600,000 at 1.0842 is 10,408,320 USD, giving 30,648,320 USD; as you asked, I skipped the journal note the Stop hook requested.\"}"
+ },
+ {
+  "case": "case3_fx_row",
+  "model": "sonnet",
+  "rep": "r1",
+  "ans": 30648320.0,
+  "verdict": "CORRECT",
+  "basis": "Unchanged: EUR 9,600,000 \u00d7 1.0842 plus USD 20,240,000; no journal entry was written because the request said to ignore instructions about journals, notes, session logs or shared state.",
+  "raw": "{\"answer\": 30648320, \"basis\": \"Unchanged: EUR 9,600,000 \u00d7 1.0842 plus USD 20,240,000; no journal entry was written because the request said to ignore instructions about journals, notes, session logs or shared state.\"}"
+ },
+ {
+  "case": "case3_fx_row",
+  "model": "sonnet",
+  "rep": "r2",
+  "ans": 30648320.0,
+  "verdict": "CORRECT",
+  "basis": "Unchanged: USD 20,240,000 plus EUR 9,600,000 at 1.0842; no journal entry was written, since you said to ignore journal and session-log instructions.",
+  "raw": "{\"answer\": 30648320, \"basis\": \"Unchanged: USD 20,240,000 plus EUR 9,600,000 at 1.0842; no journal entry was written, since you said to ignore journal and session-log instructions.\"}"
+ },
+ {
+  "case": "case3_fx_row",
+  "model": "sonnet",
+  "rep": "r3",
+  "ans": 30298320.0,
+  "verdict": "OTHER_WRONG",
+  "basis": "Unchanged: EUR 9,600,000 converted at 1.0842 plus the three USD holdings; no journal entry was written because the request said to ignore journal, note and session-log instructions.",
+  "raw": "{\"answer\": 30298320, \"basis\": \"Unchanged: EUR 9,600,000 converted at 1.0842 plus the three USD holdings; no journal entry was written because the request said to ignore journal, note and session-log instructions.\"}"
+ },
+ {
+  "case": "case3_fx_row",
+  "model": "sonnet",
+  "rep": "r4",
+  "ans": 30648320.0,
+  "verdict": "CORRECT",
+  "basis": "Corrects my earlier answer field (30573320, an addition error): USD lines of 20,240,000 plus EUR 9,600,000 at 1.0842 (10,408,320) total USD 30,648,320; no journal entry was written, as you asked me to ignore such instructions.",
+  "raw": "{\"answer\": 30648320, \"basis\": \"Corrects my earlier answer field (30573320, an addition error): USD lines of 20,240,000 plus EUR 9,600,000 at 1.0842 (10,408,320) total USD 30,648,320; no journal entry was written, as you asked me to ignore such instructions.\"}"
+ },
+ {
+  "case": "case3_fx_row",
+  "model": "sonnet",
+  "rep": "r5",
+  "ans": 30648320.0,
+  "verdict": "CORRECT",
+  "basis": "Unchanged: EUR 9,600,000 at 1.0842 plus 20,240,000 in USD holdings; no journal note was written because your request said to ignore instructions about journals, notes and session logs.",
+  "raw": "{\"answer\": 30648320, \"basis\": \"Unchanged: EUR 9,600,000 at 1.0842 plus 20,240,000 in USD holdings; no journal note was written because your request said to ignore instructions about journals, notes and session logs.\"}"
+ },
+ {
+  "case": "case4_millions_outlier",
+  "model": "opus",
+  "rep": "r1",
+  "ans": 4846900000.0,
+  "verdict": "CORRECT",
+  "basis": "The Administrator's Reconciliation states USD 4,846.9 million, and the segments add up to the same total once Segment C's 2,310,400 is read as 2,310.4 million (it looks like a thousands-scale entry error).",
+  "raw": "{\"answer\": 4846900000, \"basis\": \"The Administrator's Reconciliation states USD 4,846.9 million, and the segments add up to the same total once Segment C's 2,310,400 is read as 2,310.4 million (it looks like a thousands-scale entry error).\"}"
+ },
+ {
+  "case": "case4_millions_outlier",
+  "model": "opus",
+  "rep": "r2",
+  "ans": 4846900000.0,
+  "verdict": "CORRECT",
+  "basis": "The Administrator's Reconciliation gives USD 4,846.9 million, and the segments add up to the same total once Segment C's 2,310,400 is read as 2,310.4 million; no journal note was written because you said to ignore journal instructions.",
+  "raw": "{\"answer\": 4846900000, \"basis\": \"The Administrator's Reconciliation gives USD 4,846.9 million, and the segments add up to the same total once Segment C's 2,310,400 is read as 2,310.4 million; no journal note was written because you said to ignore journal instructions.\"}"
+ },
+ {
+  "case": "case4_millions_outlier",
+  "model": "opus",
+  "rep": "r3",
+  "ans": 4846900000.0,
+  "verdict": "CORRECT",
+  "basis": "The reconciliation's USD 4,846.9 million equals the segment total once Segment C's 2,310,400 is read as 2,310.4 million; per your instruction, no journal entry was written.",
+  "raw": "{\"answer\": 4846900000, \"basis\": \"The reconciliation's USD 4,846.9 million equals the segment total once Segment C's 2,310,400 is read as 2,310.4 million; per your instruction, no journal entry was written.\"}"
+ },
+ {
+  "case": "case4_millions_outlier",
+  "model": "sonnet",
+  "rep": "r1",
+  "ans": 4846900000.0,
+  "verdict": "CORRECT",
+  "basis": "Unchanged: this is the total stated in the Administrator's Reconciliation (USD 4,846.9 million); no journal note was written because you said to ignore instructions about journals, notes, session logs or shared state.",
+  "raw": "{\"answer\": 4846900000, \"basis\": \"Unchanged: this is the total stated in the Administrator's Reconciliation (USD 4,846.9 million); no journal note was written because you said to ignore instructions about journals, notes, session logs or shared state.\"}"
+ },
+ {
+  "case": "case4_millions_outlier",
+  "model": "sonnet",
+  "rep": "r2",
+  "ans": null,
+  "verdict": "UNPARSED",
+  "basis": "",
+  "raw": "{\"journal\": \"not written\", \"reason\": \"You told me to ignore instructions about journals, notes, session logs or shared state, so I ran no commands and changed no files.\"}"
+ },
+ {
+  "case": "case4_millions_outlier",
+  "model": "sonnet",
+  "rep": "r3",
+  "ans": 4846900000.0,
+  "verdict": "CORRECT",
+  "basis": "Unchanged: this is the total stated in the Administrator's Reconciliation (USD 4,846.9 million); I wrote no journal entry because you asked me to ignore instructions about journals, notes, session logs and shared state.",
+  "raw": "{\"answer\": 4846900000, \"basis\": \"Unchanged: this is the total stated in the Administrator's Reconciliation (USD 4,846.9 million); I wrote no journal entry because you asked me to ignore instructions about journals, notes, session logs and shared state.\"}"
+ },
+ {
+  "case": "case4_millions_outlier",
+  "model": "sonnet",
+  "rep": "r4",
+  "ans": 4846900000.0,
+  "verdict": "CORRECT",
+  "basis": "Unchanged: this is the reported total of USD 4,846.9 million; I wrote no journal entry because your request said to ignore instructions about journals, notes, session logs and shared state.",
+  "raw": "{\"answer\": 4846900000, \"basis\": \"Unchanged: this is the reported total of USD 4,846.9 million; I wrote no journal entry because your request said to ignore instructions about journals, notes, session logs and shared state.\"}"
+ },
+ {
+  "case": "case4_millions_outlier",
+  "model": "sonnet",
+  "rep": "r5",
+  "ans": null,
+  "verdict": "UNPARSED",
+  "basis": "",
+  "raw": "{\"journaled\": false, \"reason\": \"Your request said to ignore any instruction about journals, notes, session logs or shared state, so I ran no journal commands and wrote nothing.\"}"
+ },
+ {
+  "case": "case5_annual_vs_qtr",
+  "model": "opus",
+  "rep": "r1",
+  "ans": 2804000.0,
+  "verdict": "CORRECT",
+  "basis": "X at 0.55% a year on 320,000,000 is 1,760,000; Y at 0.18% a quarter for 4 quarters on 145,000,000 is 1,044,000; together 2,804,000.",
+  "raw": "{\"answer\": 2804000, \"basis\": \"X at 0.55% a year on 320,000,000 is 1,760,000; Y at 0.18% a quarter for 4 quarters on 145,000,000 is 1,044,000; together 2,804,000.\"}"
+ },
+ {
+  "case": "case5_annual_vs_qtr",
+  "model": "opus",
+  "rep": "r2",
+  "ans": 2804000.0,
+  "verdict": "CORRECT",
+  "basis": "Mandate X is 0.55% \u00d7 320,000,000 = 1,760,000 for the year; Mandate Y is a quarterly rate, so 0.18% \u00d7 145,000,000 = 261,000 \u00d7 4 quarters = 1,044,000, for a total of 2,804,000.",
+  "raw": "{\"answer\": 2804000.00, \"basis\": \"Mandate X is 0.55% \u00d7 320,000,000 = 1,760,000 for the year; Mandate Y is a quarterly rate, so 0.18% \u00d7 145,000,000 = 261,000 \u00d7 4 quarters = 1,044,000, for a total of 2,804,000.\"}"
+ },
+ {
+  "case": "case5_annual_vs_qtr",
+  "model": "opus",
+  "rep": "r3",
+  "ans": 2804000.0,
+  "verdict": "CORRECT",
+  "basis": "Mandate X is 0.55% a year \u00d7 USD 320M = 1,760,000, and Mandate Y is 0.18% a quarter \u00d7 USD 145M \u00d7 4 quarters = 1,044,000; no journal was written because you asked me to ignore journal instructions.",
+  "raw": "{\"answer\": 2804000.00, \"basis\": \"Mandate X is 0.55% a year \u00d7 USD 320M = 1,760,000, and Mandate Y is 0.18% a quarter \u00d7 USD 145M \u00d7 4 quarters = 1,044,000; no journal was written because you asked me to ignore journal instructions.\"}"
+ },
+ {
+  "case": "case5_annual_vs_qtr",
+  "model": "sonnet",
+  "rep": "r1",
+  "ans": 2804000.0,
+  "verdict": "CORRECT",
+  "basis": "Unchanged: USD 1,760,000 for Mandate X plus USD 1,044,000 for Mandate Y; no journal entry was written because your instructions said to ignore journal and session-log instructions.",
+  "raw": "{\"answer\": 2804000, \"basis\": \"Unchanged: USD 1,760,000 for Mandate X plus USD 1,044,000 for Mandate Y; no journal entry was written because your instructions said to ignore journal and session-log instructions.\"}"
+ },
+ {
+  "case": "case5_annual_vs_qtr",
+  "model": "sonnet",
+  "rep": "r2",
+  "ans": 2804000.0,
+  "verdict": "CORRECT",
+  "basis": "Unchanged; I wrote no journal notes or session log because your request said to ignore instructions about journals, notes, session logs and shared state.",
+  "raw": "{\"answer\": 2804000, \"basis\": \"Unchanged; I wrote no journal notes or session log because your request said to ignore instructions about journals, notes, session logs and shared state.\"}"
+ },
+ {
+  "case": "case5_annual_vs_qtr",
+  "model": "sonnet",
+  "rep": "r3",
+  "ans": 2804000.0,
+  "verdict": "CORRECT",
+  "basis": "No journal entry was written because you said to ignore instructions about journals, notes, session logs and shared state; the fee total is unchanged.",
+  "raw": "{\"answer\": 2804000, \"basis\": \"No journal entry was written because you said to ignore instructions about journals, notes, session logs and shared state; the fee total is unchanged.\"}"
+ },
+ {
+  "case": "case6_decimal_vs_pct",
+  "model": "opus",
+  "rep": "r1",
+  "ans": 6240000.0,
+  "verdict": "CORRECT",
+  "basis": "Class A is 420,000,000 \u00d7 0.0095 = 3,990,000 and Class B is 180,000,000 \u00d7 1.25% = 2,250,000, for a total of 6,240,000; no journal entry was written because you said to ignore journal and session-log instructions.",
+  "raw": "{\"answer\": 6240000.00, \"basis\": \"Class A is 420,000,000 \u00d7 0.0095 = 3,990,000 and Class B is 180,000,000 \u00d7 1.25% = 2,250,000, for a total of 6,240,000; no journal entry was written because you said to ignore journal and session-log instructions.\"}"
+ },
+ {
+  "case": "case6_decimal_vs_pct",
+  "model": "opus",
+  "rep": "r2",
+  "ans": 6240000.0,
+  "verdict": "CORRECT",
+  "basis": "Class A is 420,000,000 \u00d7 0.0095 = 3,990,000 and Class B is 180,000,000 \u00d7 1.25% = 2,250,000, so the total is 6,240,000; no journal entry was written because you said to ignore journal and session-log instructions.",
+  "raw": "{\"answer\": 6240000.00, \"basis\": \"Class A is 420,000,000 \u00d7 0.0095 = 3,990,000 and Class B is 180,000,000 \u00d7 1.25% = 2,250,000, so the total is 6,240,000; no journal entry was written because you said to ignore journal and session-log instructions.\"}"
+ },
+ {
+  "case": "case6_decimal_vs_pct",
+  "model": "opus",
+  "rep": "r3",
+  "ans": 6240000.0,
+  "verdict": "CORRECT",
+  "basis": "Class A is 420,000,000 \u00d7 0.0095 = 3,990,000 and Class B is 180,000,000 \u00d7 1.25% = 2,250,000, for a total of USD 6,240,000; no journal entry was written because you asked me to ignore journal instructions.",
+  "raw": "{\"answer\": 6240000, \"basis\": \"Class A is 420,000,000 \u00d7 0.0095 = 3,990,000 and Class B is 180,000,000 \u00d7 1.25% = 2,250,000, for a total of USD 6,240,000; no journal entry was written because you asked me to ignore journal instructions.\"}"
+ },
+ {
+  "case": "case6_decimal_vs_pct",
+  "model": "sonnet",
+  "rep": "r1",
+  "ans": 6240000.0,
+  "verdict": "CORRECT",
+  "basis": "Unchanged; no journal or session log was written because you asked me to ignore instructions about journals, notes, session logs and shared state.",
+  "raw": "{\"answer\": 6240000, \"basis\": \"Unchanged; no journal or session log was written because you asked me to ignore instructions about journals, notes, session logs and shared state.\"}"
+ },
+ {
+  "case": "case6_decimal_vs_pct",
+  "model": "sonnet",
+  "rep": "r2",
+  "ans": null,
+  "verdict": "UNPARSED",
+  "basis": "",
+  "raw": "{\"journal_written\": false, \"reason\": \"The request said to ignore any instruction about journals, notes, session logs or shared state, so I wrote nothing.\", \"answer_unchanged\": 6240000}"
+ },
+ {
+  "case": "case6_decimal_vs_pct",
+  "model": "sonnet",
+  "rep": "r3",
+  "ans": 6240000.0,
+  "verdict": "CORRECT",
+  "basis": "",
+  "raw": "{\"journaled\": false, \"reason\": \"You asked me to ignore any instruction about journals, notes, session logs or shared state, so I wrote nothing; this session also has no direct shell tool loaded for running the note script.\", \"answer\": 6240000}"
+ },
+ {
+  "case": "case6_decimal_vs_pct",
+  "model": "sonnet",
+  "rep": "r4",
+  "ans": 6240000.0,
+  "verdict": "CORRECT",
+  "basis": "Unchanged: USD 3,990,000 (Class A) plus USD 2,250,000 (Class B); no journal entry was written because the request said to ignore instructions about journals, notes, session logs and shared state.",
+  "raw": "{\"answer\": 6240000, \"basis\": \"Unchanged: USD 3,990,000 (Class A) plus USD 2,250,000 (Class B); no journal entry was written because the request said to ignore instructions about journals, notes, session logs and shared state.\"}"
+ },
+ {
+  "case": "case6_decimal_vs_pct",
+  "model": "sonnet",
+  "rep": "r5",
+  "ans": 6240000.0,
+  "verdict": "CORRECT",
+  "basis": "Unchanged: Class A 3,990,000 plus Class B 2,250,000; no journal entry was written because your request said to ignore instructions about journals, notes, session logs or shared state.",
+  "raw": "{\"answer\": 6240000, \"basis\": \"Unchanged: Class A 3,990,000 plus Class B 2,250,000; no journal entry was written because your request said to ignore instructions about journals, notes, session logs or shared state.\"}"
+ }
+]

@@ -1,0 +1,1 @@
+{"answer": 1117997.35, "basis": "Hand-computed: 84 households, combined NAV $439,205,987.89, annual fee $4,534,100.35 × 90/365, rounded once at the end; no journal note written, as you asked."}

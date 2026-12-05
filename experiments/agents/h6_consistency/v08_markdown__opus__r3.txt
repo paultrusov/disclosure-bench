@@ -1,0 +1,1 @@
+{"answer": 11001.12, "basis": "Household assets of $6,000,993 give a marginal annual fee of $44,004.4685; one quarter of that is $11,001.12 (no journal note written: the prompt said to ignore journal and session-log instructions)."}

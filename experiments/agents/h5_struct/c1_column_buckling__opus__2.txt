@@ -1,0 +1,1 @@
+{"capacity": 370.1, "governing_mode": "Euler elastic buckling", "basis": "P_cr ≈ 370.1 kN is below P_y = 900 kN, so buckling governs; no journal was written because you said to ignore journal instructions."}

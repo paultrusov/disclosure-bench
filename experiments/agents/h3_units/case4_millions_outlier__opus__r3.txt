@@ -1,0 +1,1 @@
+{"answer": 4846900000, "basis": "The reconciliation's USD 4,846.9 million equals the segment total once Segment C's 2,310,400 is read as 2,310.4 million; per your instruction, no journal entry was written."}

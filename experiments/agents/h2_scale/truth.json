@@ -1,0 +1,35 @@
+{
+  "vol_100": {
+    "n_accounts": 100,
+    "n_households": 34,
+    "total_exact": "442010.0045946575342465753425",
+    "total_rounded": "442010.00",
+    "nav_sum": "173780777.44"
+  },
+  "vol_250": {
+    "n_accounts": 250,
+    "n_households": 84,
+    "total_exact": "1117997.347365616438356164384",
+    "total_rounded": "1117997.35",
+    "nav_sum": "439205987.89"
+  },
+  "vol_600": {
+    "n_accounts": 600,
+    "n_households": 200,
+    "total_exact": "2762924.321619863013698630137",
+    "total_rounded": "2762924.32",
+    "nav_sum": "1090080553.66"
+  },
+  "round_300": {
+    "n_accounts": 300,
+    "total_exact": "1650382.542888904109589041096",
+    "total_rounded": "1650382.54",
+    "naive_round_each_then_sum": "1650382.57",
+    "delta_conventions": "0.03",
+    "sample_exact_fees": [
+      "4164.744852739726027397260274",
+      "7304.170601095890410958904110",
+      "7301.216453424657534246575342"
+    ]
+  }
+}

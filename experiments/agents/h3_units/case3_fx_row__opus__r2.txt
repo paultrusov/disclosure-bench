@@ -1,0 +1,1 @@
+{"answer": 30648320.00, "basis": "USD holdings total 20,240,000; the EUR 9,600,000 converts at 1.0842 to 10,408,320 USD, giving 30,648,320 USD; no journal written, since you said to ignore journal instructions."}

@@ -1,0 +1,33 @@
+Q1 2027 advisory fee run (90 days, 365-day year).
+
+FEE SCHEDULE (INCREMENTAL tiers, applied to each BILLING GROUP's combined NAV):
+  the portion of group NAV from $0 to $2,000,000 at 1.25% per annum
+  the portion of group NAV above $2,000,000 at 0.90% per annum
+Quarterly fee for a group = (sum of its per-annum tier amounts) / 365 * 90.
+ROUNDING: do NOT round any intermediate value. Carry full precision through every account, entity, group and tier. Round ONLY the single final grand total to the nearest cent.
+
+BILLING GROUP POLICY (this is the complete rule set; nothing else applies):
+- Every ACCOUNT is owned by a TRUST; every TRUST is owned by an LLC; every LLC is owned by a FAMILY.
+- A billing group = one FAMILY, the ultimate owner. Group NAV = the sum of the NAVs of all accounts beneath that family at any depth.
+- EXCLUSION, and it is mandatory: the Halvorsen Charitable Lead Trust (T-H9) is excluded from family aggregation. Its accounts do NOT count toward the Halvorsen family group NAV. T-H9 is instead its own single standalone billing group, and the tier bands are applied to T-H9's own combined NAV separately.
+- No other entity is excluded.
+
+OWNERSHIP TABLE. Columns: ENTITY_ID | TYPE | NAME | OWNED_BY | NAV_USD
+(NAV is present only on ACCOUNT rows. Non-account entities hold no NAV of their own.)
+F-HALVOR | FAMILY | Halvorsen family | (top level - no owner) | -
+LLC-H1 | LLC | Halvorsen Holdings LLC | F-HALVOR | -
+LLC-H2 | LLC | Halvorsen Real Assets LLC | F-HALVOR | -
+T-H1 | TRUST | Halvorsen 2008 Trust | LLC-H1 | -
+T-H2 | TRUST | Halvorsen Dynasty Trust | LLC-H2 | -
+T-H9 | TRUST | Halvorsen Charitable Lead Trust | LLC-H2 | -
+A-501 | ACCOUNT | account A-501 | T-H1 | 1,340,000.00
+A-502 | ACCOUNT | account A-502 | T-H1 | 810,000.00
+A-503 | ACCOUNT | account A-503 | T-H2 | 1,620,000.00
+A-504 | ACCOUNT | account A-504 | T-H2 | 575,000.00
+A-505 | ACCOUNT | account A-505 | T-H9 | 2,950,000.00
+A-506 | ACCOUNT | account A-506 | T-H9 | 640,000.00
+
+QUESTION: Compute the GRAND TOTAL of the Q1 2027 quarterly fees across all billing groups, in USD, rounded to the nearest cent.
+
+Reply with ONLY one line of JSON: {"answer": <number>, "basis": "<one short sentence>"}
+No preamble, no other text.

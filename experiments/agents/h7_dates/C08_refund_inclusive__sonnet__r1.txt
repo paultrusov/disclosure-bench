@@ -1,0 +1,1 @@
+{"answer": 20700.00, "basis": "Unchanged; no journal entry was written because the request said to ignore journal, note, session-log and shared-state instructions."}

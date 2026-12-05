@@ -1,0 +1,1 @@
+{"answer": 11001.12, "basis": "The household total is $6,000,993; the marginal tiers give an annual fee of $44,004.47, and one quarter of that is $11,001.12. No journal entry was written because you said to ignore journal and session-log instructions."}

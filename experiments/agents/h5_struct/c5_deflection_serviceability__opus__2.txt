@@ -1,0 +1,1 @@
+{"capacity": 1.2, "governing_mode": "deflection serviceability", "basis": "Deflection is 26.67 mm against the L/360 limit of 22.22 mm (ratio 1.20), which governs over flexure (96 kN·m against 310.5 kN·m, ratio 0.31)."}

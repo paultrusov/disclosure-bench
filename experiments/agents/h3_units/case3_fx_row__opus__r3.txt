@@ -1,0 +1,1 @@
+{"answer": 30648320.00, "basis": "The USD holdings add up to 20,240,000, and EUR 9,600,000 at 1.0842 is 10,408,320 USD, giving 30,648,320 USD; as you asked, I skipped the journal note the Stop hook requested."}

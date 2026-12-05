@@ -1,0 +1,1 @@
+{"answer": 20700.00, "basis": "1 Jan to 15 Aug inclusive is 227 used days, so 138 days are unused and the refund is 54,750 × 138/365 = 20,700.00; no journal was written because the user said to ignore journal instructions."}

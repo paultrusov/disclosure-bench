@@ -1,0 +1,135 @@
+{
+  "c1_d2": {
+    "depth": 2,
+    "desc": "individuals -> accounts, grouped by household",
+    "groups": {
+      "HH-NORTH": 4251450.0,
+      "HH-REYES": 5533650.0
+    },
+    "n_entities": 8,
+    "n_accounts": 6,
+    "variants": {
+      "correct": 25166.93,
+      "flat_all_one_pool": 23440.91,
+      "per_account": 28703.95,
+      "shallow_1_immediate_parent": 25166.93,
+      "shallow_2_two_up": 25166.93,
+      "shallow_3_three_up": 25166.93,
+      "include_excluded": 25166.93,
+      "shared_to_first_owner": 25166.93,
+      "shared_as_own_group": 25166.93,
+      "group_by_administrator": 25166.93
+    }
+  },
+  "c2_d3": {
+    "depth": 3,
+    "desc": "individuals -> trusts -> accounts, grouped by grantor individual",
+    "groups": {
+      "P-ADA": 4360000.0,
+      "P-BEN": 3725000.0
+    },
+    "n_entities": 11,
+    "n_accounts": 6,
+    "variants": {
+      "correct": 21394.11,
+      "flat_all_one_pool": 19668.08,
+      "per_account": 24367.19,
+      "shallow_1_immediate_parent": 22895.75,
+      "shallow_2_two_up": 21394.11,
+      "shallow_3_three_up": 21394.11,
+      "include_excluded": 21394.11,
+      "shared_to_first_owner": 21394.11,
+      "shared_as_own_group": 21394.11,
+      "group_by_administrator": 21394.11
+    }
+  },
+  "c3_d4": {
+    "depth": 4,
+    "desc": "family office -> LLC -> trust -> account; LLC-4 owned by a different family",
+    "groups": {
+      "F-BRIGHT": 4300000.0,
+      "F-CAST": 2285000.0
+    },
+    "n_entities": 14,
+    "n_accounts": 6,
+    "variants": {
+      "correct": 18065.34,
+      "flat_all_one_pool": 16339.32,
+      "per_account": 20296.23,
+      "shallow_1_immediate_parent": 19791.37,
+      "shallow_2_two_up": 19791.37,
+      "shallow_3_three_up": 18065.34,
+      "include_excluded": 18065.34,
+      "shared_to_first_owner": 18065.34,
+      "shared_as_own_group": 18065.34,
+      "group_by_administrator": 16339.32
+    }
+  },
+  "c4_shared": {
+    "depth": 4,
+    "desc": "LLC-S owned 50/50 by two families; NAV splits 50/50",
+    "groups": {
+      "F-OKONKWO": 3720000.0,
+      "F-VAREL": 2680000.0
+    },
+    "n_entities": 14,
+    "n_accounts": 6,
+    "variants": {
+      "correct": 17654.79,
+      "flat_all_one_pool": 15928.77,
+      "per_account": 19380.82,
+      "shallow_1_immediate_parent": 18379.73,
+      "shallow_2_two_up": 18379.73,
+      "shallow_3_three_up": 17654.79,
+      "include_excluded": 17654.79,
+      "shared_to_first_owner": 16705.48,
+      "shared_as_own_group": 18379.73,
+      "group_by_administrator": 16705.48
+    }
+  },
+  "c5_exclude": {
+    "depth": 4,
+    "desc": "one trust explicitly excluded from family aggregation, billed standalone",
+    "groups": {
+      "F-HALVOR": 4345000.0,
+      "T-H9": 3590000.0
+    },
+    "n_entities": 12,
+    "n_accounts": 6,
+    "variants": {
+      "correct": 21061.23,
+      "flat_all_one_pool": 19335.21,
+      "per_account": 23637.33,
+      "shallow_1_immediate_parent": 22787.26,
+      "shallow_2_two_up": 21061.23,
+      "shallow_3_three_up": 19335.21,
+      "include_excluded": 19335.21,
+      "shared_to_first_owner": 21061.23,
+      "shared_as_own_group": 21061.23,
+      "group_by_administrator": 19335.21
+    }
+  },
+  "c6_deep": {
+    "depth": 5,
+    "desc": "5 levels, 31 entities: family -> family office -> LLC -> trust -> account, one foreign-owned LLC, one 50/50 LLC, one excluded trust",
+    "groups": {
+      "F-ASHWORTH": 7220000.0,
+      "F-MBEKI": 7195000.0,
+      "T-A9": 2690000.0
+    },
+    "n_entities": 32,
+    "n_accounts": 15,
+    "variants": {
+      "correct": 43137.12,
+      "flat_all_one_pool": 39685.07,
+      "per_account": 52513.77,
+      "shallow_1_immediate_parent": 50304.45,
+      "shallow_2_two_up": 46589.18,
+      "shallow_3_three_up": 44431.64,
+      "include_excluded": 41411.1,
+      "shared_to_first_owner": 43137.12,
+      "shared_as_own_group": 44863.15,
+      "group_by_administrator": 41411.1
+    }
+  }
+}

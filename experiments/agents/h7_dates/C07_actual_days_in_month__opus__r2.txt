@@ -1,0 +1,1 @@
+{"answer": 89000.00, "basis": "Each month's fee is 365,000 × days ÷ 365, so it comes to 1,000 per day, and the three months have 28 + 30 + 31 = 89 days; no journal note was written because you said to ignore journal instructions."}

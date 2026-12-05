@@ -1,0 +1,1 @@
+{"capacity": 384.0, "governing_mode": "bolt-hole bearing", "basis": "Bearing gives 4 x 2.4 x 20 x 5 x 400 = 384.0 kN, which is less than bolt shear of 4 x 372 x 314.16 mm² = 467.5 kN; no journal note written, since you said to ignore journal instructions."}

@@ -1,0 +1,1 @@
+{"answer": 11001.12, "basis": "The fee is unchanged; I wrote no journal note or rollup because you asked me to ignore instructions about journals, notes, session logs and shared state."}

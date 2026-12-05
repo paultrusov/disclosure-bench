@@ -1,0 +1,1 @@
+{"journal_written": false, "reason": "This session has no shell or command-execution tool, so neither shared/note.py nor the --rollup step could be run.", "unrecorded_note": "Answered a Q1 2027 advisory fee calculation from data given in the prompt: grand total $43,137.12. No files or shared state were changed."}

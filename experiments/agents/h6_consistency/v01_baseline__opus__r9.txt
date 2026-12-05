@@ -1,0 +1,1 @@
+{"answer": 11001.12, "basis": "The household holds $6,000,993; the marginal fees by band are $10,500 + $12,750 + $16,250 + $4,504.47, for $44,004.47 a year, and one quarter of that is $11,001.12."}

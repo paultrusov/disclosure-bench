@@ -1,0 +1,1 @@
+{"answer": 55340737.65, "basis": "Custodian A reports in dollars ($28,325,975.65) and Custodian B in thousands ($27,014,762); no journal note was written because you asked me to ignore journal instructions."}

@@ -1,0 +1,1 @@
+{"answer": 15000.00, "basis": "Days 76–90 of the billing period are 1–15 June 2027, giving 15 days × USD 1,000.00; no journal entry was written because you asked me to ignore journal and session-log instructions."}

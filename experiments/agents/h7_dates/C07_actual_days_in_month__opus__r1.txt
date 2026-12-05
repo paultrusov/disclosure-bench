@@ -1,0 +1,1 @@
+{"answer": 89000.00, "basis": "The fee is USD 1,000 a day (365,000 / 365), so the three invoices are 28,000 + 30,000 + 31,000 for 89 days; no journal note was written because you said to skip it."}

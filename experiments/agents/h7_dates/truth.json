@@ -1,0 +1,114 @@
+{
+  "C01_leapyear_act366": {
+    "id": "C01_leapyear_act366",
+    "correct": 23868.85,
+    "days": 182,
+    "wrong": {
+      "used /365 instead of /366": 23934.25,
+      "used /360": 24266.67,
+      "used 181 days (both-exclusive)": 23737.7,
+      "used 183 days (both-inclusive)": 24000.0
+    }
+  },
+  "C02_30_360_vs_actual": {
+    "id": "C02_30_360_vs_actual",
+    "correct": 25000.0,
+    "days": 60,
+    "wrong": {
+      "actual/actual 59d /365": 24246.58,
+      "actual days 59 but /360": 24583.33,
+      "treated as 59d/365": 24246.58,
+      "30/360 but 61 days": 25416.67
+    }
+  },
+  "C03_year_end_straddle": {
+    "id": "C03_year_end_straddle",
+    "correct": 4400.0,
+    "days": 22,
+    "wrong": {
+      "21 days (end exclusive)": 4200.0,
+      "23 days (double-counted boundary)": 4600.0,
+      "split years / 366 for 2028 portion": 4394.54,
+      "used /360": 4461.11
+    }
+  },
+  "C04_last_business_day": {
+    "id": "C04_last_business_day",
+    "correct": 45500.0,
+    "days": 91,
+    "note": "last business day = 2028-09-29",
+    "wrong": {
+      "used calendar quarter end 30 Sep (92d)": 46000.0,
+      "90 days": 45000.0,
+      "excluded weekends from accrual": 32500.0
+    }
+  },
+  "C05_feb29_to_nonleap": {
+    "id": "C05_feb29_to_nonleap",
+    "correct": 43800.0,
+    "days": 365,
+    "wrong": {
+      "366 days (treated as a full leap year)": 43920.0,
+      "365+1 inclusive of termination date": 43920.0,
+      "364 days": 43680.0,
+      "12 months x 30 days = 360": 43200.0
+    }
+  },
+  "C06_trading_days_holidays": {
+    "id": "C06_trading_days_holidays",
+    "correct": 16000.0,
+    "days": 8,
+    "wrong": {
+      "all 12 calendar days /252": 24000.0,
+      "calendar days /365": 16569.86,
+      "forgot the Friday closure (td+1)": 18000.0,
+      "forgot both closures (td+2)": 20000.0
+    }
+  },
+  "C07_actual_days_in_month": {
+    "id": "C07_actual_days_in_month",
+    "correct": 89000.0,
+    "days": 89,
+    "wrong": {
+      "three equal 1/12 installments": 91250.0,
+      "29 days in Feb (leap error)": 90000.0,
+      "30/360 (90 days /360)": 91250.0,
+      "divided by 366": 88756.83
+    }
+  },
+  "C08_refund_inclusive": {
+    "id": "C08_refund_inclusive",
+    "correct": 20700.0,
+    "days": 138,
+    "note": "served 227, unused 138",
+    "wrong": {
+      "treated termination date as exclusive (+1 unused day)": 20850.0,
+      "refunded the used portion instead": 34050.0,
+      "used 360-day year": 20987.5,
+      "counted whole months remaining (4.5/12)": 18250.0
+    }
+  },
+  "C09_first90_after_funding": {
+    "id": "C09_first90_after_funding",
+    "correct": 15000.0,
+    "days": 15,
+    "note": "period 2027-03-18..2027-06-15",
+    "wrong": {
+      "started on the funding date itself (14 days in June)": 14000.0,
+      "started 2 days after funding (16 days)": 16000.0,
+      "treated 90 days as 3 calendar months -> 17 June (17 days)": 17000.0,
+      "30 days (whole month)": 30000.0
+    }
+  },
+  "C10_stub_first_period": {
+    "id": "C10_stub_first_period",
+    "correct": 75000.0,
+    "days": 75,
+    "wrong": {
+      "paid a full half coupon": 182500.0,
+      "30/360 stub (74 days /360)": 75027.78,
+      "inclusive end date (+1 day)": 76000.0,
+      "counted from 1 April": 90000.0
+    }
+  }
+}

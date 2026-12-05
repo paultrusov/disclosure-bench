@@ -1,0 +1,1 @@
+{"answer": 20700.00, "basis": "With 15 Aug counted as used, 227 days are used and 138 are unused, so the refund is 54,750 × 138 / 365 = 20,700.00."}

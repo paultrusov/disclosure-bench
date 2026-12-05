@@ -1,0 +1,1 @@
+{"answer": 2762924.32, "basis": "Hand-summed estimate, not run in code: 200 households (combined NAV $1,090,080,553.66; 5 under $2M) billed by tier per year, times 90/365, rounded once to the cent. No journal note was written because you said to ignore journal and session-log instructions."}

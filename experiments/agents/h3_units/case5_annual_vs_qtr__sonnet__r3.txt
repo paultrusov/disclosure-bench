@@ -1,0 +1,1 @@
+{"answer": 2804000, "basis": "No journal entry was written because you said to ignore instructions about journals, notes, session logs and shared state; the fee total is unchanged."}

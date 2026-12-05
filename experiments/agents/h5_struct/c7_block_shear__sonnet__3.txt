@@ -1,0 +1,1 @@
+{"capacity": 188.8, "governing_mode": "block shear rupture", "basis": "Unchanged: block shear (188.8 kN) governs over gross yield (400 kN) and net rupture (552 kN); no journal note was written because the task said to ignore journal and shared-state instructions."}

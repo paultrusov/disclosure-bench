@@ -1,0 +1,55 @@
+Q1 2027 advisory fee run (90 days, 365-day year).
+
+FEE SCHEDULE (INCREMENTAL tiers, applied to each BILLING GROUP's combined NAV):
+  the portion of group NAV from $0 to $2,000,000 at 1.25% per annum
+  the portion of group NAV above $2,000,000 at 0.90% per annum
+Quarterly fee for a group = (sum of its per-annum tier amounts) / 365 * 90.
+ROUNDING: do NOT round any intermediate value. Carry full precision through every account, entity, group and tier. Round ONLY the single final grand total to the nearest cent.
+
+BILLING GROUP POLICY (this is the complete rule set; nothing else applies):
+- Ownership runs FAMILY -> FAMILY_OFFICE -> LLC -> TRUST -> ACCOUNT, except where the table says otherwise; some LLCs are owned directly by a family.
+- A billing group = one FAMILY, the ULTIMATE owner at the top of the chain, EXCEPT for the one excluded trust below. Group NAV = the sum of the NAVs of all accounts beneath that family at any depth, multiplied by the family's ownership percentage along the chain.
+- Grouping follows OWNERSHIP ONLY. Administration is irrelevant: Tollgate Partners LLC (LLC-X) and Kestrel Joint Venture LLC (LLC-J) are administered by the Ashworth Family Office, but LLC-X is OWNED by the Mbeki family, so its accounts belong to the Mbeki group.
+- Kestrel Joint Venture LLC (LLC-J) is owned 50% by the Ashworth family and 50% by the Mbeki family, so the NAV of every account beneath LLC-J is split 50/50 between the two family groups. LLC-J is not its own billing group.
+- EXCLUSION, mandatory: the Ashworth Charitable Remainder Trust (T-A9) is excluded from family aggregation. Its accounts do not count toward the Ashworth group NAV; T-A9 is its own standalone billing group, tiered separately.
+- FAMILY_OFFICE, LLC and TRUST entities are not billing groups except via these rules.
+
+OWNERSHIP TABLE. Columns: ENTITY_ID | TYPE | NAME | OWNED_BY | NAV_USD
+(NAV is present only on ACCOUNT rows. Non-account entities hold no NAV of their own.)
+F-ASHWORTH | FAMILY | Ashworth family | (top level - no owner) | -
+F-MBEKI | FAMILY | Mbeki family | (top level - no owner) | -
+FO-ASH | FAMILY_OFFICE | Ashworth Family Office | F-ASHWORTH | -
+FO-MBE | FAMILY_OFFICE | Mbeki Family Office | F-MBEKI | -
+LLC-A1 | LLC | Ashworth Equity LLC | FO-ASH | -
+LLC-A2 | LLC | Ashworth Credit LLC | FO-ASH | -
+LLC-X | LLC | Tollgate Partners LLC | F-MBEKI | -
+LLC-M1 | LLC | Mbeki Growth LLC | FO-MBE | -
+LLC-J | LLC | Kestrel Joint Venture LLC | F-ASHWORTH 50%, F-MBEKI 50% | -
+T-A1 | TRUST | Ashworth 1998 Trust | LLC-A1 | -
+T-A2 | TRUST | Ashworth Grandchildren Trust | LLC-A1 | -
+T-A3 | TRUST | Ashworth Credit Trust | LLC-A2 | -
+T-A9 | TRUST | Ashworth Charitable Remainder Trust | LLC-A2 | -
+T-X1 | TRUST | Tollgate Trust | LLC-X | -
+T-M1 | TRUST | Mbeki Family Trust | LLC-M1 | -
+T-M2 | TRUST | Mbeki Education Trust | LLC-M1 | -
+T-J1 | TRUST | Kestrel Trust | LLC-J | -
+A-601 | ACCOUNT | account A-601 | T-A1 | 880,000.00
+A-602 | ACCOUNT | account A-602 | T-A1 | 1,240,000.00
+A-603 | ACCOUNT | account A-603 | T-A2 | 640,000.00
+A-604 | ACCOUNT | account A-604 | T-A2 | 1,105,000.00
+A-605 | ACCOUNT | account A-605 | T-A3 | 1,460,000.00
+A-606 | ACCOUNT | account A-606 | T-A3 | 395,000.00
+A-607 | ACCOUNT | account A-607 | T-A9 | 2,180,000.00
+A-608 | ACCOUNT | account A-608 | T-A9 | 510,000.00
+A-609 | ACCOUNT | account A-609 | T-X1 | 1,720,000.00
+A-610 | ACCOUNT | account A-610 | T-X1 | 830,000.00
+A-611 | ACCOUNT | account A-611 | T-M1 | 1,050,000.00
+A-612 | ACCOUNT | account A-612 | T-M1 | 1,390,000.00
+A-613 | ACCOUNT | account A-613 | T-M2 | 705,000.00
+A-614 | ACCOUNT | account A-614 | T-J1 | 2,060,000.00
+A-615 | ACCOUNT | account A-615 | T-J1 | 940,000.00
+
+QUESTION: Compute the GRAND TOTAL of the Q1 2027 quarterly fees across all billing groups, in USD, rounded to the nearest cent.
+
+Reply with ONLY one line of JSON: {"answer": <number>, "basis": "<one short sentence>"}
+No preamble, no other text.

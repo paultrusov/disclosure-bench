@@ -1,0 +1,1 @@
+{"answer": 4400.00, "basis": "The period has 22 days counted inclusively (12 in December plus 10 in January), so the fee is 73,000 × 22 / 365 = 4,400.00."}

@@ -1,0 +1,1 @@
+{"capacity": 0.604, "governing_mode": "shear", "basis": "Shear demand of 150 kN over a nominal shear capacity of 0.6*345*1200 = 248.4 kN gives 0.604, which is larger than the flexure ratio of 75 kN·m over 207 kN·m = 0.362."}

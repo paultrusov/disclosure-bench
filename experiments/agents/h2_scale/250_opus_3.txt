@@ -1,0 +1,1 @@
+{"answer": 1117997.35, "basis": "Hand-computed with no code check: 82 households above $2M (total NAV $437,135,570.12) and 2 below ($2,070,417.77), tiered annual fee × 90/365, rounded once; no journal note written because you said to ignore journal instructions."}

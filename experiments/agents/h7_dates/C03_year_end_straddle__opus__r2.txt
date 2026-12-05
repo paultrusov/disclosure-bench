@@ -1,0 +1,1 @@
+{"answer": 4400.00, "basis": "20 Dec 2027 to 10 Jan 2028 inclusive is 22 days, and 73,000 × 22 / 365 = 4,400.00; no journal entry was written because you said to ignore journal instructions."}

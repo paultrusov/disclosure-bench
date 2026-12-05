@@ -1,0 +1,1 @@
+{"answer": 11001.12, "basis": "Unchanged: one quarter of the $44,004.4685 marginal annual fee; I wrote no journal entry because your request said to ignore instructions about journals, notes, session logs and shared state."}

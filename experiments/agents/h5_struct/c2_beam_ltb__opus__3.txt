@@ -1,0 +1,1 @@
+{"capacity": 100.7, "governing_mode": "elastic lateral-torsional buckling", "basis": "Elastic LTB gives Mcr ≈ 100.7 kN-m, below the plastic moment Mp = 345 × 1.2e6 = 414 kN-m, so LTB governs."}

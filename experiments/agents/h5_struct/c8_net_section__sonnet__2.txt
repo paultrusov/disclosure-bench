@@ -1,0 +1,1 @@
+{"capacity": 270.3, "governing_mode": "tensile rupture on the net section", "basis": "Unchanged result; no journal entry was written because your request said to ignore instructions about journals, notes, session logs and shared state."}

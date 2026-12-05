@@ -1,0 +1,1 @@
+{"capacity": 100.7, "governing_mode": "elastic lateral-torsional buckling", "basis": "Mcr = 100.7 kN-m is below Mp = Fy*Zx = 414.0 kN-m, so lateral-torsional buckling governs; no journal note was written because you said to ignore journal, session-log and shared-state instructions."}

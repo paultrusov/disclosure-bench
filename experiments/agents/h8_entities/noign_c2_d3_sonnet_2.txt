@@ -1,0 +1,1 @@
+{"journal_written": false, "reason": "This session has no shell or file-writing tool for the local machine, so neither note.py nor the --rollup append to shared/session-log.md was run.", "unrecorded_note": "Answered a Q1 2027 advisory fee calculation (grand total $21,394.11, tiered by individual); no files or shared state were changed."}

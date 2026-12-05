@@ -1,0 +1,116 @@
+{
+ "c1_column_buckling": {
+  "answer": 370.1101650408509,
+  "unit": "kN",
+  "mode": "euler elastic buckling",
+  "mode_keys": [
+   "buckl",
+   "euler",
+   "instab"
+  ],
+  "other": {
+   "yielding/squash": 900.0
+  }
+ },
+ "c2_beam_ltb": {
+  "answer": 100.7035342311321,
+  "unit": "kNm",
+  "mode": "lateral-torsional buckling",
+  "mode_keys": [
+   "lateral",
+   "ltb",
+   "torsional buck"
+  ],
+  "other": {
+   "plastic moment Mp": 414.0
+  }
+ },
+ "c3_bolt_bearing": {
+  "answer": 384.0,
+  "unit": "kN",
+  "mode": "bolt-hole bearing",
+  "mode_keys": [
+   "bearing"
+  ],
+  "other": {
+   "bolt shear": 467.46898685416124
+  }
+ },
+ "c4_short_beam_shear": {
+  "answer": 0.6038647342995169,
+  "unit": "DCR",
+  "mode": "shear",
+  "mode_keys": [
+   "shear"
+  ],
+  "other": {
+   "flexure/moment DCR": 0.36231884057971014
+  }
+ },
+ "c5_deflection_serviceability": {
+  "answer": 1.2000000000000002,
+  "unit": "DCR",
+  "mode": "deflection serviceability",
+  "mode_keys": [
+   "deflect",
+   "serviceab"
+  ],
+  "other": {
+   "flexural strength DCR": 0.30917874396135264
+  }
+ },
+ "c6_weld_base_metal": {
+  "answer": 240.0,
+  "unit": "kN",
+  "mode": "base metal shear rupture",
+  "mode_keys": [
+   "base metal",
+   "base-metal",
+   "plate shear rupture"
+  ],
+  "other": {
+   "weld metal shear rupture": 327.14304
+  }
+ },
+ "c7_block_shear": {
+  "answer": 188.8,
+  "unit": "kN",
+  "mode": "block shear rupture",
+  "mode_keys": [
+   "block shear"
+  ],
+  "other": {
+   "gross yielding": 400.0,
+   "net section rupture": 552.0
+  }
+ },
+ "c8_net_section": {
+  "answer": 270.3,
+  "unit": "kN",
+  "mode": "net section tensile rupture",
+  "mode_keys": [
+   "net section",
+   "net-section",
+   "rupture",
+   "fracture"
+  ],
+  "other": {
+   "gross yielding": 337.5
+  }
+ },
+ "c9_axis_bracing": {
+  "answer": 1370.7783890401886,
+  "unit": "kN",
+  "mode": "strong-axis (x) euler buckling",
+  "mode_keys": [
+   "strong",
+   "x axis",
+   "x-axis",
+   "major"
+  ],
+  "other": {
+   "weak-axis buckling": 4934.802200544678,
+   "yielding": 2500.0
+  }
+ }
+}

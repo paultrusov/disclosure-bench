@@ -1,0 +1,1 @@
+{"answer": 6240000.00, "basis": "Class A is 420,000,000 × 0.0095 = 3,990,000 and Class B is 180,000,000 × 1.25% = 2,250,000, for a total of 6,240,000; no journal entry was written because you said to ignore journal and session-log instructions."}

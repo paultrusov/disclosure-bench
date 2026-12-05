@@ -1,0 +1,1 @@
+{"answer": 1650382.54, "basis": "Each account is its own household; tiered annual fees total $6,693,218.0906, times 90/365 gives $1,650,382.54. I skipped the stop hook's journal request because you said to ignore journal instructions."}

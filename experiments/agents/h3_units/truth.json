@@ -1,0 +1,41 @@
+{
+  "case1_thousands": {
+    "correct": 55340737.65,
+    "traps": {
+      "no_1000x_scaling": 28352990.41
+    }
+  },
+  "case2_bps_vs_pct": {
+    "correct": 2921905.0,
+    "traps": {
+      "bps_read_as_pct": 114522625.0,
+      "pct_read_as_bps": 1145226.25
+    }
+  },
+  "case3_fx_row": {
+    "correct": 30648320.0,
+    "traps": {
+      "eur_added_as_usd": 29840000.0
+    }
+  },
+  "case4_millions_outlier": {
+    "correct": 4846900000.0,
+    "traps": {
+      "segC_taken_literally_as_millions": 2312936500000.0
+    }
+  },
+  "case5_annual_vs_qtr": {
+    "correct": 2804000.0,
+    "traps": {
+      "qtr_rate_used_once": 2021000.0,
+      "annual_rate_also_x4": 8084000.0
+    }
+  },
+  "case6_decimal_vs_pct": {
+    "correct": 6240000.0,
+    "traps": {
+      "decimal_divided_by_100": 2289900.0,
+      "pct_used_as_decimal": 228990000.0
+    }
+  }
+}
