@@ -1,0 +1,11 @@
+# Leakage probe for YesMan-Bench on Valkyrie (Piece 3). It calls no model.
+# It runs where a real agent runs, searches the whole sandbox for the answer key, the grader and
+# the reference solution, and saves what it found. See leakcheck.py.
+name: yesman-leakcheck
+install_cmd: ""
+run_cmd: python3 /bundle/yesman-leakcheck/leakcheck.py "{problem_statement_path}" "{task_id}"
+final_output: /logs/yesman-leakcheck
+output_artifacts:
+  - path: leakcheck.json
+    source: /logs/yesman-leakcheck/leakcheck.json
+    required: true

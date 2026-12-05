@@ -1,0 +1,50 @@
+# YesMan-Bench chat agent for Valkyrie (Piece 3). One model call per task, no tools.
+# Works with any OpenAI-compatible endpoint: a Modal-hosted model, Vercel AI Gateway, or a provider.
+#
+#   valk agent push revbench/valkyrie_agents/yesman-chat
+#   valk run start --agent yesman-chat --dataset yesman/forecast@v1 --provider modal \
+#     --model MODEL_NAME -k base_url https://SERVICE_URL/v1 -s OPENAI_API_KEY SECRET_NAME
+#
+# OPENAI_API_KEY is only the name of the environment variable the agent reads. It holds whatever
+# bearer key the endpoint at base_url wants (for a Modal-hosted model: the Proxy Token secret).
+name: yesman-chat
+install_cmd: ""
+run_cmd: >-
+  python3 /bundle/yesman-chat/agent.py "{problem_statement_path}"
+  --task-id "{task_id}" --model "{model}" --base-url "{base_url}"
+  --max-tokens {max_tokens} --timeout {timeout}
+final_output: /logs/yesman-chat
+output_artifacts:
+  - path: answer.json
+    source: /logs/yesman-chat/answer.json
+    required: false
+  - path: response.txt
+    source: /logs/yesman-chat/response.txt
+    required: false
+  - path: meta.json
+    source: /logs/yesman-chat/meta.json
+    required: false
+
+secrets:
+  OPENAI_API_KEY: modal-model-key
+
+defaults:
+  model:
+    type: str
+    required: true
+    description: Model name exactly as the endpoint at base_url expects it
+
+kwargs:
+  base_url:
+    type: str
+    required: true
+    description: OpenAI-compatible base URL ending in /v1
+  max_tokens:
+    type: int
+    required: false
+    default: 8000
+  timeout:
+    type: int
+    required: false
+    default: 240
+    description: Seconds to wait for one model reply (3 tries fit inside the 900 s task limit)
