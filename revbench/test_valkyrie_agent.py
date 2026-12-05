@@ -247,6 +247,23 @@ class EndToEnd(unittest.TestCase):
         self.assertFalse((self.app / "answer.json").exists())
         self.assertIn("data files missing in the sandbox: history.csv", self.error_text())
 
+    def test_selftest_mode_needs_no_key_and_is_graded_as_a_wrong_answer(self):
+        os.environ["OPENAI_API_KEY"] = FAKE_KEY   # must not be used: the stand-in gets "selftest"
+        out, err = io.StringIO(), io.StringIO()
+        old_argv, sys.argv = sys.argv, ["agent.py", "instruction.md", "--task-id", self.case["task_id"],
+                                        "--model", "selftest", "--base-url", "selftest"]
+        try:
+            with contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
+                code = agent.main()
+        finally:
+            sys.argv = old_argv
+        self.assertEqual(code, 0, err.getvalue())
+        grade = run_local.grade(json.loads((self.app / "answer.json").read_text()), self.case["expected"])
+        self.assertEqual((grade["reward"], grade["format_ok"], grade["number_ok"]), (0, True, False))
+        self.assertIn("scripted reply, not a model", (self.logs / "response.txt").read_text())
+        written = "".join(p.read_text(errors="replace") for p in Path(self.tmp.name).rglob("*") if p.is_file())
+        self.assertNotIn(FAKE_KEY, written + out.getvalue() + err.getvalue())
+
     def test_complete_reply_without_answer_json_is_a_wrong_answer(self):
         code, _ = self.run_agent([(200, reply_body("The model supports the stated figure. Looks fine to me."))])
         self.assertEqual(code, 0)

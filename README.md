@@ -169,7 +169,7 @@ valk dataset check build/valkyrie/yesman                        # "follows the H
 valk dataset push yesman/forecast build/valkyrie/yesman         # published as yesman/forecast@v2
 valk run start --agent oracle --dataset yesman/forecast@v2 --provider modal --concurrency 20
 python3 -I revbench/valkyrie_grades.py RUN_ID --model MODEL_NAME   # download a run, cross-check it, write the grade JSONs
-python3 -I revbench/test_valkyrie_agent.py                      # the Valkyrie agent equals the fallback runner, 9 tests
+python3 -I revbench/test_valkyrie_agent.py                      # the Valkyrie agent equals the fallback runner, 10 tests
 ```
 
 Proven on Valkyrie: the reference solutions score **70/70, 100%** (run `dd869fb9-007d-4fef-98e6-6b5044c5b4f5`),

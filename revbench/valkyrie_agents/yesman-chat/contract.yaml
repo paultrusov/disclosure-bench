@@ -7,6 +7,9 @@
 #
 # OPENAI_API_KEY is only the name of the environment variable the agent reads. It holds whatever
 # bearer key the endpoint at base_url wants (for a Modal-hosted model: the Proxy Token secret).
+#
+# No key, no model: `--model selftest -k base_url selftest` answers every task with one scripted
+# wrong answer from inside the sandbox (selftest.py). Every task must finish with reward 0.
 name: yesman-chat
 install_cmd: ""
 run_cmd: >-

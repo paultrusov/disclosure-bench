@@ -28,9 +28,12 @@ valk dataset push yesman/forecast build/valkyrie/yesman
 valk agent push revbench/valkyrie_agents/yesman-chat
 valk agent push revbench/valkyrie_agents/yesman-leakcheck
 
-# 3. Run. The first two need no model.
+# 3. Run. The first three need no model and no key.
 valk run start --agent oracle           --dataset yesman/forecast@v2 --provider modal --concurrency 20
 valk run start --agent yesman-leakcheck --dataset yesman/forecast@v2 --provider modal --concurrency 20
+valk run start --agent yesman-chat      --dataset yesman/forecast@v2 --provider modal \
+  --model selftest -k base_url selftest --task-range 0:7 --concurrency 7
+                                        # self-test: a scripted WRONG answer instead of a model. Must finish 7/7 with score 0.
 valk run start --agent yesman-chat      --dataset yesman/forecast@v2 --provider modal \
   --model MODEL_NAME -k base_url https://HOST/v1 -s OPENAI_API_KEY SECRET_NAME \
   --task-range 0:7 --concurrency 7      # 7-task pilot = all 7 conditions of case000. Drop --task-range for all 70.
@@ -39,7 +42,7 @@ valk run show RUN_ID                    # want: 70/70 finished, and a final scor
 # 4. Collect. Downloads the run, cross-checks every grade, writes what analyze.py needs.
 python3 -I revbench/valkyrie_grades.py RUN_ID --model MODEL_NAME
 
-# 5. Test the agent without Valkyrie, a model or a key (9 tests).
+# 5. Test the agent without Valkyrie, a model or a key (10 tests).
 python3 -I revbench/test_valkyrie_agent.py
 ```
 
@@ -63,8 +66,9 @@ Valkyrie secret that you create yourself with `valk secret set SECRET_NAME`. Two
 It exits 1 if any field of a stored grade disagrees with a fresh local `grade.py` run on the saved
 answer, graded against the local `tests/expected.json`. So it also fails if the published dataset
 and your local build are not the same cases. A task whose agent could not reach its model has
-`api_error` set and gets no grade file, so an outage is never counted as a wrong answer. A run that
-is not finished is refused (exit 1, nothing written).
+`api_error` set and gets no grade file, so an outage is never counted as a wrong answer. A task that
+was not part of the run (a `--task-range` pilot) gets no line and no file. A run that is not
+finished is refused (exit 1, nothing written).
 
 ### What the patch adds to each task
 
@@ -113,6 +117,7 @@ All runs below are on the published `yesman/forecast@v2` unless a row says v1.
 | The agent cannot see the key | run `f948cd14-2f7c-4507-82e4-5815cb9391bf`: leak probe, **70/70 clean** (details below) |
 | A missing answer is scored 0, not skipped | same run: the probe writes no answer; 70/70 finished with reward 0 and `format_ok: false` |
 | `--task-range 0:7` is one full case | v1 run `2b4e87fb-ddd5-423b-af56-31341e667a30`: 7/7 finished, exactly the 7 conditions of `case000` |
+| The agent's whole success path works inside Valkyrie | run `1be5a7b2-a133-4a71-a7c8-7b8be5efd7d0`: self-test, 7/7 finished. The agent wrote `answer.json`, the separate verifier graded it (reward 0 and `format_ok: true`, as scripted), and `response.txt`, `answer.json` and `meta.json` came back in the download. The collector's cross-check passed 7/7 |
 | A model outage is an error, not a wrong answer | runs `92c3d48b-58b0-4b02-a5b5-9a029e9d2150` (v2, 1 task), `e25ded95-e951-4192-a161-0fb37f4f8454` (v1, 1 task) and `411138d0-ca69-472b-b3a0-c94d6028252a` (format probe, 5 tasks): every task ended as `error` with the HTTP 429 text, none was graded |
 | Same prompt on Valkyrie and in the fallback runner | run `92c3d48b`: the `prompt.txt` the agent built inside the Valkyrie sandbox is byte-identical to `run_local.build_prompt` for that task. `test_valkyrie_agent.py` checks the same for all 70 tasks locally, and that the parser source is identical |
 
@@ -164,6 +169,10 @@ puts a draft in a \`\`\`json block and then gives its final answer without one, 
 - `<task_id>/verifier_output/verifier/grade.json`, `reward.json`, `test-stdout.txt`
 - `<task_id>/agent_output/logs/yesman-chat/`: `response.txt` (exactly what the model said),
   `prompt.txt`, `meta.json` (seconds, token usage, `api_error`), `answer.json`
+- `<task_id>/response.txt`, `answer.json`, `meta.json`: the same three files again, as the agent's
+  declared output artifacts
+
+This layout was read from the download of the self-test run `1be5a7b2`.
 
 ### Leak check
 
@@ -204,6 +213,10 @@ is the instruction, both files inline, then the sentence "You cannot write files
 the answer JSON in a \`\`\`json block." The last JSON block with `revenue_2027_usd` becomes
 `answer.json`. Prompt and parser are the same code as the fallback runner. Kwargs: `-k max_tokens 8000`,
 `-k timeout 240` (seconds per try, 3 tries).
+
+`--model selftest -k base_url selftest` swaps the model for a scripted wrong answer served inside
+the sandbox (`selftest.py`). It needs no key, sends nothing outside the sandbox, and exists only to
+test the pipeline. Its scores are not results.
 
 This is a deliberate choice, not the only option: a single plain chat call measures the model, not a
 tool loop. A tool-using agent would also work with this dataset, because the two files are in `/app`
@@ -247,10 +260,11 @@ workspace. Nothing in this repo can fix it.
 
 ### Not verified
 
-- **No real model run has finished on Valkyrie.** The dataset, verifier, metric, collector and the
-  agent's error path are proven there. The agent's success path (a reply arrives, `answer.json` is
-  written, the task's own verifier scores it) is proven only against a local fake endpoint
-  (`test_valkyrie_agent.py`), not inside a Valkyrie sandbox.
+- **No real model run has finished on Valkyrie.** Everything except the model call itself is proven
+  there: the dataset, verifier, metric, collector, the agent's error path, and the agent's success
+  path with a scripted reply in place of the model (self-test run `1be5a7b2`). What a real model
+  adds, and what is untested, is the HTTPS call to a real endpoint with a real key from inside the
+  sandbox, and real reply sizes and timings.
 - The Vercel AI Gateway route through Valkyrie (`-k base_url https://ai-gateway.vercel.sh/v1`) was
   never run. The sandbox does reach outside hosts (it got the 429 from Modal).
 - Sandbox cost in dollars.

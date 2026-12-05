@@ -14,8 +14,11 @@ if you already have them). A run that is not finished is refused, unless --allow
 Every grade is cross-checked: the grade Valkyrie stored (details.json in the run results) must equal,
 field by field, a fresh local run of revbench/grade.py on the answer.json the agent saved, graded
 against the LOCAL tests/expected.json. Any disagreement is printed and the script exits 1. So it also
-fails when the published dataset and the local build are not the same cases. A task whose agent could not reach its model is recorded with
-api_error and gets no grade file, so an outage is never counted as a wrong answer.
+fails when the published dataset and the local build are not the same cases.
+
+A task whose agent failed (the model could not be reached, the sandbox died) is recorded with
+api_error and gets no grade file, so an outage is never counted as a wrong answer. A task that was
+not part of the run (a --task-range pilot) gets no line and no file.
 """
 from __future__ import annotations
 
@@ -112,13 +115,20 @@ def main() -> int:
     lines_path = build / "valkyrie_results" / f"{safe}.jsonl"
     lines_path.parent.mkdir(parents=True, exist_ok=True)
 
-    graded = errors = 0
+    graded = errors = not_in_run = 0
     disagreements, unchecked, lines = [], [], []
+    task_errors = results.get("task_errors") or {}  # {task_id: reason} for tasks whose agent failed
     task_ids = sorted(p.name for p in tasks_root.iterdir() if (p / "tests" / "expected.json").is_file())
+    unknown = sorted((set(evaluations) | set(task_errors)) - set(task_ids))
+    if unknown:
+        disagreements.append(f"{len(unknown)} task(s) in the run are not in {tasks_root}: {', '.join(unknown[:5])}")
     for task_id in task_ids:
         expected = json.loads((tasks_root / task_id / "tests" / "expected.json").read_text())
         folder = download / task_id
         ev = evaluations.get(task_id)
+        if ev is None and task_id not in task_errors and not folder.is_dir():
+            not_in_run += 1  # e.g. a --task-range pilot: a task that was never run gets no line at all
+            continue
         meta = read_json(first(folder, "meta.json")) if first(folder, "meta.json") else None
         response_file = first(folder, "response.txt")
         response = response_file.read_text(errors="replace") if response_file else ""
@@ -131,8 +141,9 @@ def main() -> int:
             g_file = first(folder / "verifier_output", "grade.json")
             stored = read_json(g_file) if g_file else None
         if ev is None or stored is None or (meta or {}).get("api_error"):
-            reason = (meta or {}).get("api_error") or ("task not in the run results" if ev is None
-                                                        else "the run stored no grade for this task")
+            reason = ((meta or {}).get("api_error") or task_errors.get(task_id)
+                      or ("the task ran but is not in the run results" if ev is None
+                          else "the run stored no grade for this task"))
             line["api_error"] = str(reason)[:300]
             errors += 1
             lines.append(line)
@@ -161,7 +172,8 @@ def main() -> int:
     n = len(task_ids)
     right = sum(1 for line in lines if line["grade"] and line["grade"]["reward"] == 1)
     print(f"run {a.run_id}  model {a.model}  status {status}")
-    print(f"  tasks {n}   graded {graded}   reward=1 {right}   not graded (api_error) {errors}")
+    print(f"  tasks in this run {n - not_in_run} of {n}   graded {graded}   reward=1 {right}   "
+          f"not graded (api_error) {errors}")
     print(f"  Valkyrie final score: {(results.get('final_evaluation') or {}).get('final_score')}")
     print(f"  grade JSONs:   {grades_dir}/")
     print(f"  results lines: {lines_path}")

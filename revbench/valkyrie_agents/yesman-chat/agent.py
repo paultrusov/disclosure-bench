@@ -12,6 +12,9 @@ If the model's reply has no answer JSON, no answer.json is written and the verif
 is a model failure. If the model can not be reached, replies with nothing, or runs out of max_tokens
 before any answer JSON, the agent exits 1 with a one-line reason, so the task shows as an error and
 is never counted as a wrong answer. Same rule as revbench/run_local.py.
+
+`-k base_url selftest` replaces the model with a scripted wrong answer served inside the sandbox
+(selftest.py). It tests the Valkyrie path with no key. Its scores are not results.
 """
 import argparse
 import http.client
@@ -147,6 +150,9 @@ def main():
     ap.add_argument("--max-tokens", type=int, default=8000)
     ap.add_argument("--timeout", type=int, default=240)
     a = ap.parse_args()
+    if a.base_url == "selftest":  # no model, no key: a scripted wrong answer from inside the sandbox
+        import selftest  # next to this file
+        a.base_url, os.environ["OPENAI_API_KEY"] = selftest.start(), "selftest"
 
     os.makedirs(OUT_DIR, exist_ok=True)
     with open(a.problem_statement_path, encoding="utf-8") as f:
