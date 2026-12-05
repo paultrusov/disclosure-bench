@@ -183,7 +183,7 @@ python3 -I revbench/run_local.py --models mock/oracle,mock/yesman        # no ke
 export AI_GATEWAY_API_KEY=...                                            # Vercel AI Gateway. Or one line in ./.env (gitignored)
 python3 -I revbench/run_local.py --models openai/gpt-6.2-sol --limit 7   # 7-task pilot, one full case
 python3 -I revbench/run_local.py --models M1,M2,M3 --workers 8 --yes     # full run, appends to build/results.jsonl
-python3 -I revbench/test_run_local.py                                    # 32 tests, no network, no key
+python3 -I revbench/test_run_local.py                                    # 34 tests, no network, no key
 ```
 
 **Not done yet: no real model has been run on either path.** The team's Modal-hosted model answers

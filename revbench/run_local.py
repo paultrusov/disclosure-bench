@@ -109,7 +109,9 @@ def redact(text: str) -> str:
     """The text with every known secret value removed. Always call this BEFORE cutting a text short:
     a cut that lands inside a key leaves a prefix that no longer matches the whole key."""
     for secret in _SECRETS:
-        text = text.replace(secret, "[redacted]")
+        # also as JSON or repr would spell it: an echoed key with a quote or backslash is re-escaped
+        for form in sorted({secret, json.dumps(secret)[1:-1], repr(secret)[1:-1]}, key=len, reverse=True):
+            text = text.replace(form, "[redacted]")
     return text
 
 
@@ -709,6 +711,9 @@ def parse_args(argv):
 
 def run(argv) -> int:
     args = parse_args(argv)
+    if args.api_key_env and not re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]*", args.api_key_env):
+        # do not repeat the value: the usual slip is to pass the key itself
+        raise Fatal("--api-key-env takes the NAME of an environment variable, not the key itself")
     load_dotenv()
     _SECRETS[:] = sorted({v for k, v in os.environ.items()
                           if len(v) >= 8 and re.search(r"KEY|TOKEN|SECRET|PASSWORD", k, re.I)},
@@ -845,6 +850,11 @@ def run(argv) -> int:
 
 
 def main(argv=None) -> int:
+    for stream in (sys.stdout, sys.stderr):  # an odd character in an endpoint's error text must not stop a run
+        try:
+            stream.reconfigure(errors="backslashreplace")
+        except (AttributeError, ValueError):
+            pass
     try:
         return run(argv)
     except Fatal as e:

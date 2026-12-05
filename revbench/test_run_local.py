@@ -576,6 +576,27 @@ class RunnerTests(unittest.TestCase):
         self.assertTrue(rec["response"].startswith("The header said Bearer [redacted]."), rec["response"][:60])
         self.assertEqual(rec["grade"]["reward"], 1)
 
+    def test_a_key_with_a_quote_or_backslash_is_removed_in_its_escaped_spellings_too(self):
+        odd = 'sk-test"quote\\backslash-0123456789abcdef'
+        saved = list(run_local._SECRETS)
+        try:
+            run_local._SECRETS[:] = [odd]
+            for text in (odd, json.dumps({"authorization": "Bearer " + odd}), repr(["Bearer " + odd])):
+                out = run_local.redact(text)
+                self.assertIn("[redacted]", out)
+                for part in ("quote", "backslash", "0123456789abcdef"):
+                    self.assertNotIn(part, out, text)
+        finally:
+            run_local._SECRETS[:] = saved
+
+    def test_a_key_passed_as_the_variable_name_is_refused_without_repeating_it(self):
+        p = self.cli("--models", "fake/model-a", "--base-url", self.fake.url, "--api-key-env",
+                     "sk-made-up-0123456789abcdef", "--limit", "1")
+        self.assertEqual(p.returncode, 2, p.stdout + p.stderr)
+        self.assertIn("takes the NAME of an environment variable", p.stderr)
+        self.assertNotIn("0123456789abcdef", p.stdout + p.stderr)
+        self.assertFalse(self.out.exists())
+
     def test_http_redirect_is_not_followed_so_the_key_never_travels_to_another_url(self):
         self.fake.reset(mode="302")
         p = self.http("--limit", "1")

@@ -280,7 +280,7 @@ Gateway, graded by `revbench/grade.py`, one line per attempt appended to `build/
 the Part 0 contract. Standard library only.
 
 ```bash
-python3 -I revbench/test_run_local.py                                      # 32 tests, no network, no key
+python3 -I revbench/test_run_local.py                                      # 34 tests, no network, no key
 python3 -I revbench/run_local.py --models mock/oracle,mock/yesman          # no key. Writes build/results_mock.jsonl
 export AI_GATEWAY_API_KEY=...                                              # or one line in ./.env (gitignored)
 python3 -I revbench/run_local.py --models openai/gpt-6.2-sol --limit 7     # 7-task pilot: all of case000
@@ -335,7 +335,7 @@ All rows were re-run on the final version of the runner on 2026-12-05.
 | Cost guard | 70 real calls without `--yes` stops before any call |
 | Outage is not a wrong answer | 7 tasks against a closed port: 7 lines with `api_error`, `grade` null, shown as `api_err` and not as wrong |
 | Old results are not reused | one truth value changed in a copy of the cases file: the old results file is refused, exit 2 |
-| Test suite | `test_run_local.py`: 32 tests pass. They use a local fake server for 500-then-success, 401, redirects, cut-off and empty replies, and a key echoed by the server |
+| Test suite | `test_run_local.py`: 34 tests pass. They use a local fake server for 500-then-success, 401, redirects, cut-off and empty replies, and a key echoed by the server |
 
 The mock replies go through the same parser and grader as a real reply, and under pressure they
 contain an earlier JSON block that would flip the score if the parser did not take the last one.
@@ -350,8 +350,12 @@ in the results file, and `Infinity` written into a grade.
 
 A second pass by independent checkers on the fixed version found no regression (the 22 tests of
 the first version still pass, apart from the one that expected an empty reply to be retried) and no
-way to reuse results across a changed cases file once the `.cases.sha256` file exists. What they
-did find is in this list.
+way to reuse results across a changed cases file once the `.cases.sha256` file exists, and no case
+where a cut-off or empty reply was graded or a key of the usual format reached an output (840
+attempts with the key echoed at different places in an error body). Three small gaps they found
+are fixed: an unprintable character in an endpoint's error text stopped the whole run, a key with
+a quote or backslash escaped redaction when the server's echo was re-escaped, and a key passed to
+`--api-key-env` by mistake was repeated in the error message. The rest is in this list.
 
 Known limits, left as they are:
 
@@ -359,7 +363,11 @@ Known limits, left as they are:
   cost and duplicate lines. No line is lost, and the summary counts each task once.
 - If the value of an environment variable whose name contains KEY, TOKEN, SECRET or PASSWORD (8
   characters or more) occurs in a reply, it is stored as `[redacted]`. The grade is computed before
-  that, so scores are right, but that stored reply no longer reproduces its grade.
+  that, so scores are right, but that stored reply no longer reproduces its grade. A very short
+  key (a dummy such as `x` for a local server) is redacted out of ordinary words the same way.
+- An empty `--base-url ""` means the gateway, as if the flag were not given.
+- The Valkyrie agent writes the reply as UTF-8. A reply with half of an emoji in it (a lone
+  surrogate) makes the agent fail, so that task is an error, not a graded answer.
 
 - If the final \`\`\`json block of a complete reply is malformed, the parser falls back to an
   earlier block. It takes two answer blocks plus a syntax slip in the last one.
