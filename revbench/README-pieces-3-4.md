@@ -348,14 +348,26 @@ JSON block, mock lines in the real results file, a key prefix surviving in a sho
 the key following a redirect, retries missing from the cost estimate, a half-written last line left
 in the results file, and `Infinity` written into a grade.
 
-Left as they are, on purpose:
+A second pass by independent checkers on the fixed version found no regression (the 22 tests of
+the first version still pass, apart from the one that expected an empty reply to be retried) and no
+way to reuse results across a changed cases file once the `.cases.sha256` file exists. What they
+did find is in this list.
+
+Known limits, left as they are:
+
+- **Do not start two runs on the same `--out` at the same time.** Both would call every task: double
+  cost and duplicate lines. No line is lost, and the summary counts each task once.
+- If the value of an environment variable whose name contains KEY, TOKEN, SECRET or PASSWORD (8
+  characters or more) occurs in a reply, it is stored as `[redacted]`. The grade is computed before
+  that, so scores are right, but that stored reply no longer reproduces its grade.
 
 - If the final \`\`\`json block of a complete reply is malformed, the parser falls back to an
   earlier block. It takes two answer blocks plus a syntax slip in the last one.
 - `--timeout` is an idle limit per read, not a cap on the whole call.
 - A results file written before this version has no `.cases.sha256` file. It is accepted, with a
   printed note, if every stored grade fits the answer key. A wording-only change in the cases file
-  can not be seen in such a file.
+  can not be seen in such a file, and the note is printed only once, because the file gets its
+  `.cases.sha256` file on that run. No such file exists in `build/` today.
 - A damaged line in the middle of a results file is skipped with a warning and stays in the file.
   `analyze.py` must skip lines that do not parse.
 
